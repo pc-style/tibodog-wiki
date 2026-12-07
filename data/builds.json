@@ -2980,5 +2980,16 @@
   "updated": "2026-11-27T02:08:44Z",
   "changes": "Existing journal notes moved into a dated release group; no gameplay or wording changes.",
   "evidence": "Automatic unchanged next-to-dated proof against main-B87IqiZX.js; all 434 reachable files checked, full/panel browser and official API validated. Original publication timestamps and prior introduction history retained. Proof: .cache/main-GYi1jTfo/journal-proof.json."
+ },
+ {
+  "seen": "2026-12-07",
+  "main": "main-BzRzfQo0.js",
+  "boot": "boot-iGhCme0a.js",
+  "sim": "sim-DCMgNg4B.js",
+  "commit": "050c9b836d1e",
+  "status": "reviewed",
+  "updated": "2026-12-07T23:25:37Z",
+  "changes": "Open World runs get a Bounty Board (three gold-paying tasks, a Bounty Cache for all three by 12:00) and a 2-minute Cinder Hour with three cinder coffers. Ten journal fixes, including the Story Frenzy countdown and Echo's wording.",
+  "evidence": "Journal adds 12 next notes (407 notes/23 dates/187 codes, full and panel match). Source: bounties and cinders parts in the default Update 2 list, sim bounty/cinder/coffer/cache logic, new bounty-board/bounty-text chunks, boot art and Frenzy-bar gating; other hunks are refactors with unchanged values. Current-engine probes: 9 seeds draw 3 distinct bounties and Cinder Hour 2:38-4:22; Story initializes neither; crate bounty at 5:00 paid 60; two full Cinder Hours burned 81/108. Ordinary runs identical on old/new (eq-a/b/c). Session 0e07b7e5, shadow 2026-12-07T23-10-55-000Z-5dcc6423."
  }
 ]

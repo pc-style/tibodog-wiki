@@ -528,7 +528,7 @@
   "Siberian Husky"
  ],
  "content.dog.husky.desc": [
-  "Howls every few seconds, and every other dog in your pack acts at once."
+  "Howls every few seconds, and most other dogs in your pack act at once."
  ],
  "content.dog.husky.name": [
   "Echo"
@@ -2409,6 +2409,12 @@
  "content.varietyPlace.dig-spot.name": [
   "X Marks the Spot"
  ],
+ "content.varietyPlace.item-coffer.desc": [
+  "Costs cinders during the Cinder Hour. Pick an item."
+ ],
+ "content.varietyPlace.item-coffer.name": [
+  "Item Coffer"
+ ],
  "content.varietyPlace.lighthouse.desc": [
   "Stand by it to light it. Crabs swarm in, and a chest lands at its foot."
  ],
@@ -2426,6 +2432,12 @@
  ],
  "content.varietyPlace.mash-pylon.name": [
   "Mash Pylon"
+ ],
+ "content.varietyPlace.mystery-coffer.desc": [
+  "Costs cinders during the Cinder Hour. Holds a Cache: pick one reward."
+ ],
+ "content.varietyPlace.mystery-coffer.name": [
+  "Mystery Coffer"
  ],
  "content.varietyPlace.rowboat.desc": [
   "Stand in it to row to the far shore."
@@ -2459,6 +2471,12 @@
  ],
  "content.varietyPlace.volt-pylon.name": [
   "Volt Pylon"
+ ],
+ "content.varietyPlace.weapon-coffer.desc": [
+  "Costs cinders during the Cinder Hour. Pick a weapon upgrade."
+ ],
+ "content.varietyPlace.weapon-coffer.name": [
+  "Weapon Coffer"
  ],
  "content.weapon.afterburner-fries.desc": [
   "Each dash blasts a fan of hot fries backward from where the dash started."

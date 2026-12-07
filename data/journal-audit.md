@@ -1614,3 +1614,18 @@ Existing journal notes moved from next into a dated release group; no gameplay o
 - hunt-pest-portraits (91eHvs): original publication 2026-11-26T23:23:09Z; now 2026-11-26/33465e3. Source introduction remains in prior build history.
 
 Sources: https://tibo.dog/assets/changelog-panel-ZDaiVihZ.js SHA-256 18f7a51e5452c09c56793d1c8853f1e424b660e53538a797d816b63d4bdb2fdd; https://tibo.dog/assets/changelog-panel-DL3f6D9L.js SHA-256 45f330a541abc759304c9dfdfc16607a398952622fcb79fb9db6621f5fcd04d1. Prior history SHA-256 f176c0665439de0dfca088466eb54b21e5d7d88932af0fa569a24694e468359d.
+
+## Build 273: Bounty Board, Cinder Hour and ten fix notes in the current group
+
+`main-GYi1jTfo.js` → `main-BzRzfQo0.js` adds twelve notes to the current undated **next** group: `bounty-board` (UrUaoM) and `cinder-hour` (rkdFtd), both kind `ui` and published `2026-11-26T01:14`, then ten `fix` notes published `2026-12-05T23:10`–`2026-12-06T01:49`: `privacy-daily-run-kept` (iQtKMy), `daily-sends-and-name-expiry` (pNb2np), `privacy-analytics-off` (Rmthi2), `open-world-start-gear` (g9GTIf), `gear-art-stand-in` (-uAg9E), `encyclopedia-page-keys` (i9TVTl), `story-frenzy-countdown` (VyMHEv), `tamil-boss-names-whole` (9W43F6), `echo-howl-description` (62qONn) and `rtl-count-order` (tLjTgA). No note was removed, reworded or regrouped. The two Update 2 notes were published before this build, so the timestamps are not proof of when the parts first shipped; source introduction of the `bounties` and `cinders` parts is observed in this build.
+
+Matching source changes: the default Update 2 part list adds `bounties` and `cinders`; `sim` adds the bounty board, the Cinder Hour, three coffer places, a `cinder` pickup, a `cache` chest source and its pick-one choice; new `bounty-board`/`bounty-text` chunks render the Build-screen list; `boot` loads experimental art for `cinders` and keeps the legacy Frenzy bar outside Update 2 runs; the Husky (Echo) description now says \"most other dogs\". Other sim hunks restructure evolution, vendor stock, set-rule and Daily kit code without changing current values; the Homefield Boots hazard check gains a spatial pre-filter with the same 0.5 × radius test. Ordinary runs without Update 2 gave identical 3-minute results on both engines (seeds `eq-a/b/c`). The `reward-rows` chunk is removed; its forge-card quote now lives in `feature-choices`.
+
+The importer collected the live full journal and every expanded panel date in display order: 407 notes, 23 dates, 187 codes, with full-page and panel records matching. The first import attempt stopped before writing anything because the archive manifest was not yet ready (typed `ARCHIVE_NOT_READY` 404, deadline expired); the archive arrived at `2026-12-07T23:10:20.969Z`, and the rerun passed.
+
+- Old journal: https://tibo.dog/assets/changelog-panel-DL3f6D9L.js — SHA-256 `45f330a541abc759304c9dfdfc16607a398952622fcb79fb9db6621f5fcd04d1`.
+- Current journal: https://tibo.dog/assets/changelog-panel-Cm4weYfR.js — SHA-256 `40212c259a25ac471d47b2310506326c821e8da3cb301cabe609a0f0f528ffe9`.
+- Current archive manifest: https://tibodog-game-detector.pcstyle.workers.dev/archive/main-BzRzfQo0.js/manifest.json — SHA-256 `883f5840b9125f132e35efe56141bf5941c014f8a03642b6d736d49541542bc5`; archived at `2026-12-07T23:10:20.969Z`.
+- Full live journal captured `2026-12-07T23:10:59.416Z`, HTML SHA-256 `05ffd03288e9a1b29e9d2b729cc90a19ed42a83b0b657f4e84cea56047e625e8`.
+
+Reproducible evidence: shadow `2026-12-07T23-10-55-000Z-5dcc6423` (the failed readiness attempt is `2026-12-07T23-05-17-350Z-d152749b`), worker session `0e07b7e5-86fd-4d77-a073-699551527382`, event `cbbc83d1-3099-4f30-97d8-a166c87b49d2`.

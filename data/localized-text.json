@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "game": {
-  "version": "b68aaa0",
-  "commit": "b68aaa03315bee143eae07a39cca557106783334"
+  "version": "050c9b8",
+  "commit": "050c9b836d1ec2e6e7e80a0567d9842267e95628"
  },
- "simVersion": "f9dbc1fcf63ddf8d",
+ "simVersion": "2f0d84a46641211f",
  "locales": [
   {
    "tag": "en",
@@ -1728,7 +1728,7 @@
     "husky": {
      "name": "Echo",
      "breed": "Siberian Husky",
-     "desc": "Howls every few seconds, and every other dog in your pack acts at once."
+     "desc": "Howls every few seconds, and most other dogs in your pack act at once."
     },
     "newfoundland": {
      "name": "Buoy",
@@ -2408,9 +2408,17 @@
      "name": "Treasure Map",
      "desc": "Read it to mark an X. Dig at the X for a chest."
     },
+    "item-coffer": {
+     "name": "Item Coffer",
+     "desc": "Costs cinders during the Cinder Hour. Pick an item."
+    },
     "mash-pylon": {
      "name": "Mash Pylon",
      "desc": "Reach it before it sinks: your hits deal triple damage and grow bigger for 30 s."
+    },
+    "mystery-coffer": {
+     "name": "Mystery Coffer",
+     "desc": "Costs cinders during the Cinder Hour. Holds a Cache: pick one reward."
     },
     "thiefs-shrine": {
      "name": "Thief's Shrine",
@@ -2420,6 +2428,10 @@
     "volt-pylon": {
      "name": "Volt Pylon",
      "desc": "Reach it before it sinks: lightning zaps the pests around you for 30 s."
+    },
+    "weapon-coffer": {
+     "name": "Weapon Coffer",
+     "desc": "Costs cinders during the Cinder Hour. Pick a weapon upgrade."
     }
    },
    "setRule": {
@@ -4005,7 +4017,7 @@
     "husky": {
      "name": "回声",
      "breed": "西伯利亚哈士奇",
-     "desc": "每隔几秒嚎叫一声，狗队里其他每只狗都会立刻行动。"
+     "desc": "每隔几秒嚎叫一声，狗队里其他大多数狗都会立刻行动。"
     },
     "newfoundland": {
      "name": "浮标",
@@ -4685,9 +4697,17 @@
      "name": "藏宝图",
      "desc": "读一读，标出一个X。在X处挖出宝箱。"
     },
+    "item-coffer": {
+     "name": "道具宝匣",
+     "desc": "余烬时刻花费余烬。选一件道具。"
+    },
     "mash-pylon": {
      "name": "薯泥塔",
      "desc": "在它沉下前赶到：30 秒内你的攻击造成三倍伤害并变大。"
+    },
+    "mystery-coffer": {
+     "name": "神秘宝匣",
+     "desc": "余烬时刻花费余烬。内有宝箱：选一份奖励。"
     },
     "thiefs-shrine": {
      "name": "窃贼神龛",
@@ -4697,6 +4717,10 @@
     "volt-pylon": {
      "name": "电压塔",
      "desc": "在它沉下前赶到：30 秒内闪电劈向你周围的害虫。"
+    },
+    "weapon-coffer": {
+     "name": "武器宝匣",
+     "desc": "余烬时刻花费余烬。选一项武器强化。"
     }
    },
    "setRule": {
@@ -6282,7 +6306,7 @@
     "husky": {
      "name": "回聲",
      "breed": "西伯利亞哈士奇",
-     "desc": "每隔幾秒嚎叫一聲，狗狗隊裡其他每隻狗都會立刻行動。"
+     "desc": "每隔幾秒嚎叫一聲，狗狗隊裡其他大部分的狗都會立刻行動。"
     },
     "newfoundland": {
      "name": "浮標",
@@ -6962,9 +6986,17 @@
      "name": "藏寶圖",
      "desc": "讀一讀，標出一個X。在X處挖出寶箱。"
     },
+    "item-coffer": {
+     "name": "道具寶匣",
+     "desc": "餘燼時刻花費餘燼。選一件道具。"
+    },
     "mash-pylon": {
      "name": "薯泥塔",
      "desc": "在它沉下前趕到：30 秒內你的攻擊造成三倍傷害並變大。"
+    },
+    "mystery-coffer": {
+     "name": "神秘寶匣",
+     "desc": "餘燼時刻花費餘燼。內有寶箱：選一份獎勵。"
     },
     "thiefs-shrine": {
      "name": "竊賊神龕",
@@ -6974,6 +7006,10 @@
     "volt-pylon": {
      "name": "電壓塔",
      "desc": "在它沉下前趕到：30 秒內閃電劈向你周圍的害蟲。"
+    },
+    "weapon-coffer": {
+     "name": "武器寶匣",
+     "desc": "餘燼時刻花費餘燼。選一項武器強化。"
     }
    },
    "setRule": {
@@ -8559,7 +8595,7 @@
     "husky": {
      "name": "エコー",
      "breed": "シベリアンハスキー",
-     "desc": "数秒ごとに遠吠えし、群れのほかの犬全員がすぐに行動する。"
+     "desc": "数秒ごとに遠吠えし、群れのほかの犬のほとんどがすぐに行動する。"
     },
     "newfoundland": {
      "name": "ブイ",
@@ -9239,9 +9275,17 @@
      "name": "宝の地図",
      "desc": "読むとXの印がつく。Xを掘ると宝箱が出る。"
     },
+    "item-coffer": {
+     "name": "アイテムの小箱",
+     "desc": "残り火の刻に残り火で買える。アイテムを1つ選ぼう。"
+    },
     "mash-pylon": {
      "name": "マッシュの柱",
      "desc": "沈む前にたどり着こう：30秒間、攻撃のダメージが3倍になり大きくなる。"
+    },
+    "mystery-coffer": {
+     "name": "ミステリーの小箱",
+     "desc": "残り火の刻に残り火で買える。中身は宝箱：報酬を1つ選ぼう。"
     },
     "thiefs-shrine": {
      "name": "盗人の祠",
@@ -9251,6 +9295,10 @@
     "volt-pylon": {
      "name": "ボルトの柱",
      "desc": "沈む前にたどり着こう：30秒間、周りの害虫に雷が落ちる。"
+    },
+    "weapon-coffer": {
+     "name": "武器の小箱",
+     "desc": "残り火の刻に残り火で買える。武器強化を1つ選ぼう。"
     }
    },
    "setRule": {
@@ -10836,7 +10884,7 @@
     "husky": {
      "name": "에코",
      "breed": "시베리안 허스키",
-     "desc": "몇 초마다 울부짖고, 무리의 다른 개들이 모두 즉시 행동합니다."
+     "desc": "몇 초마다 울부짖고, 무리의 다른 개 대부분이 즉시 행동합니다."
     },
     "newfoundland": {
      "name": "부이",
@@ -11516,9 +11564,17 @@
      "name": "보물 지도",
      "desc": "읽으면 X 표시가 생깁니다. X를 파면 상자가 나옵니다."
     },
+    "item-coffer": {
+     "name": "아이템 보물함",
+     "desc": "잿불의 시간 동안 잿불로 삽니다. 아이템 하나를 고르십시오."
+    },
     "mash-pylon": {
      "name": "매시 기둥",
      "desc": "가라앉기 전에 도착하세요: 30초 동안 공격이 3배 피해를 주고 커집니다."
+    },
+    "mystery-coffer": {
+     "name": "미스터리 보물함",
+     "desc": "잿불의 시간 동안 잿불로 삽니다. 상자가 들어 있습니다: 보상 하나를 고르십시오."
     },
     "thiefs-shrine": {
      "name": "도둑의 제단",
@@ -11528,6 +11584,10 @@
     "volt-pylon": {
      "name": "볼트 기둥",
      "desc": "가라앉기 전에 도착하세요: 30초 동안 주변 해충에게 번개가 칩니다."
+    },
+    "weapon-coffer": {
+     "name": "무기 보물함",
+     "desc": "잿불의 시간 동안 잿불로 삽니다. 무기 강화 하나를 고르십시오."
     }
    },
    "setRule": {
@@ -13113,7 +13173,7 @@
     "husky": {
      "name": "Eco",
      "breed": "Husky siberiano",
-     "desc": "Aúlla cada pocos segundos, y todos los demás perros de tu manada actúan al instante."
+     "desc": "Aúlla cada pocos segundos, y la mayoría de los demás perros de tu manada actúan al instante."
     },
     "newfoundland": {
      "name": "Boya",
@@ -13793,9 +13853,17 @@
      "name": "Mapa del tesoro",
      "desc": "Léelo para marcar una X. Cava en la X para sacar un cofre."
     },
+    "item-coffer": {
+     "name": "Cofrecillo de objetos",
+     "desc": "Cuesta brasas durante la Hora de las brasas. Elige un objeto."
+    },
     "mash-pylon": {
      "name": "Pilón de puré",
      "desc": "Llega antes de que se hunda: tus golpes hacen el triple de daño y crecen durante 30 s."
+    },
+    "mystery-coffer": {
+     "name": "Cofrecillo misterioso",
+     "desc": "Cuesta brasas durante la Hora de las brasas. Guarda un alijo: elige una recompensa."
     },
     "thiefs-shrine": {
      "name": "Santuario del ladrón",
@@ -13805,6 +13873,10 @@
     "volt-pylon": {
      "name": "Pilón voltio",
      "desc": "Llega antes de que se hunda: los rayos electrocutan a las plagas a tu alrededor durante 30 s."
+    },
+    "weapon-coffer": {
+     "name": "Cofrecillo de armas",
+     "desc": "Cuesta brasas durante la Hora de las brasas. Elige una mejora de arma."
     }
    },
    "setRule": {
@@ -15390,7 +15462,7 @@
     "husky": {
      "name": "गूंज",
      "breed": "साइबेरियन हस्की",
-     "desc": "हर कुछ सेकंड में हूक लगाता है, और आपके झुंड का हर दूसरा कुत्ता तुरंत काम करता है।"
+     "desc": "हर कुछ सेकंड में हूक लगाता है, और आपके झुंड के ज़्यादातर दूसरे कुत्ते तुरंत काम करते हैं।"
     },
     "newfoundland": {
      "name": "प्लव",
@@ -16070,9 +16142,17 @@
      "name": "खज़ाने का नक्शा",
      "desc": "X का निशान लगाने के लिए इसे पढ़ें। संदूक के लिए X पर खोदें।"
     },
+    "item-coffer": {
+     "name": "आइटम पेटिका",
+     "desc": "अंगारों के घंटे में अंगारे लगते हैं। एक आइटम चुनें।"
+    },
     "mash-pylon": {
      "name": "मैश पायलन",
      "desc": "डूबने से पहले पहुँचें: 30 से॰ तक आपके वार तिगुना नुकसान करते हैं और बड़े हो जाते हैं।"
+    },
+    "mystery-coffer": {
+     "name": "रहस्य पेटिका",
+     "desc": "अंगारों के घंटे में अंगारे लगते हैं। इसमें एक संदूक है: एक इनाम चुनें।"
     },
     "thiefs-shrine": {
      "name": "चोर की वेदी",
@@ -16082,6 +16162,10 @@
     "volt-pylon": {
      "name": "वोल्ट पायलन",
      "desc": "डूबने से पहले पहुँचें: 30 से॰ तक बिजली आपके आसपास के कीड़ों पर गिरती है।"
+    },
+    "weapon-coffer": {
+     "name": "हथियार पेटिका",
+     "desc": "अंगारों के घंटे में अंगारे लगते हैं। एक हथियार अपग्रेड चुनें।"
     }
    },
    "setRule": {
@@ -17667,7 +17751,7 @@
     "husky": {
      "name": "Echo",
      "breed": "Sibirischer Husky",
-     "desc": "Heult alle paar Sekunden, und jeder andere Hund in deinem Rudel handelt sofort."
+     "desc": "Heult alle paar Sekunden, und die meisten anderen Hunde in deinem Rudel handeln sofort."
     },
     "newfoundland": {
      "name": "Boje",
@@ -18347,9 +18431,17 @@
      "name": "Schatzkarte",
      "desc": "Lies sie, um ein X zu markieren. Grab am X nach einer Truhe."
     },
+    "item-coffer": {
+     "name": "Itemschatulle",
+     "desc": "Kostet Glut während der Glutstunde. Wähle ein Item."
+    },
     "mash-pylon": {
      "name": "Brei-Pylon",
      "desc": "Erreiche ihn, bevor er versinkt: Deine Treffer verursachen 30 s lang dreifachen Schaden und werden größer."
+    },
+    "mystery-coffer": {
+     "name": "Geheimschatulle",
+     "desc": "Kostet Glut während der Glutstunde. Enthält eine Truhe: Wähle eine Belohnung."
     },
     "thiefs-shrine": {
      "name": "Diebesschrein",
@@ -18359,6 +18451,10 @@
     "volt-pylon": {
      "name": "Volt-Pylon",
      "desc": "Erreiche ihn, bevor er versinkt: Blitze treffen 30 s lang die Schädlinge um dich herum."
+    },
+    "weapon-coffer": {
+     "name": "Waffenschatulle",
+     "desc": "Kostet Glut während der Glutstunde. Wähle eine Waffenverbesserung."
     }
    },
    "setRule": {
@@ -19944,7 +20040,7 @@
     "husky": {
      "name": "Écho",
      "breed": "Husky sibérien",
-     "desc": "Hurle toutes les quelques secondes, et chaque autre chien de ta meute agit aussitôt."
+     "desc": "Hurle toutes les quelques secondes, et la plupart des autres chiens de ta meute agissent aussitôt."
     },
     "newfoundland": {
      "name": "Bouée",
@@ -20624,9 +20720,17 @@
      "name": "Carte au trésor",
      "desc": "Lis-la pour marquer un X. Creuse au X pour trouver un coffre."
     },
+    "item-coffer": {
+     "name": "Coffret d’objets",
+     "desc": "Coûte des braises pendant l’Heure des braises. Choisis un objet."
+    },
     "mash-pylon": {
      "name": "Pylône purée",
      "desc": "Atteins-le avant qu'il s'enfonce : tes coups infligent le triple de dégâts et grossissent pendant 30 s."
+    },
+    "mystery-coffer": {
+     "name": "Coffret mystère",
+     "desc": "Coûte des braises pendant l’Heure des braises. Contient un coffre : choisis une récompense."
     },
     "thiefs-shrine": {
      "name": "Autel du voleur",
@@ -20636,6 +20740,10 @@
     "volt-pylon": {
      "name": "Pylône volt",
      "desc": "Atteins-le avant qu'il s'enfonce : la foudre frappe les nuisibles autour de toi pendant 30 s."
+    },
+    "weapon-coffer": {
+     "name": "Coffret d’armes",
+     "desc": "Coûte des braises pendant l’Heure des braises. Choisis une amélioration d’arme."
     }
    },
    "setRule": {
@@ -22221,7 +22329,7 @@
     "husky": {
      "name": "Eco",
      "breed": "Husky siberiano",
-     "desc": "Uiva a cada poucos segundos, e todos os outros cães da sua matilha agem na hora."
+     "desc": "Uiva a cada poucos segundos, e a maioria dos outros cães da sua matilha age na hora."
     },
     "newfoundland": {
      "name": "Boia",
@@ -22901,9 +23009,17 @@
      "name": "Mapa do tesouro",
      "desc": "Leia para marcar um X. Cave no X para achar um baú."
     },
+    "item-coffer": {
+     "name": "Cofre de itens",
+     "desc": "Custa brasas durante a Hora das brasas. Escolha um item."
+    },
     "mash-pylon": {
      "name": "Pilar de Purê",
      "desc": "Alcance antes que afunde: seus golpes causam dano triplo e ficam maiores por 30 s."
+    },
+    "mystery-coffer": {
+     "name": "Cofre misterioso",
+     "desc": "Custa brasas durante a Hora das brasas. Guarda um baú: escolha uma recompensa."
     },
     "thiefs-shrine": {
      "name": "Santuário do ladrão",
@@ -22913,6 +23029,10 @@
     "volt-pylon": {
      "name": "Pilar Volt",
      "desc": "Alcance antes que afunde: raios atingem as pragas ao seu redor por 30 s."
+    },
+    "weapon-coffer": {
+     "name": "Cofre de armas",
+     "desc": "Custa brasas durante a Hora das brasas. Escolha uma melhoria de arma."
     }
    },
    "setRule": {
@@ -24498,7 +24618,7 @@
     "husky": {
      "name": "Yankı",
      "breed": "Sibirya Kurdu",
-     "desc": "Birkaç saniyede bir uluyor ve sürendeki diğer her köpek hemen harekete geçiyor."
+     "desc": "Birkaç saniyede bir uluyor ve süründeki diğer köpeklerin çoğu hemen harekete geçiyor."
     },
     "newfoundland": {
      "name": "Şamandıra",
@@ -25178,9 +25298,17 @@
      "name": "Hazine Haritası",
      "desc": "Bir X işaretlemek için oku. Sandık için X’te kaz."
     },
+    "item-coffer": {
+     "name": "Eşya Kutusu",
+     "desc": "Kor Saati'nde kor ister. Bir eşya seç."
+    },
     "mash-pylon": {
      "name": "Püre Pilonu",
      "desc": "Batmadan ulaş: vuruşların 30 sn boyunca üç kat hasar verir ve büyür."
+    },
+    "mystery-coffer": {
+     "name": "Gizem Kutusu",
+     "desc": "Kor Saati'nde kor ister. İçinde sandık var: bir ödül seç."
     },
     "thiefs-shrine": {
      "name": "Hırsız Sunağı",
@@ -25190,6 +25318,10 @@
     "volt-pylon": {
      "name": "Volt Pilonu",
      "desc": "Batmadan ulaş: şimşekler 30 sn boyunca etrafındaki zararlıları çarpar."
+    },
+    "weapon-coffer": {
+     "name": "Silah Kutusu",
+     "desc": "Kor Saati'nde kor ister. Bir silah güçlendirmesi seç."
     }
    },
    "setRule": {
@@ -26775,7 +26907,7 @@
     "husky": {
      "name": "Gema",
      "breed": "Siberian Husky",
-     "desc": "Melolong tiap beberapa detik, dan setiap anjing lain di kawananmu langsung beraksi."
+     "desc": "Melolong tiap beberapa detik, dan sebagian besar anjing lain di kawananmu langsung beraksi."
     },
     "newfoundland": {
      "name": "Pelampung",
@@ -27455,9 +27587,17 @@
      "name": "Peta Harta Karun",
      "desc": "Baca untuk menandai sebuah X. Gali di X untuk mendapat peti."
     },
+    "item-coffer": {
+     "name": "Kotak Item",
+     "desc": "Butuh bara selama Jam Bara. Pilih satu item."
+    },
     "mash-pylon": {
      "name": "Pilon Tumbuk",
      "desc": "Capai sebelum tenggelam: seranganmu memberi tiga kali kerusakan dan membesar selama 30 dtk."
+    },
+    "mystery-coffer": {
+     "name": "Kotak Misteri",
+     "desc": "Butuh bara selama Jam Bara. Berisi peti: pilih satu hadiah."
     },
     "thiefs-shrine": {
      "name": "Kuil Pencuri",
@@ -27467,6 +27607,10 @@
     "volt-pylon": {
      "name": "Pilon Volt",
      "desc": "Capai sebelum tenggelam: petir menyambar hama di sekitarmu selama 30 dtk."
+    },
+    "weapon-coffer": {
+     "name": "Kotak Senjata",
+     "desc": "Butuh bara selama Jam Bara. Pilih satu peningkatan senjata."
     }
    },
    "setRule": {
@@ -29052,7 +29196,7 @@
     "husky": {
      "name": "Эхо",
      "breed": "Сибирский хаски",
-     "desc": "Каждые несколько секунд воет, и все остальные собаки твоей стаи сразу действуют."
+     "desc": "Каждые несколько секунд воет, и большинство остальных собак твоей стаи сразу действуют."
     },
     "newfoundland": {
      "name": "Буй",
@@ -29732,9 +29876,17 @@
      "name": "Карта сокровищ",
      "desc": "Прочитай её, чтобы отметить X. Копай в точке X, чтобы найти сундук."
     },
+    "item-coffer": {
+     "name": "Ларец предметов",
+     "desc": "Стоит углей во время Часа углей. Выбери один предмет."
+    },
     "mash-pylon": {
      "name": "Пюре-пилон",
      "desc": "Успей, пока он не ушёл под землю: твои удары наносят тройной урон и становятся больше на 30 с."
+    },
+    "mystery-coffer": {
+     "name": "Таинственный ларец",
+     "desc": "Стоит углей во время Часа углей. Внутри сундук: выбери одну награду."
     },
     "thiefs-shrine": {
      "name": "Алтарь вора",
@@ -29744,6 +29896,10 @@
     "volt-pylon": {
      "name": "Вольт-пилон",
      "desc": "Успей, пока он не ушёл под землю: молнии бьют вредителей вокруг тебя 30 с."
+    },
+    "weapon-coffer": {
+     "name": "Ларец оружия",
+     "desc": "Стоит углей во время Часа углей. Выбери одно улучшение оружия."
     }
    },
    "setRule": {
@@ -31329,7 +31485,7 @@
     "husky": {
      "name": "Gema",
      "breed": "Siberian Husky",
-     "desc": "Melolong setiap beberapa saat, dan setiap anjing lain dalam kawanan anda bertindak serta-merta."
+     "desc": "Melolong setiap beberapa saat, dan kebanyakan anjing lain dalam kawanan anda bertindak serta-merta."
     },
     "newfoundland": {
      "name": "Pelampung",
@@ -32009,9 +32165,17 @@
      "name": "Peta Harta Karun",
      "desc": "Baca untuk menanda sebuah X. Gali di X untuk mendapat peti."
     },
+    "item-coffer": {
+     "name": "Khazanah Item",
+     "desc": "Perlu bara semasa Jam Bara. Pilih satu item."
+    },
     "mash-pylon": {
      "name": "Pilon Lecek",
      "desc": "Sampai sebelum ia tenggelam: pukulan anda memberi kerosakan tiga kali ganda dan membesar selama 30 s."
+    },
+    "mystery-coffer": {
+     "name": "Khazanah Misteri",
+     "desc": "Perlu bara semasa Jam Bara. Mengandungi peti: pilih satu ganjaran."
     },
     "thiefs-shrine": {
      "name": "Kuil Pencuri",
@@ -32021,6 +32185,10 @@
     "volt-pylon": {
      "name": "Pilon Volt",
      "desc": "Sampai sebelum ia tenggelam: kilat menyambar perosak di sekeliling anda selama 30 s."
+    },
+    "weapon-coffer": {
+     "name": "Khazanah Senjata",
+     "desc": "Perlu bara semasa Jam Bara. Pilih satu naik taraf senjata."
     }
    },
    "setRule": {
@@ -33606,7 +33774,7 @@
     "husky": {
      "name": "Echo",
      "breed": "Siberian Husky",
-     "desc": "Umaalulong bawat ilang segundo, at agad kumikilos ang bawat ibang aso sa barkada mo."
+     "desc": "Umaalulong bawat ilang segundo, at agad kumikilos ang karamihan sa ibang aso sa barkada mo."
     },
     "newfoundland": {
      "name": "Boya",
@@ -34286,9 +34454,17 @@
      "name": "Mapa ng Kayamanan",
      "desc": "Basahin ito para markahan ang isang X. Maghukay sa X para sa isang chest."
     },
+    "item-coffer": {
+     "name": "Kaha ng Item",
+     "desc": "May bayad na baga sa Oras ng Baga. Pumili ng isang item."
+    },
     "mash-pylon": {
      "name": "Mash Pylon",
      "desc": "Abutin bago lumubog: triple ang damage ng mga tama mo at lumalaki ang mga ito nang 30 s."
+    },
+    "mystery-coffer": {
+     "name": "Misteryosong Kaha",
+     "desc": "May bayad na baga sa Oras ng Baga. May lamang Cache: pumili ng isang reward."
     },
     "thiefs-shrine": {
      "name": "Dambana ng Magnanakaw",
@@ -34298,6 +34474,10 @@
     "volt-pylon": {
      "name": "Volt Pylon",
      "desc": "Abutin bago lumubog: kinukuryente ng kidlat ang mga peste sa paligid mo nang 30 s."
+    },
+    "weapon-coffer": {
+     "name": "Kaha ng Armas",
+     "desc": "May bayad na baga sa Oras ng Baga. Pumili ng isang upgrade ng armas."
     }
    },
    "setRule": {
@@ -35883,7 +36063,7 @@
     "husky": {
      "name": "प्रतिध्वनी",
      "breed": "सायबेरियन हस्की",
-     "desc": "दर काही सेकंदांनी हाळी देतो, आणि आपल्या टोळीतील प्रत्येक दुसरा कुत्रा लगेच काम करतो."
+     "desc": "दर काही सेकंदांनी हाळी देतो, आणि आपल्या टोळीतील इतर बहुतेक कुत्रे लगेच काम करतात."
     },
     "newfoundland": {
      "name": "तरंगा",
@@ -36563,9 +36743,17 @@
      "name": "खजिन्याचा नकाशा",
      "desc": "X ची खूण करण्यासाठी तो वाचा. पेटीसाठी X वर खणा."
     },
+    "item-coffer": {
+     "name": "वस्तूंचा पेटारा",
+     "desc": "निखाऱ्यांच्या तासात निखारे लागतात. एक वस्तू निवडा."
+    },
     "mash-pylon": {
      "name": "मॅश पायलन",
      "desc": "बुडण्यापूर्वी पोहोचा: 30 सेकंद आपले वार तिप्पट नुकसान करतात आणि मोठे होतात."
+    },
+    "mystery-coffer": {
+     "name": "गूढ पेटारा",
+     "desc": "निखाऱ्यांच्या तासात निखारे लागतात. आत एक पेटी: एक बक्षीस निवडा."
     },
     "thiefs-shrine": {
      "name": "चोराचा देव्हारा",
@@ -36575,6 +36763,10 @@
     "volt-pylon": {
      "name": "व्होल्ट पायलन",
      "desc": "बुडण्यापूर्वी पोहोचा: 30 सेकंद आपल्या भोवतीच्या किडींवर वीज पडते."
+    },
+    "weapon-coffer": {
+     "name": "शस्त्रांचा पेटारा",
+     "desc": "निखाऱ्यांच्या तासात निखारे लागतात. एक शस्त्र अपग्रेड निवडा."
     }
    },
    "setRule": {
@@ -38160,7 +38352,7 @@
     "husky": {
      "name": "Echo",
      "breed": "Husky Siberia",
-     "desc": "Cứ vài giây lại hú một tiếng, và mọi con chó khác trong bầy của bạn hành động ngay."
+     "desc": "Cứ vài giây lại hú một tiếng, và hầu hết những con chó khác trong bầy của bạn hành động ngay."
     },
     "newfoundland": {
      "name": "Phao",
@@ -38840,9 +39032,17 @@
      "name": "Bản đồ kho báu",
      "desc": "Đọc để đánh dấu một chữ X. Đào ở chữ X để lấy rương."
     },
+    "item-coffer": {
+     "name": "Hộp Báu Vật Phẩm",
+     "desc": "Tốn than hồng trong Giờ Than Hồng. Chọn một vật phẩm."
+    },
     "mash-pylon": {
      "name": "Trụ Nghiền",
      "desc": "Tới trước khi nó chìm: đòn đánh của bạn gây gấp ba sát thương và to hơn trong 30 giây."
+    },
+    "mystery-coffer": {
+     "name": "Hộp Báu Bí Ẩn",
+     "desc": "Tốn than hồng trong Giờ Than Hồng. Bên trong có rương: chọn một phần thưởng."
     },
     "thiefs-shrine": {
      "name": "Miếu Kẻ Trộm",
@@ -38852,6 +39052,10 @@
     "volt-pylon": {
      "name": "Trụ Điện",
      "desc": "Tới trước khi nó chìm: sét đánh lũ sâu bọ quanh bạn trong 30 giây."
+    },
+    "weapon-coffer": {
+     "name": "Hộp Báu Vũ Khí",
+     "desc": "Tốn than hồng trong Giờ Than Hồng. Chọn một nâng cấp vũ khí."
     }
    },
    "setRule": {
@@ -40437,7 +40641,7 @@
     "husky": {
      "name": "ప్రతిధ్వని",
      "breed": "సైబీరియన్ హస్కీ",
-     "desc": "కొన్ని సెకన్లకు ఒకసారి ఊళ వేస్తుంది, మీ గుంపులోని మిగతా ప్రతి కుక్క వెంటనే పని చేస్తుంది."
+     "desc": "కొన్ని సెకన్లకు ఒకసారి ఊళ వేస్తుంది, మీ గుంపులోని మిగతా కుక్కల్లో చాలావరకు వెంటనే పని చేస్తాయి."
     },
     "newfoundland": {
      "name": "తేలిక",
@@ -41117,9 +41321,17 @@
      "name": "నిధి పటం",
      "desc": "ఒక X గుర్తు వేయడానికి దాన్ని చదవండి. పెట్టె కోసం X దగ్గర తవ్వండి."
     },
+    "item-coffer": {
+     "name": "ఐటెమ్ భరిణె",
+     "desc": "నిప్పుకణికల గంటలో నిప్పుకణికలు ఖర్చవుతాయి. ఒక ఐటెమ్ ఎంచుకోండి."
+    },
     "mash-pylon": {
      "name": "మాష్ పైలాన్",
      "desc": "మునిగే ముందు చేరండి: 30 సె మీ దెబ్బలు మూడు రెట్లు నష్టం చేసి పెద్దవవుతాయి."
+    },
+    "mystery-coffer": {
+     "name": "రహస్య భరిణె",
+     "desc": "నిప్పుకణికల గంటలో నిప్పుకణికలు ఖర్చవుతాయి. లోపల ఒక పెట్టె: ఒక బహుమతి ఎంచుకోండి."
     },
     "thiefs-shrine": {
      "name": "దొంగ గుడి",
@@ -41129,6 +41341,10 @@
     "volt-pylon": {
      "name": "వోల్ట్ పైలాన్",
      "desc": "మునిగే ముందు చేరండి: 30 సె మీ చుట్టూ ఉన్న పురుగులపై పిడుగు పడుతుంది."
+    },
+    "weapon-coffer": {
+     "name": "ఆయుధ భరిణె",
+     "desc": "నిప్పుకణికల గంటలో నిప్పుకణికలు ఖర్చవుతాయి. ఒక ఆయుధ అప్గ్రేడ్ ఎంచుకోండి."
     }
    },
    "setRule": {
@@ -42714,7 +42930,7 @@
     "husky": {
      "name": "எதிரொலி",
      "breed": "சைபீரியன் ஹஸ்கி",
-     "desc": "சில வினாடிகளுக்கு ஒருமுறை ஊளையிடும், உங்கள் குழுவின் மற்ற எல்லா நாய்களும் உடனே செயல்படும்."
+     "desc": "சில வினாடிகளுக்கு ஒருமுறை ஊளையிடும், உங்கள் குழுவின் மற்ற பெரும்பாலான நாய்கள் உடனே செயல்படும்."
     },
     "newfoundland": {
      "name": "மிதவை",
@@ -43394,9 +43610,17 @@
      "name": "புதையல் வரைபடம்",
      "desc": "ஒரு X குறிக்க இதைப் படிக்கவும். பெட்டிக்கு X-இல் தோண்டவும்."
     },
+    "item-coffer": {
+     "name": "பொருள் பேழை",
+     "desc": "தணல் நேரத்தில் தணல்கள் செலவாகும். ஒரு பொருளைத் தேர்வுசெய்யவும்."
+    },
     "mash-pylon": {
      "name": "மசியல் தூண்",
      "desc": "மூழ்கும் முன் அடையுங்கள்: 30 வி உங்கள் அடிகள் மும்மடங்கு சேதம் செய்து பெரிதாகும்."
+    },
+    "mystery-coffer": {
+     "name": "மர்மப் பேழை",
+     "desc": "தணல் நேரத்தில் தணல்கள் செலவாகும். உள்ளே ஒரு பெட்டி: ஒரு பரிசைத் தேர்வுசெய்யவும்."
     },
     "thiefs-shrine": {
      "name": "திருடன் பீடம்",
@@ -43406,6 +43630,10 @@
     "volt-pylon": {
      "name": "வோல்ட் தூண்",
      "desc": "மூழ்கும் முன் அடையுங்கள்: 30 வி உங்களைச் சுற்றியுள்ள பூச்சிகள் மீது மின்னல் தாக்கும்."
+    },
+    "weapon-coffer": {
+     "name": "ஆயுதப் பேழை",
+     "desc": "தணல் நேரத்தில் தணல்கள் செலவாகும். ஓர் ஆயுத மேம்பாட்டைத் தேர்வுசெய்யவும்."
     }
    },
    "setRule": {
@@ -44991,7 +45219,7 @@
     "husky": {
      "name": "ইকো",
      "breed": "সাইবেরিয়ান হাস্কি",
-     "desc": "কয়েক সেকেন্ড পরপর হাঁক ছাড়ে, আর আপনার দলের বাকি সব কুকুর সঙ্গে সঙ্গে কাজে নামে।"
+     "desc": "কয়েক সেকেন্ড পরপর হাঁক ছাড়ে, আর আপনার দলের বাকি বেশিরভাগ কুকুর সঙ্গে সঙ্গে কাজে নামে।"
     },
     "newfoundland": {
      "name": "বয়া",
@@ -45671,9 +45899,17 @@
      "name": "গুপ্তধনের মানচিত্র",
      "desc": "একটা X চিহ্ন দিতে এটা পড়ুন। সিন্দুক পেতে X-এ খুঁড়ুন।"
     },
+    "item-coffer": {
+     "name": "আইটেম পেটিকা",
+     "desc": "অঙ্গারের ঘণ্টায় অঙ্গার লাগে। একটা আইটেম বেছে নিন।"
+    },
     "mash-pylon": {
      "name": "ম্যাশ পাইলন",
      "desc": "ডোবার আগে পৌঁছান: 30 সেকেন্ড আপনার আঘাত তিনগুণ ক্ষতি করে আর বড় হয়।"
+    },
+    "mystery-coffer": {
+     "name": "রহস্য পেটিকা",
+     "desc": "অঙ্গারের ঘণ্টায় অঙ্গার লাগে। ভেতরে একটা সিন্দুক: একটা পুরস্কার বেছে নিন।"
     },
     "thiefs-shrine": {
      "name": "চোরের বেদি",
@@ -45683,6 +45919,10 @@
     "volt-pylon": {
      "name": "ভোল্ট পাইলন",
      "desc": "ডোবার আগে পৌঁছান: 30 সেকেন্ড আপনার চারপাশের পোকাদের উপর বাজ পড়ে।"
+    },
+    "weapon-coffer": {
+     "name": "অস্ত্র পেটিকা",
+     "desc": "অঙ্গারের ঘণ্টায় অঙ্গার লাগে। একটা অস্ত্র আপগ্রেড বেছে নিন।"
     }
    },
    "setRule": {
@@ -47268,7 +47508,7 @@
     "husky": {
      "name": "เอคโค่",
      "breed": "ไซบีเรียนฮัสกี้",
-     "desc": "หอนทุกสองสามวินาที แล้วหมาตัวอื่นทุกตัวในฝูงของคุณจะลงมือทันที"
+     "desc": "หอนทุกสองสามวินาที แล้วหมาตัวอื่นส่วนใหญ่ในฝูงของคุณจะลงมือทันที"
     },
     "newfoundland": {
      "name": "ทุ่น",
@@ -47948,9 +48188,17 @@
      "name": "แผนที่สมบัติ",
      "desc": "อ่านเพื่อปักหมุด X ขุดที่ X เพื่อหาหีบ"
     },
+    "item-coffer": {
+     "name": "กล่องสมบัติไอเทม",
+     "desc": "ใช้ถ่านคุซื้อในชั่วโมงถ่านคุ เลือกไอเทมหนึ่งชิ้น"
+    },
     "mash-pylon": {
      "name": "เสาบด",
      "desc": "ไปให้ถึงก่อนมันจม: การโจมตีของคุณแรงขึ้นสามเท่าและใหญ่ขึ้นเป็นเวลา 30 วิ"
+    },
+    "mystery-coffer": {
+     "name": "กล่องสมบัติปริศนา",
+     "desc": "ใช้ถ่านคุซื้อในชั่วโมงถ่านคุ ข้างในมีหีบ: เลือกรางวัลหนึ่งอย่าง"
     },
     "thiefs-shrine": {
      "name": "ศาลเจ้าหัวขโมย",
@@ -47960,6 +48208,10 @@
     "volt-pylon": {
      "name": "เสาโวลต์",
      "desc": "ไปให้ถึงก่อนมันจม: สายฟ้าฟาดศัตรูพืชรอบตัวคุณเป็นเวลา 30 วิ"
+    },
+    "weapon-coffer": {
+     "name": "กล่องสมบัติอาวุธ",
+     "desc": "ใช้ถ่านคุซื้อในชั่วโมงถ่านคุ เลือกการอัปเกรดอาวุธหนึ่งอย่าง"
     }
    },
    "setRule": {
@@ -49545,7 +49797,7 @@
     "husky": {
      "name": "Echo",
      "breed": "Siberian Husky",
-     "desc": "Yana kuka duk bayan ’yan daƙiƙoƙi, kuma kowane sauran kare a tawagarka yana aiki nan take."
+     "desc": "Yana kuka duk bayan ’yan daƙiƙoƙi, kuma yawancin sauran karnukan tawagarka suna aiki nan take."
     },
     "newfoundland": {
      "name": "Buoy",
@@ -50225,9 +50477,17 @@
      "name": "Taswirar Dukiya",
      "desc": "Karanta ta don yin alamar X. Tona a wurin X don samun akwati."
     },
+    "item-coffer": {
+     "name": "Taskar Kaya",
+     "desc": "Tana cin garwashi a Lokacin Garwashi. Zaɓi kaya ɗaya."
+    },
     "mash-pylon": {
      "name": "Ginshiƙin Dakakke",
      "desc": "Isa gare shi kafin ya nutse: bugunka zai yi lahani sau uku kuma ya ƙara girma na daƙiƙa 30."
+    },
+    "mystery-coffer": {
+     "name": "Taskar Asiri",
+     "desc": "Tana cin garwashi a Lokacin Garwashi. Akwai akwati a ciki: zaɓi kyauta ɗaya."
     },
     "thiefs-shrine": {
      "name": "Rumfar Ɓarawo",
@@ -50237,6 +50497,10 @@
     "volt-pylon": {
      "name": "Ginshiƙin Volt",
      "desc": "Isa gare shi kafin ya nutse: walƙiya za ta harbi ƙwari da ke kusa da kai na daƙiƙa 30."
+    },
+    "weapon-coffer": {
+     "name": "Taskar Makamai",
+     "desc": "Tana cin garwashi a Lokacin Garwashi. Zaɓi ƙarin ƙarfin makami ɗaya."
     }
    },
    "setRule": {
@@ -51822,7 +52086,7 @@
     "husky": {
      "name": "Echo",
      "breed": "Siberian Husky",
-     "desc": "E dey howl every few seconds, and every other dog for your gang go act sharp sharp."
+     "desc": "E dey howl every few seconds, and most oda dogs for your gang go act sharp sharp."
     },
     "newfoundland": {
      "name": "Buoy",
@@ -52502,9 +52766,17 @@
      "name": "Treasure Map",
      "desc": "Read am to mark one X. Dig for the X to find box."
     },
+    "item-coffer": {
+     "name": "Item Coffer",
+     "desc": "E dey cost cinders for Cinder Hour. Pick one item."
+    },
     "mash-pylon": {
      "name": "Mash Pylon",
      "desc": "Reach am before e sink: your hit go do three times damage and grow big for 30 s."
+    },
+    "mystery-coffer": {
+     "name": "Mystery Coffer",
+     "desc": "E dey cost cinders for Cinder Hour. Box dey inside: pick one reward."
     },
     "thiefs-shrine": {
      "name": "Thief Shrine",
@@ -52514,6 +52786,10 @@
     "volt-pylon": {
      "name": "Volt Pylon",
      "desc": "Reach am before e sink: thunder go shock the pests wey dey near you for 30 s."
+    },
+    "weapon-coffer": {
+     "name": "Weapon Coffer",
+     "desc": "E dey cost cinders for Cinder Hour. Pick one weapon upgrade."
     }
    },
    "setRule": {
@@ -54099,7 +54375,7 @@
     "husky": {
      "name": "صدى",
      "breed": "هاسكي سيبيري",
-     "desc": "يعوي كل بضع ثوانٍ، فيتحرك كل كلب آخر في قطيعك فورًا."
+     "desc": "يعوي كل بضع ثوانٍ، فتتحرك معظم الكلاب الأخرى في قطيعك فورًا."
     },
     "newfoundland": {
      "name": "عوّامة",
@@ -54779,9 +55055,17 @@
      "name": "خريطة كنز",
      "desc": "اقرأها لتضع علامة X. احفر عند X لتجد صندوقًا."
     },
+    "item-coffer": {
+     "name": "خزانة العناصر",
+     "desc": "تكلّف جمرًا خلال ساعة الجمر. اختر عنصرًا."
+    },
     "mash-pylon": {
      "name": "عمود الهريس",
      "desc": "اصل إليه قبل أن يغرق: تُحدث ضرباتك ضررًا ثلاثيًا وتكبر لمدة 30 ث."
+    },
+    "mystery-coffer": {
+     "name": "خزانة الغموض",
+     "desc": "تكلّف جمرًا خلال ساعة الجمر. تحوي صندوقًا: اختر مكافأة واحدة."
     },
     "thiefs-shrine": {
      "name": "مزار اللص",
@@ -54791,6 +55075,10 @@
     "volt-pylon": {
      "name": "عمود الفولت",
      "desc": "اصل إليه قبل أن يغرق: يصعق البرق الآفات حولك لمدة 30 ث."
+    },
+    "weapon-coffer": {
+     "name": "خزانة الأسلحة",
+     "desc": "تكلّف جمرًا خلال ساعة الجمر. اختر ترقية سلاح."
     }
    },
    "setRule": {
@@ -56376,7 +56664,7 @@
     "husky": {
      "name": "پژواک",
      "breed": "هاسکی سیبری",
-     "desc": "هر چند ثانیه زوزه می‌کشد و همه‌ی سگ‌های دیگر گله‌تان فوراً دست به کار می‌شوند."
+     "desc": "هر چند ثانیه زوزه می‌کشد و بیشتر سگ‌های دیگر گله‌تان فوراً دست به کار می‌شوند."
     },
     "newfoundland": {
      "name": "بویه",
@@ -57056,9 +57344,17 @@
      "name": "نقشه‌ی گنج",
      "desc": "بخوانیدش تا یک X علامت بخورد. سر X را بکنید تا به صندوق برسید."
     },
+    "item-coffer": {
+     "name": "صندوقچه‌ی آیتم",
+     "desc": "در ساعت اخگر اخگر می‌خواهد. یک آیتم انتخاب کنید."
+    },
     "mash-pylon": {
      "name": "ستون پوره",
      "desc": "پیش از فرو رفتن برس: ضربه‌هایت تا 30 ثانیه سه برابر آسیب می‌زنند و بزرگ‌تر می‌شوند."
+    },
+    "mystery-coffer": {
+     "name": "صندوقچه‌ی رازآلود",
+     "desc": "در ساعت اخگر اخگر می‌خواهد. یک صندوق دارد: یک جایزه انتخاب کنید."
     },
     "thiefs-shrine": {
      "name": "معبد دزد",
@@ -57068,6 +57364,10 @@
     "volt-pylon": {
      "name": "ستون ولت",
      "desc": "پیش از فرو رفتن برس: تا 30 ثانیه آذرخش به آفت‌های اطرافت می‌زند."
+    },
+    "weapon-coffer": {
+     "name": "صندوقچه‌ی سلاح",
+     "desc": "در ساعت اخگر اخگر می‌خواهد. یک ارتقای سلاح انتخاب کنید."
     }
    },
    "setRule": {
@@ -58653,7 +58953,7 @@
     "husky": {
      "name": "הד",
      "breed": "האסקי סיבירי",
-     "desc": "מיילל כל כמה שניות, וכל כלב אחר בלהקה שלך פועל מיד."
+     "desc": "מיילל כל כמה שניות, ורוב הכלבים האחרים בלהקה שלך פועלים מיד."
     },
     "newfoundland": {
      "name": "מצוף",
@@ -59333,9 +59633,17 @@
      "name": "מפת אוצר",
      "desc": "קוראים אותה כדי לסמן X. חופרים ב־X כדי למצוא תיבה."
     },
+    "item-coffer": {
+     "name": "תיבונת פריטים",
+     "desc": "עולה גחלים בשעת הגחלים. בוחרים פריט."
+    },
     "mash-pylon": {
      "name": "עמוד מחית",
      "desc": "הגיעו לפני שהוא שוקע: המכות שלכם גורמות נזק משולש וגדלות למשך 30 שנ׳."
+    },
+    "mystery-coffer": {
+     "name": "תיבונת מסתורין",
+     "desc": "עולה גחלים בשעת הגחלים. מכילה תיבה: בוחרים פרס אחד."
     },
     "thiefs-shrine": {
      "name": "מקדש הגנב",
@@ -59345,6 +59653,10 @@
     "volt-pylon": {
      "name": "עמוד וולט",
      "desc": "הגיעו לפני שהוא שוקע: ברקים מכים במזיקים סביבכם למשך 30 שנ׳."
+    },
+    "weapon-coffer": {
+     "name": "תיבונת נשק",
+     "desc": "עולה גחלים בשעת הגחלים. בוחרים שדרוג נשק."
     }
    },
    "setRule": {
@@ -60930,7 +61242,7 @@
     "husky": {
      "name": "گونج",
      "breed": "سائبیرین ہسکی",
-     "desc": "ہر چند سیکنڈ بعد ہُوک لگاتا ہے، اور آپ کی ٹولی کا ہر دوسرا کتا فوراً حرکت میں آتا ہے۔"
+     "desc": "ہر چند سیکنڈ بعد ہُوک لگاتا ہے، اور ٹولی کے بیشتر دوسرے کتے فوراً حرکت میں آتے ہیں۔"
     },
     "newfoundland": {
      "name": "تیرو",
@@ -61610,9 +61922,17 @@
      "name": "خزانے کا نقشہ",
      "desc": "X کا نشان لگانے کے لیے اسے پڑھیں۔ صندوق کے لیے X پر کھودیں۔"
     },
+    "item-coffer": {
+     "name": "آئٹم صندوقچی",
+     "desc": "انگاروں کی گھڑی میں انگارے لگتے ہیں۔ ایک آئٹم چنیں۔"
+    },
     "mash-pylon": {
      "name": "میش پائلن",
      "desc": "ڈوبنے سے پہلے پہنچیں: 30 سیکنڈ تک آپ کے وار تین گنا نقصان کرتے ہیں اور بڑے ہو جاتے ہیں۔"
+    },
+    "mystery-coffer": {
+     "name": "پراسرار صندوقچی",
+     "desc": "انگاروں کی گھڑی میں انگارے لگتے ہیں۔ اندر ایک صندوق: ایک انعام چنیں۔"
     },
     "thiefs-shrine": {
      "name": "چور کا طلسم",
@@ -61622,6 +61942,10 @@
     "volt-pylon": {
      "name": "وولٹ پائلن",
      "desc": "ڈوبنے سے پہلے پہنچیں: 30 سیکنڈ تک آپ کے آس پاس کے کیڑوں پر بجلی گرتی ہے۔"
+    },
+    "weapon-coffer": {
+     "name": "ہتھیار صندوقچی",
+     "desc": "انگاروں کی گھڑی میں انگارے لگتے ہیں۔ ایک ہتھیار اپ گریڈ چنیں۔"
     }
    },
    "setRule": {
@@ -61681,143 +62005,143 @@
   "index": {
    "url": "https://tibo.dog/data/v1/index.json",
    "bytes": 18987,
-   "sha256": "472b2a9bf42bc69477ad98e055e98f9abcb8b5ecadbb664df57905c0935a7a1b"
+   "sha256": "be8fc9cf2a1c38d45d20adeac8b36b7a427e0cbedd11f69a9d27d7ac94a67def"
   },
   "locales": {
    "en": {
     "url": "https://tibo.dog/data/v1/text/en.json",
-    "bytes": 62713,
-    "sha256": "1dce468048ddae773ce8d3fd55369f8bff0a0c12dddd4551a80ed61db240b28a"
+    "bytes": 63043,
+    "sha256": "b2889425c34604e095edf79c349d996e9b035c6e18b7fb1530b54917366b34f0"
    },
    "zh-CN": {
     "url": "https://tibo.dog/data/v1/text/zh-CN.json",
-    "bytes": 61831,
-    "sha256": "077799de0da35b01e1d31a3e4fb0b69bb8b451592be3e7be31f3c1dc7aa00f99"
+    "bytes": 62139,
+    "sha256": "368b53e6b7def7ffa20deb3a2abef35b609bbfdd72735c2188adf72cc1874f92"
    },
    "zh-TW": {
     "url": "https://tibo.dog/data/v1/text/zh-TW.json",
-    "bytes": 62113,
-    "sha256": "befcf26184c9c511e162b271073705d50658fda4f6e7b123040b22223afc1893"
+    "bytes": 62424,
+    "sha256": "c9598585b7d1ceaa7eb80a2815c26c4a1f42e638a5776052dd3de7400aa1c2e7"
    },
    "ja": {
     "url": "https://tibo.dog/data/v1/text/ja.json",
-    "bytes": 75786,
-    "sha256": "481400449da199da60f21929d24874734e603f92980b769c46c18dc2825618fc"
+    "bytes": 76199,
+    "sha256": "c58ececf8e374c5036577f531a6dc7977a47f78a8cef9757d4de75189f0a415e"
    },
    "ko": {
     "url": "https://tibo.dog/data/v1/text/ko.json",
-    "bytes": 76119,
-    "sha256": "f09c49a2809df70b3e062634a6b6fafa242d584cfc4272e516c691d9acbc079b"
+    "bytes": 76564,
+    "sha256": "a73472e330ab0f82003d67ccc60d12a63bbef0abb36e5d8dcd4783737ffdfe6c"
    },
    "es": {
     "url": "https://tibo.dog/data/v1/text/es.json",
-    "bytes": 70962,
-    "sha256": "e015db5e2a00fdc6dd350722a6157f5b96e65565d6779b0f0a7b826fe64b0c30"
+    "bytes": 71359,
+    "sha256": "629d89a0f4336dcb3fe4a4fc304c8f317967c7710eb7f6d351eeeb8e1d61cc6d"
    },
    "hi": {
     "url": "https://tibo.dog/data/v1/text/hi.json",
-    "bytes": 131608,
-    "sha256": "54ee4174f90f30435744d9ba834ae57b07a35b4016df98b6da247d8ef8f3b028"
+    "bytes": 132327,
+    "sha256": "20dd62de15a1ba5ad553233a45dfc2bf7b31e302b72679085b1e0f46bf1907b5"
    },
    "de": {
     "url": "https://tibo.dog/data/v1/text/de.json",
-    "bytes": 70157,
-    "sha256": "dc0daa6a159791152b372d1af8385ee9fd22dac443ce75ff9bdaad0492779d7c"
+    "bytes": 70522,
+    "sha256": "2df6177c1e4ec2c912c27afdc3b5b9c272606ce3ef4ffae5f4481d46fa8d16a7"
    },
    "fr": {
     "url": "https://tibo.dog/data/v1/text/fr.json",
-    "bytes": 73655,
-    "sha256": "4ee1d42df0028df5c9e558965f18d5c12ab58cef68a6fa1322483c4de8376c7a"
+    "bytes": 74082,
+    "sha256": "22cebd291b3a0ebb40dc3df7268c5474cd5c97d2440cd8c51eb43734389db94e"
    },
    "pt": {
     "url": "https://tibo.dog/data/v1/text/pt.json",
-    "bytes": 69479,
-    "sha256": "12c1e13919b695d28a76ae032f7b0e25aacaddbbd64006e028e78679bdaa454a"
+    "bytes": 69844,
+    "sha256": "f9f3ffbd6f5166e95ba69dc5940ee5387eb94b2ae911b42bdbcb956fcc7b792e"
    },
    "tr": {
     "url": "https://tibo.dog/data/v1/text/tr.json",
-    "bytes": 72065,
-    "sha256": "6f1b33ca9c38183d1fb2a4120c1d79e6d746620858c961f925fb8e2c860a78c4"
+    "bytes": 72382,
+    "sha256": "5a2ce2d4c559a6740329a8a27a13e64edbfa129e838ae39f294b797f96685e0d"
    },
    "id": {
     "url": "https://tibo.dog/data/v1/text/id.json",
-    "bytes": 69139,
-    "sha256": "f0278e47dbbf4f4f9ac7b1e56e5e86a264cea5269132e2725c0fed4552ecc816"
+    "bytes": 69458,
+    "sha256": "ed2239c9810d1634babec1d22b7a3e353b0ae33ffa37209c881c6f20735f1ed4"
    },
    "ru": {
     "url": "https://tibo.dog/data/v1/text/ru.json",
-    "bytes": 103363,
-    "sha256": "97ff8a34367e9ad6d1e2d05a139bc0f6c0f6f918077643e00c1759ecb19301fc"
+    "bytes": 103909,
+    "sha256": "c1ea7365cd21e6b62cd702e656452d45d643f831d4940a73ce5bee6093413e8e"
    },
    "ms": {
     "url": "https://tibo.dog/data/v1/text/ms.json",
-    "bytes": 71512,
-    "sha256": "7c4a3a81bf2b37ac0307c55e537642b6965dce5bafb2c8f2750baec0f5c717b4"
+    "bytes": 71842,
+    "sha256": "17d47e3b7d669a1d1f23da7a0542ccab1d09e8c2d2b6f267f0ea810384d03f69"
    },
    "fil": {
     "url": "https://tibo.dog/data/v1/text/fil.json",
-    "bytes": 75517,
-    "sha256": "f1c71481b24ac8ec2fcb628048c2ab0194b5d3c0c77326ca9c27b0d3d565047d"
+    "bytes": 75879,
+    "sha256": "2318725db1bb9c223f0f7e32317e84a9a656fcca07d395ab68e8da652897c459"
    },
    "mr": {
     "url": "https://tibo.dog/data/v1/text/mr.json",
-    "bytes": 136107,
-    "sha256": "856f4ae29ad105573fcfb1b5ce695dd640feffad3541ab3c887720746505d921"
+    "bytes": 136789,
+    "sha256": "21799c287e91902a9c0006de90a6b0feecf9da13e8ef529e62f3bb7bd9e6e7f2"
    },
    "vi": {
     "url": "https://tibo.dog/data/v1/text/vi.json",
-    "bytes": 76309,
-    "sha256": "ed465f3f90dfee8f84df55c0abcd73fb2f22603c2fe573c6aca4df8111ea40de"
+    "bytes": 76740,
+    "sha256": "6f8c847ad0c27a69bc0d9962e9a2413dc3294adb49702659299eb913ac105ad5"
    },
    "te": {
     "url": "https://tibo.dog/data/v1/text/te.json",
-    "bytes": 143231,
-    "sha256": "0ff15fb8f682060d56ecdde0321e44c109f0acfc76aa7079c56404a944f4b5bc"
+    "bytes": 144030,
+    "sha256": "2ee354530f0ce8dd0da45f2aca95cf38a8064f684853075b0b0ebd1040cacef5"
    },
    "ta": {
     "url": "https://tibo.dog/data/v1/text/ta.json",
-    "bytes": 156108,
-    "sha256": "24e49e9e762a49bcf4a879cc2030bbf3a51b7da3a07adcce2dee72559393d521"
+    "bytes": 156913,
+    "sha256": "fb50e16c5da6aa4a00bca1681b7efa6615a90caeaa9d78e0cd81e44830d345ae"
    },
    "bn": {
     "url": "https://tibo.dog/data/v1/text/bn.json",
-    "bytes": 132739,
-    "sha256": "c6e6824c9ec212a6f259ef6baf6b37b9510f2724c109be0b7b5f451e993b85e1"
+    "bytes": 133469,
+    "sha256": "603e12d3fadf5db28062aee59ddc997dcd6a992f2ed17082bd82739d07e44691"
    },
    "th": {
     "url": "https://tibo.dog/data/v1/text/th.json",
-    "bytes": 127783,
-    "sha256": "c69c2f9e229a59e431b2accabddea8f1a9f389de78114380584a90febdbe1e71"
+    "bytes": 128549,
+    "sha256": "2c0a4d3b63f6d516ec88d90dbf936d38a43d35d28aa02a929fef407b4820e80f"
    },
    "ha": {
     "url": "https://tibo.dog/data/v1/text/ha.json",
-    "bytes": 71946,
-    "sha256": "1be35b6716cfbb470eb9870666c101b67b21234dd27ac5dd74ae4854f7bee9f9"
+    "bytes": 72305,
+    "sha256": "d60b2c00d909d3a670a32036c4500d32dae7f9078c4c9f1b4218d522be1545f3"
    },
    "pcm": {
     "url": "https://tibo.dog/data/v1/text/pcm.json",
-    "bytes": 66114,
-    "sha256": "f3c53e22bce2780beb6134760ac73dc4da91e12ca697decedc50c6f65432098f"
+    "bytes": 66441,
+    "sha256": "1f9783b2edd82eba3d0e1981fe836d90a3a2f70dfcbf2eece4739c7f765a906e"
    },
    "ar": {
     "url": "https://tibo.dog/data/v1/text/ar.json",
-    "bytes": 86842,
-    "sha256": "842ab96b8db06d5bdf89e9348ef1848e4150f567b01e7ad1e2bf1bc37503b552"
+    "bytes": 87309,
+    "sha256": "941f2e00383f853b436fb1edfe6858cdb58e5dee2dd6c7e33add7e63dc2f7835"
    },
    "fa": {
     "url": "https://tibo.dog/data/v1/text/fa.json",
-    "bytes": 102052,
-    "sha256": "061f23d1bde1d711397caf364625be2808d7c2121395a5ef6c6c3bc51dc08dbd"
+    "bytes": 102556,
+    "sha256": "feaa35cab7a3c5468f184a19546f26d7f299635a7b7b9248d3ce416267f15ca1"
    },
    "he": {
     "url": "https://tibo.dog/data/v1/text/he.json",
-    "bytes": 86379,
-    "sha256": "412af5b502290ac383428b4a0a52098d0d033610bad89ff785d37b23ad2eeb39"
+    "bytes": 86811,
+    "sha256": "395a5922513f97091752698ff2af6c10322f41a0ebc0a6e1307247bb6e135167"
    },
    "ur": {
     "url": "https://tibo.dog/data/v1/text/ur.json",
-    "bytes": 98323,
-    "sha256": "606a249ca08d15271a7318c4925986f41cd9a0d2d511a990846176c6e60e1615"
+    "bytes": 98840,
+    "sha256": "8a7ae7e1149d19005f4ba6741b9b6cd303989e1c8082c6dce31e2b8450ce2a42"
    }
   }
  }
