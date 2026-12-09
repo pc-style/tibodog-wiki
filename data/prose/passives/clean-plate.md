@@ -4,9 +4,9 @@ Clean Plate builds temporary crit points while Tibo avoids damage. It has **two 
 
 ## How it works
 
-- **Build one tier at a time.** At passive level 2, a fresh empty plate reaches one tier at 5 seconds and two at 10 seconds. With no other crit sources these give about 10.7% and 19.4% actual crit chance, not 12% and 24%. <small>[sim-DCMgNg4B.js: `i<n.level&&e.tick-t.since>=m(r.seconds)&&(i+=1,t.since=e.tick)`]</small>
-- **Use the shared crit curve.** Charged points join [Hot Sauce](/passives/hot-sauce), items and blessings before diminishing returns. Weapon-specific crit bonuses, such as [Gratin Arc's](/weapons/gratin-arc), are added afterwards. <small>[sim-DCMgNg4B.js: `dn(e.loadout.totals.critChance+t.critRaw,mi.critK)`]</small>
-- **Avoid actual HP loss.** Invulnerable or rejected hits do not shed a tier. Positive damage does, including terrain/hazard damage; this differs from [Whip's](/dogs/whippet) normal-hit tug trigger. One hit at two charged tiers leaves one. Further damage at zero cannot make the bonus negative. <small>[sim-DCMgNg4B.js: `e.moreVariety!==void 0&&d>0&&ol().hurt(e)`]</small>
+- **Build one tier at a time.** At passive level 2, a fresh empty plate reaches one tier at 5 seconds and two at 10 seconds. With no other crit sources these give about 10.7% and 19.4% actual crit chance, not 12% and 24%. <small>[sim-1PAEEbPa.js: `i<n.level&&e.tick-t.since>=D(r.seconds)&&(i+=1,t.since=e.tick)`]</small>
+- **Use the shared crit curve.** Charged points join [Hot Sauce](/passives/hot-sauce), items and blessings before diminishing returns. Weapon-specific crit bonuses, such as [Gratin Arc's](/weapons/gratin-arc), are added afterwards. <small>[sim-1PAEEbPa.js: `an(e.loadout.totals.critChance+t.critRaw,li.critK)`]</small>
+- **Avoid actual HP loss.** Invulnerable or rejected hits do not shed a tier. Positive damage does, including terrain/hazard damage; this differs from [Whip's](/dogs/whippet) normal-hit tug trigger. One hit at two charged tiers leaves one. Further damage at zero cannot make the bonus negative. <small>[sim-1PAEEbPa.js: `e.moreVariety!==void 0&&d>0&&rl().hurt(e)`]</small>
 
 ## Tips
 

@@ -956,6 +956,24 @@
  "content.gear.crown-of-plenty.name": [
   "Crown of Plenty"
  ],
+ "content.gear.dawn-valkyrie-boots.name": [
+  "Dawn Greaves"
+ ],
+ "content.gear.dawn-valkyrie-hat.name": [
+  "Winged Helm"
+ ],
+ "content.gear.dawn-valkyrie-legs.name": [
+  "Dawn Tassets"
+ ],
+ "content.gear.ember-ronin-chest.name": [
+  "Ember Cuirass"
+ ],
+ "content.gear.ember-ronin-hat.name": [
+  "Ember Kabuto"
+ ],
+ "content.gear.ember-ronin-legs.name": [
+  "Ember Hakama"
+ ],
  "content.gear.ember-striders.desc": [
   "Shots pierce one more enemy."
  ],
@@ -1006,6 +1024,15 @@
  ],
  "content.gear.garden-clogs.name": [
   "Garden Clogs"
+ ],
+ "content.gear.gravecaller-boots.name": [
+  "Gravecaller's Treads"
+ ],
+ "content.gear.gravecaller-chest.name": [
+  "Gravecaller's Ribs"
+ ],
+ "content.gear.gravecaller-hat.name": [
+  "Gravecaller's Cowl"
  ],
  "content.gear.harvest-vest.name": [
   "Harvest Vest"
@@ -1114,6 +1141,15 @@
  "content.gear.peel-leggings.name": [
   "Peel Leggings"
  ],
+ "content.gear.prism-magus-boots.name": [
+  "Prism Slippers"
+ ],
+ "content.gear.prism-magus-chest.name": [
+  "Prism Robe"
+ ],
+ "content.gear.prism-magus-hat.name": [
+  "Prism Halo"
+ ],
  "content.gear.sack-tunic.name": [
   "Sack Tunic"
  ],
@@ -1147,14 +1183,32 @@
  "content.gear.straw-hat.name": [
   "Straw Hat"
  ],
+ "content.gear.wyrm-hoarder-boots.name": [
+  "Wyrm Talons"
+ ],
+ "content.gear.wyrm-hoarder-chest.name": [
+  "Wyrm Hauberk"
+ ],
+ "content.gear.wyrm-hoarder-legs.name": [
+  "Wyrm Tassets"
+ ],
  "content.gearSet.bog-witch.name": [
   "Bog Witch"
  ],
  "content.gearSet.buccaneer.name": [
   "Buccaneer"
  ],
+ "content.gearSet.dawn-valkyrie.name": [
+  "Dawn Valkyrie"
+ ],
+ "content.gearSet.ember-ronin.name": [
+  "Ember Ronin"
+ ],
  "content.gearSet.fry-cook.name": [
   "Fry Cook"
+ ],
+ "content.gearSet.gravecaller.name": [
+  "Gravecaller"
  ],
  "content.gearSet.iron-skillet.name": [
   "Iron Skillet"
@@ -1165,11 +1219,17 @@
  "content.gearSet.pack-ranger.name": [
   "Pack Ranger"
  ],
+ "content.gearSet.prism-magus.name": [
+  "Prism Magus"
+ ],
  "content.gearSet.space-farmer.name": [
   "Space Farmer"
  ],
  "content.gearSet.storm-sage.name": [
   "Storm Sage"
+ ],
+ "content.gearSet.wyrm-hoarder.name": [
+  "Wyrm Hoarder"
  ],
  "content.item.all-seeing-spud.desc": [
   "35% of kills send 4 potato eyes that pierce through enemies."
@@ -2011,6 +2071,12 @@
  "content.rune.fry-sentry-rush-hour.desc": [
   "Holds, then sets down twice as many."
  ],
+ "content.rune.fry-sentry-rush-hour.fallback": [
+  "+35% damage per shot."
+ ],
+ "content.rune.fry-sentry-rush-hour.fitted": [
+  "Holds, then sets down twice as many. They shoot much faster."
+ ],
  "content.rune.fry-sentry-rush-hour.name": [
   "Rush Hour"
  ],
@@ -2053,17 +2119,26 @@
  "content.rune.root-spikes-big-root.desc": [
   "One huge spike, not many."
  ],
+ "content.rune.root-spikes-big-root.fallback": [
+  "+35% damage per hit."
+ ],
  "content.rune.root-spikes-big-root.name": [
   "Big Root"
  ],
  "content.rune.root-spikes-deep-roots.desc": [
   "Spikes hit the biggest pests first."
  ],
+ "content.rune.root-spikes-deep-roots.fallback": [
+  "+35% damage per hit."
+ ],
  "content.rune.root-spikes-deep-roots.name": [
   "Deep Roots"
  ],
  "content.rune.root-spikes-root-quake.desc": [
   "Every third burst is huge."
+ ],
+ "content.rune.root-spikes-root-quake.fallback": [
+  "+35% damage per hit."
  ],
  "content.rune.root-spikes-root-quake.name": [
   "Root Quake"
@@ -2131,6 +2206,9 @@
  "content.rune.spud-cannon-bullseye.desc": [
   "Shells aim at the biggest pest."
  ],
+ "content.rune.spud-cannon-bullseye.fallback": [
+  "+35% damage per shot."
+ ],
  "content.rune.spud-cannon-bullseye.name": [
   "Bullseye"
  ],
@@ -2148,6 +2226,9 @@
  ],
  "content.rune.spud-lob-hot-landing.desc": [
   "Potatoes burst where they land."
+ ],
+ "content.rune.spud-lob-hot-landing.fallback": [
+  "+35% damage per shot."
  ],
  "content.rune.spud-lob-hot-landing.name": [
   "Hot Landing"
@@ -2179,17 +2260,26 @@
  "content.rune.steam-vent-big-pot.desc": [
   "Steam spreads much wider."
  ],
+ "content.rune.steam-vent-big-pot.fallback": [
+  "+35% damage per hit."
+ ],
  "content.rune.steam-vent-big-pot.name": [
   "Big Pot"
  ],
  "content.rune.steam-vent-rolling-boil.desc": [
   "Steam pulses much faster."
  ],
+ "content.rune.steam-vent-rolling-boil.fallback": [
+  "+35% damage per hit."
+ ],
  "content.rune.steam-vent-rolling-boil.name": [
   "Rolling Boil"
  ],
  "content.rune.steam-vent-scald.desc": [
   "Steam hurts elites and bosses much more."
+ ],
+ "content.rune.steam-vent-scald.fallback": [
+  "+35% damage per hit."
  ],
  "content.rune.steam-vent-scald.name": [
   "Scald"
@@ -2230,6 +2320,28 @@
  "content.rune.tot-toss-tot-sniper.name": [
   "Tot Sniper"
  ],
+ "content.setRule.convergence.desc": [
+  "Convergence: a pest hit by ",
+  [
+   "types"
+  ],
+  " kinds of weapon within ",
+  [
+   "window"
+  ],
+  " s bursts, dealing ",
+  [
+   "damage"
+  ],
+  "% of those hits to pests nearby"
+ ],
+ "content.setRule.dawn-ward.desc": [
+  "Ward: each elite you kill forges a ward, up to ",
+  [
+   "max"
+  ],
+  ". A ward takes your next hit and bursts"
+ ],
  "content.setRule.event-horizon.desc": [
   "Event Horizon: orbiting bodies erase small enemy bullets, each once per ",
   [
@@ -2248,6 +2360,53 @@
    "cap"
   ],
   "%"
+ ],
+ "content.setRule.flame-cut.desc": [
+  "Flame Cut: hit a burning pest again and its fire bursts onto pests within ",
+  [
+   "radius"
+  ]
+ ],
+ "content.setRule.flame-cut.label": [
+  "1 in ",
+  [
+   "every"
+  ],
+  " melee hits sets a pest burning"
+ ],
+ "content.setRule.grave-call.desc": [
+  "Grave Call: every ",
+  [
+   "every"
+  ],
+  " kills raise a skull wraith that hunts for ",
+  [
+   "sec"
+  ],
+  " s, up to ",
+  [
+   "max"
+  ],
+  ". Its bites hit for ",
+  [
+   "bite"
+  ],
+  "× your strongest summon weapon"
+ ],
+ "content.setRule.hoard.desc": [
+  "Hoard: +",
+  [
+   "gain"
+  ],
+  "% damage for every ",
+  [
+   "step"
+  ],
+  " gold you carry, up to +",
+  [
+   "cap"
+  ],
+  "%. Spending gold lowers it."
  ],
  "content.setRule.hold-the-line.desc": [
   "Hold the Line: armor up to ",

@@ -2991,5 +2991,16 @@
   "updated": "2026-12-07T23:25:37Z",
   "changes": "Open World runs get a Bounty Board (three gold-paying tasks, a Bounty Cache for all three by 12:00) and a 2-minute Cinder Hour with three cinder coffers. Ten journal fixes, including the Story Frenzy countdown and Echo's wording.",
   "evidence": "Journal adds 12 next notes (407 notes/23 dates/187 codes, full and panel match). Source: bounties and cinders parts in the default Update 2 list, sim bounty/cinder/coffer/cache logic, new bounty-board/bounty-text chunks, boot art and Frenzy-bar gating; other hunks are refactors with unchanged values. Current-engine probes: 9 seeds draw 3 distinct bounties and Cinder Hour 2:38-4:22; Story initializes neither; crate bounty at 5:00 paid 60; two full Cinder Hours burned 81/108. Ordinary runs identical on old/new (eq-a/b/c). Session 0e07b7e5, shadow 2026-12-07T23-10-55-000Z-5dcc6423."
+ },
+ {
+  "seen": "2026-12-09",
+  "main": "main-1DzM6hIY.js",
+  "boot": "boot-1DYbXOxN.js",
+  "sim": "sim-1PAEEbPa.js",
+  "commit": "8a2e712c8e4a",
+  "status": "reviewed",
+  "updated": "2026-12-09T01:12:06Z",
+  "changes": "Five new gear sets: Gravecaller (skull wraiths), Ember Ronin (Flame Cut), Wyrm Hoarder (damage from carried gold), Prism Magus (three-class bursts) and Dawn Valkyrie (elite-kill wards). Rune cards now word some runes per weapon, and about 45 journal fixes.",
+  "evidence": "Official data adds rune fitted/fallback text; the validator now accepts exactly those two fields (regression test). Journal: 57 next notes (45 new, 12 kept), shadow full/panel browser passed. Source: new set rules in generated chunks, old eight rules unchanged but moved; Daily set rotation from day 20799 includes the new sets. Fit test replica matches journal: fallback only on Fry Brigade, Root Current, Spud Artillery, Grease Fire. Original-engine probes (wiki/s1/s2): Hoard x1.06 per 1,000 gold to x2.2 cap; one wraith per 60 kills; Flame Cut from two pieces; Convergence 3x recorded hits; ward bursts 8x40 floor. Logic review of 105 sim/36 boot hunks found no undocumented gameplay change; Trading Post/Transmute base offers, gear backup and banner queue prose updated; 45 quotes re-cited."
  }
 ]

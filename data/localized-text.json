@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "game": {
-  "version": "050c9b8",
-  "commit": "050c9b836d1ec2e6e7e80a0567d9842267e95628"
+  "version": "8a2e712",
+  "commit": "8a2e712c8e4a1ebc169386c724fa62da6e836cde"
  },
- "simVersion": "2f0d84a46641211f",
+ "simVersion": "69e3f3b73b736b44",
  "locales": [
   {
    "tag": "en",
@@ -1914,7 +1914,9 @@
     },
     "fry-sentry-rush-hour": {
      "name": "Rush Hour",
-     "desc": "Holds, then sets down twice as many."
+     "desc": "Holds, then sets down twice as many.",
+     "fitted": "Holds, then sets down twice as many. They shoot much faster.",
+     "fallback": "+35% damage per shot."
     },
     "gravy-boat-big-spill": {
      "name": "Big Spill",
@@ -1942,15 +1944,18 @@
     },
     "root-spikes-big-root": {
      "name": "Big Root",
-     "desc": "One huge spike, not many."
+     "desc": "One huge spike, not many.",
+     "fallback": "+35% damage per hit."
     },
     "root-spikes-deep-roots": {
      "name": "Deep Roots",
-     "desc": "Spikes hit the biggest pests first."
+     "desc": "Spikes hit the biggest pests first.",
+     "fallback": "+35% damage per hit."
     },
     "root-spikes-root-quake": {
      "name": "Root Quake",
-     "desc": "Every third burst is huge."
+     "desc": "Every third burst is huge.",
+     "fallback": "+35% damage per hit."
     },
     "rosti-disc-big-rosti": {
      "name": "Big Rösti",
@@ -1994,7 +1999,8 @@
     },
     "spud-cannon-bullseye": {
      "name": "Bullseye",
-     "desc": "Shells aim at the biggest pest."
+     "desc": "Shells aim at the biggest pest.",
+     "fallback": "+35% damage per shot."
     },
     "spud-cannon-volley-fire": {
      "name": "Volley Fire",
@@ -2006,7 +2012,8 @@
     },
     "spud-lob-hot-landing": {
      "name": "Hot Landing",
-     "desc": "Potatoes burst where they land."
+     "desc": "Potatoes burst where they land.",
+     "fallback": "+35% damage per shot."
     },
     "spud-lob-wide-lob": {
      "name": "Wide Lob",
@@ -2026,15 +2033,18 @@
     },
     "steam-vent-big-pot": {
      "name": "Big Pot",
-     "desc": "Steam spreads much wider."
+     "desc": "Steam spreads much wider.",
+     "fallback": "+35% damage per hit."
     },
     "steam-vent-rolling-boil": {
      "name": "Rolling Boil",
-     "desc": "Steam pulses much faster."
+     "desc": "Steam pulses much faster.",
+     "fallback": "+35% damage per hit."
     },
     "steam-vent-scald": {
      "name": "Scald",
-     "desc": "Steam hurts elites and bosses much more."
+     "desc": "Steam hurts elites and bosses much more.",
+     "fallback": "+35% damage per hit."
     },
     "tater-pup-big-pup": {
      "name": "Big Pup",
@@ -2235,6 +2245,24 @@
      "name": "Crown of Plenty",
      "desc": "Shot weapons fire one more projectile."
     },
+    "dawn-valkyrie-boots": {
+     "name": "Dawn Greaves"
+    },
+    "dawn-valkyrie-hat": {
+     "name": "Winged Helm"
+    },
+    "dawn-valkyrie-legs": {
+     "name": "Dawn Tassets"
+    },
+    "ember-ronin-chest": {
+     "name": "Ember Cuirass"
+    },
+    "ember-ronin-hat": {
+     "name": "Ember Kabuto"
+    },
+    "ember-ronin-legs": {
+     "name": "Ember Hakama"
+    },
     "ember-striders": {
      "name": "Ember Striders",
      "desc": "Shots pierce one more enemy."
@@ -2257,6 +2285,15 @@
     },
     "garden-clogs": {
      "name": "Garden Clogs"
+    },
+    "gravecaller-boots": {
+     "name": "Gravecaller's Treads"
+    },
+    "gravecaller-chest": {
+     "name": "Gravecaller's Ribs"
+    },
+    "gravecaller-hat": {
+     "name": "Gravecaller's Cowl"
     },
     "harvest-vest": {
      "name": "Harvest Vest"
@@ -2316,6 +2353,15 @@
     "peel-leggings": {
      "name": "Peel Leggings"
     },
+    "prism-magus-boots": {
+     "name": "Prism Slippers"
+    },
+    "prism-magus-chest": {
+     "name": "Prism Robe"
+    },
+    "prism-magus-hat": {
+     "name": "Prism Halo"
+    },
     "sack-tunic": {
      "name": "Sack Tunic"
     },
@@ -2347,6 +2393,15 @@
     "straw-hat": {
      "name": "Straw Hat"
     },
+    "wyrm-hoarder-boots": {
+     "name": "Wyrm Talons"
+    },
+    "wyrm-hoarder-chest": {
+     "name": "Wyrm Hauberk"
+    },
+    "wyrm-hoarder-legs": {
+     "name": "Wyrm Tassets"
+    },
     "hoarfrost-mantle": {
      "name": "Hoarfrost Mantle",
      "desc": "Each Flash Freeze hit rimes its target and nearby pests while the frost lasts. Rimed foes take 25% more damage from every weapon.",
@@ -2360,8 +2415,17 @@
     "buccaneer": {
      "name": "Buccaneer"
     },
+    "dawn-valkyrie": {
+     "name": "Dawn Valkyrie"
+    },
+    "ember-ronin": {
+     "name": "Ember Ronin"
+    },
     "fry-cook": {
      "name": "Fry Cook"
+    },
+    "gravecaller": {
+     "name": "Gravecaller"
     },
     "iron-skillet": {
      "name": "Iron Skillet"
@@ -2372,11 +2436,17 @@
     "pack-ranger": {
      "name": "Pack Ranger"
     },
+    "prism-magus": {
+     "name": "Prism Magus"
+    },
     "space-farmer": {
      "name": "Space Farmer"
     },
     "storm-sage": {
      "name": "Storm Sage"
+    },
+    "wyrm-hoarder": {
+     "name": "Wyrm Hoarder"
     }
    },
    "varietyPlace": {
@@ -2435,8 +2505,24 @@
     }
    },
    "setRule": {
+    "convergence": {
+     "desc": "Convergence: a pest hit by {types} kinds of weapon within {window} s bursts, dealing {damage}% of those hits to pests nearby"
+    },
+    "dawn-ward": {
+     "desc": "Ward: each elite you kill forges a ward, up to {max}. A ward takes your next hit and bursts"
+    },
     "event-horizon": {
      "desc": "Event Horizon: orbiting bodies erase small enemy bullets, each once per {dim} s. Each erase: +{gain}% orbit damage for {sec} s, up to +{cap}%"
+    },
+    "flame-cut": {
+     "desc": "Flame Cut: hit a burning pest again and its fire bursts onto pests within {radius}",
+     "label": "1 in {every} melee hits sets a pest burning"
+    },
+    "grave-call": {
+     "desc": "Grave Call: every {every} kills raise a skull wraith that hunts for {sec} s, up to {max}. Its bites hit for {bite}× your strongest summon weapon"
+    },
+    "hoard": {
+     "desc": "Hoard: +{gain}% damage for every {step} gold you carry, up to +{cap}%. Spending gold lowers it."
     },
     "hold-the-line": {
      "desc": "Hold the Line: armor up to {cap}, pests in melee reach take a free swing for {swing}× damage, and the dash becomes Brace; dash again to break out",
@@ -4203,7 +4289,9 @@
     },
     "fry-sentry-rush-hour": {
      "name": "高峰时段",
-     "desc": "蓄力后一次放下两倍数量。"
+     "desc": "蓄力后一次放下两倍数量。",
+     "fitted": "蓄力后一次放下两倍数量。哨塔射速快得多。",
+     "fallback": "每发伤害+35%。"
     },
     "gravy-boat-big-spill": {
      "name": "当头一泼",
@@ -4231,15 +4319,18 @@
     },
     "root-spikes-big-root": {
      "name": "大树根",
-     "desc": "一根巨刺，而非多根。"
+     "desc": "一根巨刺，而非多根。",
+     "fallback": "每次命中伤害+35%。"
     },
     "root-spikes-deep-roots": {
      "name": "根深蒂固",
-     "desc": "根刺优先扎最大的害虫。"
+     "desc": "根刺优先扎最大的害虫。",
+     "fallback": "每次命中伤害+35%。"
     },
     "root-spikes-root-quake": {
      "name": "根震",
-     "desc": "每三次爆发有一次超大。"
+     "desc": "每三次爆发有一次超大。",
+     "fallback": "每次命中伤害+35%。"
     },
     "rosti-disc-big-rosti": {
      "name": "巨型薯饼",
@@ -4283,7 +4374,8 @@
     },
     "spud-cannon-bullseye": {
      "name": "正中靶心",
-     "desc": "炮弹瞄准最大的害虫。"
+     "desc": "炮弹瞄准最大的害虫。",
+     "fallback": "每发伤害+35%。"
     },
     "spud-cannon-volley-fire": {
      "name": "齐射",
@@ -4295,7 +4387,8 @@
     },
     "spud-lob-hot-landing": {
      "name": "热辣落地",
-     "desc": "土豆落地就爆开。"
+     "desc": "土豆落地就爆开。",
+     "fallback": "每发伤害+35%。"
     },
     "spud-lob-wide-lob": {
      "name": "广抛",
@@ -4315,15 +4408,18 @@
     },
     "steam-vent-big-pot": {
      "name": "大锅",
-     "desc": "蒸汽扩散得宽得多。"
+     "desc": "蒸汽扩散得宽得多。",
+     "fallback": "每次命中伤害+35%。"
     },
     "steam-vent-rolling-boil": {
      "name": "大火滚开",
-     "desc": "蒸汽喷发快得多。"
+     "desc": "蒸汽喷发快得多。",
+     "fallback": "每次命中伤害+35%。"
     },
     "steam-vent-scald": {
      "name": "烫伤",
-     "desc": "蒸汽对精英和首领伤害大增。"
+     "desc": "蒸汽对精英和首领伤害大增。",
+     "fallback": "每次命中伤害+35%。"
     },
     "tater-pup-big-pup": {
      "name": "大狗狗",
@@ -4524,6 +4620,24 @@
      "name": "丰饶王冠",
      "desc": "射击武器多发射一个投射物。"
     },
+    "dawn-valkyrie-boots": {
+     "name": "黎明护胫"
+    },
+    "dawn-valkyrie-hat": {
+     "name": "羽翼头盔"
+    },
+    "dawn-valkyrie-legs": {
+     "name": "黎明腿裙"
+    },
+    "ember-ronin-chest": {
+     "name": "余烬胸甲"
+    },
+    "ember-ronin-hat": {
+     "name": "余烬兜"
+    },
+    "ember-ronin-legs": {
+     "name": "余烬袴"
+    },
     "ember-striders": {
      "name": "余烬行者",
      "desc": "射击可多穿透一个敌人。"
@@ -4546,6 +4660,15 @@
     },
     "garden-clogs": {
      "name": "园艺木屐"
+    },
+    "gravecaller-boots": {
+     "name": "唤墓者战靴"
+    },
+    "gravecaller-chest": {
+     "name": "唤墓者肋甲"
+    },
+    "gravecaller-hat": {
+     "name": "唤墓者兜帽"
     },
     "harvest-vest": {
      "name": "丰收背心"
@@ -4605,6 +4728,15 @@
     "peel-leggings": {
      "name": "薯皮紧身裤"
     },
+    "prism-magus-boots": {
+     "name": "棱镜便鞋"
+    },
+    "prism-magus-chest": {
+     "name": "棱镜长袍"
+    },
+    "prism-magus-hat": {
+     "name": "棱镜光环"
+    },
     "sack-tunic": {
      "name": "麻袋短袍"
     },
@@ -4636,6 +4768,15 @@
     "straw-hat": {
      "name": "草帽"
     },
+    "wyrm-hoarder-boots": {
+     "name": "龙爪战靴"
+    },
+    "wyrm-hoarder-chest": {
+     "name": "龙鳞锁甲"
+    },
+    "wyrm-hoarder-legs": {
+     "name": "龙鳞腿甲"
+    },
     "hoarfrost-mantle": {
      "name": "霜华斗篷",
      "desc": "急冻每次命中，都会在寒气持续时让目标和附近害虫结霜。结霜的敌人受到所有武器的伤害增加25%。",
@@ -4649,8 +4790,17 @@
     "buccaneer": {
      "name": "海盗"
     },
+    "dawn-valkyrie": {
+     "name": "黎明女武神"
+    },
+    "ember-ronin": {
+     "name": "余烬浪人"
+    },
     "fry-cook": {
      "name": "薯条厨师"
+    },
+    "gravecaller": {
+     "name": "唤墓者"
     },
     "iron-skillet": {
      "name": "铁锅"
@@ -4661,11 +4811,17 @@
     "pack-ranger": {
      "name": "狗队游侠"
     },
+    "prism-magus": {
+     "name": "棱镜法师"
+    },
     "space-farmer": {
      "name": "太空农夫"
     },
     "storm-sage": {
      "name": "风暴贤者"
+    },
+    "wyrm-hoarder": {
+     "name": "龙藏守财者"
     }
    },
    "varietyPlace": {
@@ -4724,8 +4880,24 @@
     }
    },
    "setRule": {
+    "convergence": {
+     "desc": "汇聚：{window}秒内被{types}种武器击中的害虫会爆裂，对附近害虫造成这些攻击伤害的{damage}%"
+    },
+    "dawn-ward": {
+     "desc": "守护印：每击杀一只精英就锻造一枚守护印，最多{max}枚。守护印替你挡下下一次攻击并爆开"
+    },
     "event-horizon": {
      "desc": "事件视界：环绕物抹除小型敌方子弹，每个环绕物每 {dim} 秒一次。每次抹除：环绕伤害 +{gain}%，持续 {sec} 秒，最多 +{cap}%"
+    },
+    "flame-cut": {
+     "desc": "烈焰斩：再次击中燃烧的害虫，它身上的火会爆向{radius}以内的害虫",
+     "label": "每{every}次近战命中有1次点燃害虫"
+    },
+    "grave-call": {
+     "desc": "墓之呼唤：每击杀{every}个敌人唤起一个骷髅怨灵，猎杀{sec}秒，最多{max}个。它的撕咬造成你最强召唤武器{bite}倍的伤害"
+    },
+    "hoard": {
+     "desc": "宝藏：身上每有{step}金币，伤害+{gain}%，最多+{cap}%。花掉金币会降低。"
     },
     "hold-the-line": {
      "desc": "坚守阵线：护甲最多{cap}，近战范围内的害虫白挨一击{swing}倍伤害，冲刺变为架势；再次冲刺即可脱身",
@@ -6492,7 +6664,9 @@
     },
     "fry-sentry-rush-hour": {
      "name": "尖峰時段",
-     "desc": "蓄力後一次放下兩倍數量。"
+     "desc": "蓄力後一次放下兩倍數量。",
+     "fitted": "蓄力後一次放下兩倍數量。哨塔射速快得多。",
+     "fallback": "每發傷害+35%。"
     },
     "gravy-boat-big-spill": {
      "name": "當頭一潑",
@@ -6520,15 +6694,18 @@
     },
     "root-spikes-big-root": {
      "name": "大樹根",
-     "desc": "一根巨刺，而非多根。"
+     "desc": "一根巨刺，而非多根。",
+     "fallback": "每次命中傷害+35%。"
     },
     "root-spikes-deep-roots": {
      "name": "根深蒂固",
-     "desc": "根刺優先扎最大的害蟲。"
+     "desc": "根刺優先扎最大的害蟲。",
+     "fallback": "每次命中傷害+35%。"
     },
     "root-spikes-root-quake": {
      "name": "根震",
-     "desc": "每三次爆發有一次超大。"
+     "desc": "每三次爆發有一次超大。",
+     "fallback": "每次命中傷害+35%。"
     },
     "rosti-disc-big-rosti": {
      "name": "巨型薯餅",
@@ -6572,7 +6749,8 @@
     },
     "spud-cannon-bullseye": {
      "name": "正中紅心",
-     "desc": "砲彈瞄準最大的害蟲。"
+     "desc": "砲彈瞄準最大的害蟲。",
+     "fallback": "每發傷害+35%。"
     },
     "spud-cannon-volley-fire": {
      "name": "齊射",
@@ -6584,7 +6762,8 @@
     },
     "spud-lob-hot-landing": {
      "name": "熱辣落地",
-     "desc": "馬鈴薯落地就炸開。"
+     "desc": "馬鈴薯落地就炸開。",
+     "fallback": "每發傷害+35%。"
     },
     "spud-lob-wide-lob": {
      "name": "廣拋",
@@ -6604,15 +6783,18 @@
     },
     "steam-vent-big-pot": {
      "name": "大鍋",
-     "desc": "蒸氣擴散得寬得多。"
+     "desc": "蒸氣擴散得寬得多。",
+     "fallback": "每次命中傷害+35%。"
     },
     "steam-vent-rolling-boil": {
      "name": "大火滾開",
-     "desc": "蒸氣噴發快得多。"
+     "desc": "蒸氣噴發快得多。",
+     "fallback": "每次命中傷害+35%。"
     },
     "steam-vent-scald": {
      "name": "燙傷",
-     "desc": "蒸氣對菁英和頭目傷害大增。"
+     "desc": "蒸氣對菁英和頭目傷害大增。",
+     "fallback": "每次命中傷害+35%。"
     },
     "tater-pup-big-pup": {
      "name": "大狗狗",
@@ -6813,6 +6995,24 @@
      "name": "豐饒薯冠",
      "desc": "射擊武器多射出一發投射物。"
     },
+    "dawn-valkyrie-boots": {
+     "name": "黎明脛甲"
+    },
+    "dawn-valkyrie-hat": {
+     "name": "羽翼頭盔"
+    },
+    "dawn-valkyrie-legs": {
+     "name": "黎明腿裙"
+    },
+    "ember-ronin-chest": {
+     "name": "餘燼胸甲"
+    },
+    "ember-ronin-hat": {
+     "name": "餘燼兜"
+    },
+    "ember-ronin-legs": {
+     "name": "餘燼袴"
+    },
     "ember-striders": {
      "name": "餘燼大步靴",
      "desc": "子彈多穿透一個敵人。"
@@ -6835,6 +7035,15 @@
     },
     "garden-clogs": {
      "name": "園藝木屐"
+    },
+    "gravecaller-boots": {
+     "name": "喚墓者戰靴"
+    },
+    "gravecaller-chest": {
+     "name": "喚墓者肋甲"
+    },
+    "gravecaller-hat": {
+     "name": "喚墓者兜帽"
     },
     "harvest-vest": {
      "name": "豐收背心"
@@ -6894,6 +7103,15 @@
     "peel-leggings": {
      "name": "薯皮綁腿"
     },
+    "prism-magus-boots": {
+     "name": "稜鏡便鞋"
+    },
+    "prism-magus-chest": {
+     "name": "稜鏡長袍"
+    },
+    "prism-magus-hat": {
+     "name": "稜鏡光環"
+    },
     "sack-tunic": {
      "name": "麻袋上衣"
     },
@@ -6925,6 +7143,15 @@
     "straw-hat": {
      "name": "草帽"
     },
+    "wyrm-hoarder-boots": {
+     "name": "龍爪戰靴"
+    },
+    "wyrm-hoarder-chest": {
+     "name": "龍鱗鎖甲"
+    },
+    "wyrm-hoarder-legs": {
+     "name": "龍鱗腿甲"
+    },
     "hoarfrost-mantle": {
      "name": "霜華斗篷",
      "desc": "急凍每次命中，都會在寒氣持續時讓目標和附近害蟲結霜。結霜的敵人受到所有武器的傷害增加25%。",
@@ -6938,8 +7165,17 @@
     "buccaneer": {
      "name": "海盜"
     },
+    "dawn-valkyrie": {
+     "name": "黎明女武神"
+    },
+    "ember-ronin": {
+     "name": "餘燼浪人"
+    },
     "fry-cook": {
      "name": "炸物廚師"
+    },
+    "gravecaller": {
+     "name": "喚墓者"
     },
     "iron-skillet": {
      "name": "鐵鍋"
@@ -6950,11 +7186,17 @@
     "pack-ranger": {
      "name": "狗狗隊遊俠"
     },
+    "prism-magus": {
+     "name": "稜鏡法師"
+    },
     "space-farmer": {
      "name": "太空農夫"
     },
     "storm-sage": {
      "name": "風暴賢者"
+    },
+    "wyrm-hoarder": {
+     "name": "龍藏守財者"
     }
    },
    "varietyPlace": {
@@ -7013,8 +7255,24 @@
     }
    },
    "setRule": {
+    "convergence": {
+     "desc": "匯聚：{window}秒內被{types}種武器擊中的害蟲會爆裂，對附近害蟲造成這些攻擊傷害的{damage}%"
+    },
+    "dawn-ward": {
+     "desc": "守護印：每擊殺一隻菁英就鍛造一枚守護印，最多{max}枚。守護印替你擋下下一次攻擊並爆開"
+    },
     "event-horizon": {
      "desc": "事件視界：環繞物抹除小型敵方子彈，每個環繞物每 {dim} 秒一次。每次抹除：環繞傷害 +{gain}%，持續 {sec} 秒，最多 +{cap}%"
+    },
+    "flame-cut": {
+     "desc": "烈焰斬：再次擊中燃燒的害蟲，牠身上的火會爆向{radius}以內的害蟲",
+     "label": "每{every}次近戰命中有1次點燃害蟲"
+    },
+    "grave-call": {
+     "desc": "墓之呼喚：每擊殺{every}個敵人喚起一個骷髏怨靈，獵殺{sec}秒，最多{max}個。它的撕咬造成你最強召喚武器{bite}倍的傷害"
+    },
+    "hoard": {
+     "desc": "寶藏：身上每有{step}金幣，傷害+{gain}%，最多+{cap}%。花掉金幣會降低。"
     },
     "hold-the-line": {
      "desc": "堅守陣線：護甲最多{cap}，近戰範圍內的害蟲白挨一擊{swing}倍傷害，衝刺變為架勢；再次衝刺即可脫身",
@@ -8781,7 +9039,9 @@
     },
     "fry-sentry-rush-hour": {
      "name": "ラッシュアワー",
-     "desc": "溜めてから2倍の数を置く。"
+     "desc": "溜めてから2倍の数を置く。",
+     "fitted": "溜めてから2倍の数を置く。番兵はずっと短い間隔で撃つ。",
+     "fallback": "弾1発のダメージ+35%。"
     },
     "gravy-boat-big-spill": {
      "name": "大物ぶっかけ",
@@ -8809,15 +9069,18 @@
     },
     "root-spikes-big-root": {
      "name": "大根",
-     "desc": "たくさんではなく巨大なトゲ1本。"
+     "desc": "たくさんではなく巨大なトゲ1本。",
+     "fallback": "一撃ダメージ+35%。"
     },
     "root-spikes-deep-roots": {
      "name": "根深い",
-     "desc": "トゲが大きい害虫から先に刺す。"
+     "desc": "トゲが大きい害虫から先に刺す。",
+     "fallback": "一撃ダメージ+35%。"
     },
     "root-spikes-root-quake": {
      "name": "根っこ地震",
-     "desc": "3回に1回、噴出が巨大になる。"
+     "desc": "3回に1回、噴出が巨大になる。",
+     "fallback": "一撃ダメージ+35%。"
     },
     "rosti-disc-big-rosti": {
      "name": "ビッグロスティ",
@@ -8861,7 +9124,8 @@
     },
     "spud-cannon-bullseye": {
      "name": "ど真ん中",
-     "desc": "弾が一番大きい害虫を狙う。"
+     "desc": "弾が一番大きい害虫を狙う。",
+     "fallback": "弾1発のダメージ+35%。"
     },
     "spud-cannon-volley-fire": {
      "name": "一斉射撃",
@@ -8873,7 +9137,8 @@
     },
     "spud-lob-hot-landing": {
      "name": "アツアツ着地",
-     "desc": "ジャガイモが落ちた場所で破裂する。"
+     "desc": "ジャガイモが落ちた場所で破裂する。",
+     "fallback": "弾1発のダメージ+35%。"
     },
     "spud-lob-wide-lob": {
      "name": "ワイド投げ",
@@ -8893,15 +9158,18 @@
     },
     "steam-vent-big-pot": {
      "name": "大鍋",
-     "desc": "蒸気がずっと広がる。"
+     "desc": "蒸気がずっと広がる。",
+     "fallback": "一撃ダメージ+35%。"
     },
     "steam-vent-rolling-boil": {
      "name": "グツグツ",
-     "desc": "蒸気がずっと速く噴く。"
+     "desc": "蒸気がずっと速く噴く。",
+     "fallback": "一撃ダメージ+35%。"
     },
     "steam-vent-scald": {
      "name": "やけど",
-     "desc": "蒸気がエリートとボスにずっと効く。"
+     "desc": "蒸気がエリートとボスにずっと効く。",
+     "fallback": "一撃ダメージ+35%。"
     },
     "tater-pup-big-pup": {
      "name": "大型犬",
@@ -9102,6 +9370,24 @@
      "name": "豊作の冠",
      "desc": "射撃武器の弾が1発増える。"
     },
+    "dawn-valkyrie-boots": {
+     "name": "暁の脛当て"
+    },
+    "dawn-valkyrie-hat": {
+     "name": "翼の兜"
+    },
+    "dawn-valkyrie-legs": {
+     "name": "暁の草摺"
+    },
+    "ember-ronin-chest": {
+     "name": "熾火の胸甲"
+    },
+    "ember-ronin-hat": {
+     "name": "熾火の兜"
+    },
+    "ember-ronin-legs": {
+     "name": "熾火の袴"
+    },
     "ember-striders": {
      "name": "熾火のブーツ",
      "desc": "弾が敵をさらに1体貫通する。"
@@ -9124,6 +9410,15 @@
     },
     "garden-clogs": {
      "name": "庭仕事の木靴"
+    },
+    "gravecaller-boots": {
+     "name": "墓呼びの足具"
+    },
+    "gravecaller-chest": {
+     "name": "墓呼びの肋鎧"
+    },
+    "gravecaller-hat": {
+     "name": "墓呼びの頭巾"
     },
     "harvest-vest": {
      "name": "収穫のベスト"
@@ -9183,6 +9478,15 @@
     "peel-leggings": {
      "name": "芋皮のレギンス"
     },
+    "prism-magus-boots": {
+     "name": "プリズムのスリッパ"
+    },
+    "prism-magus-chest": {
+     "name": "プリズムのローブ"
+    },
+    "prism-magus-hat": {
+     "name": "プリズムの光輪"
+    },
     "sack-tunic": {
      "name": "麻袋のチュニック"
     },
@@ -9214,6 +9518,15 @@
     "straw-hat": {
      "name": "麦わら帽子"
     },
+    "wyrm-hoarder-boots": {
+     "name": "竜の鉤爪"
+    },
+    "wyrm-hoarder-chest": {
+     "name": "竜の鎖帷子"
+    },
+    "wyrm-hoarder-legs": {
+     "name": "竜の草摺"
+    },
     "hoarfrost-mantle": {
      "name": "霜の外套",
      "desc": "瞬間冷凍が当たるたび、冷気が続く間、標的と周りの害虫に霜が降りる。霜の降りた敵は、全武器から受けるダメージが25%増える。",
@@ -9227,8 +9540,17 @@
     "buccaneer": {
      "name": "海賊"
     },
+    "dawn-valkyrie": {
+     "name": "暁のワルキューレ"
+    },
+    "ember-ronin": {
+     "name": "熾火の浪人"
+    },
     "fry-cook": {
      "name": "揚げ職人"
+    },
+    "gravecaller": {
+     "name": "墓呼び"
     },
     "iron-skillet": {
      "name": "鉄のスキレット"
@@ -9239,11 +9561,17 @@
     "pack-ranger": {
      "name": "群れのレンジャー"
     },
+    "prism-magus": {
+     "name": "プリズム魔導士"
+    },
     "space-farmer": {
      "name": "宇宙農夫"
     },
     "storm-sage": {
      "name": "嵐の賢者"
+    },
+    "wyrm-hoarder": {
+     "name": "竜の蓄財者"
     }
    },
    "varietyPlace": {
@@ -9302,8 +9630,24 @@
     }
    },
    "setRule": {
+    "convergence": {
+     "desc": "収束：{window}秒以内に{types}種類の武器が当たった害虫は破裂し、それらの攻撃の{damage}%を周りの害虫に与える"
+    },
+    "dawn-ward": {
+     "desc": "守護印：エリートを倒すたびに守護印を1つ得る（最大{max}）。守護印は次の一撃を受け止めて弾ける"
+    },
     "event-horizon": {
      "desc": "事象の地平線：周回する物体が小さな敵弾を消す（各物体{dim}秒に1回）。1回ごとに周回ダメージ+{gain}%（{sec}秒、最大+{cap}%）"
+    },
+    "flame-cut": {
+     "desc": "炎斬り：燃えている害虫をもう一度攻撃すると、炎が{radius}以内の害虫に弾け飛ぶ",
+     "label": "近接攻撃{every}回に1回、害虫を燃やす"
+    },
+    "grave-call": {
+     "desc": "墓呼び：{every}体倒すごとに髑髏の亡霊が起き上がり、{sec}秒間狩る（最大{max}）。噛みつきは最強の召喚武器の{bite}倍のダメージ"
+    },
+    "hoard": {
+     "desc": "財宝：所持ゴールド{step}ごとにダメージ+{gain}%（最大+{cap}%）。ゴールドを使うと下がる。"
     },
     "hold-the-line": {
      "desc": "踏ん張り：防御は最大{cap}、近接範囲の害虫に{swing}倍ダメージの無料の一撃、ダッシュは構えに変わる、もう一度ダッシュで構えを解いて飛び出す",
@@ -11070,7 +11414,9 @@
     },
     "fry-sentry-rush-hour": {
      "name": "러시아워",
-     "desc": "모았다가 두 배로 놓습니다."
+     "desc": "모았다가 두 배로 놓습니다.",
+     "fitted": "모았다가 두 배로 놓습니다. 보초가 훨씬 자주 쏩니다.",
+     "fallback": "발당 피해 +35%."
     },
     "gravy-boat-big-spill": {
      "name": "왕창 쏟기",
@@ -11098,15 +11444,18 @@
     },
     "root-spikes-big-root": {
      "name": "왕뿌리",
-     "desc": "여러 개 대신 거대한 가시 하나."
+     "desc": "여러 개 대신 거대한 가시 하나.",
+     "fallback": "타격당 피해 +35%."
     },
     "root-spikes-deep-roots": {
      "name": "깊은 뿌리",
-     "desc": "가시가 큰 해충부터 찌릅니다."
+     "desc": "가시가 큰 해충부터 찌릅니다.",
+     "fallback": "타격당 피해 +35%."
     },
     "root-spikes-root-quake": {
      "name": "뿌리 지진",
-     "desc": "세 번째 분출마다 거대해집니다."
+     "desc": "세 번째 분출마다 거대해집니다.",
+     "fallback": "타격당 피해 +35%."
     },
     "rosti-disc-big-rosti": {
      "name": "왕 뢰스티",
@@ -11150,7 +11499,8 @@
     },
     "spud-cannon-bullseye": {
      "name": "명중",
-     "desc": "포탄이 가장 큰 해충을 노립니다."
+     "desc": "포탄이 가장 큰 해충을 노립니다.",
+     "fallback": "발당 피해 +35%."
     },
     "spud-cannon-volley-fire": {
      "name": "일제 사격",
@@ -11162,7 +11512,8 @@
     },
     "spud-lob-hot-landing": {
      "name": "뜨거운 착지",
-     "desc": "감자가 떨어진 곳에서 터집니다."
+     "desc": "감자가 떨어진 곳에서 터집니다.",
+     "fallback": "발당 피해 +35%."
     },
     "spud-lob-wide-lob": {
      "name": "넓게 던지기",
@@ -11182,15 +11533,18 @@
     },
     "steam-vent-big-pot": {
      "name": "큰 솥",
-     "desc": "증기가 훨씬 넓게 퍼집니다."
+     "desc": "증기가 훨씬 넓게 퍼집니다.",
+     "fallback": "타격당 피해 +35%."
     },
     "steam-vent-rolling-boil": {
      "name": "팔팔 끓이기",
-     "desc": "증기가 훨씬 빠르게 뿜어집니다."
+     "desc": "증기가 훨씬 빠르게 뿜어집니다.",
+     "fallback": "타격당 피해 +35%."
     },
     "steam-vent-scald": {
      "name": "화상",
-     "desc": "엘리트와 보스에게 증기 피해가 훨씬 큽니다."
+     "desc": "엘리트와 보스에게 증기 피해가 훨씬 큽니다.",
+     "fallback": "타격당 피해 +35%."
     },
     "tater-pup-big-pup": {
      "name": "큰 강아지",
@@ -11391,6 +11745,24 @@
      "name": "풍요의 왕관",
      "desc": "사격 무기가 투사체를 1개 더 발사합니다."
     },
+    "dawn-valkyrie-boots": {
+     "name": "새벽의 정강이받이"
+    },
+    "dawn-valkyrie-hat": {
+     "name": "날개 투구"
+    },
+    "dawn-valkyrie-legs": {
+     "name": "새벽의 허벅지 갑옷"
+    },
+    "ember-ronin-chest": {
+     "name": "잉걸불 흉갑"
+    },
+    "ember-ronin-hat": {
+     "name": "잉걸불 카부토"
+    },
+    "ember-ronin-legs": {
+     "name": "잉걸불 하카마"
+    },
     "ember-striders": {
      "name": "잉걸불 장화",
      "desc": "탄이 적을 하나 더 관통합니다."
@@ -11413,6 +11785,15 @@
     },
     "garden-clogs": {
      "name": "정원 나막신"
+    },
+    "gravecaller-boots": {
+     "name": "묘지 소환사의 장화"
+    },
+    "gravecaller-chest": {
+     "name": "묘지 소환사의 갈비뼈"
+    },
+    "gravecaller-hat": {
+     "name": "묘지 소환사의 두건"
     },
     "harvest-vest": {
      "name": "수확 조끼"
@@ -11472,6 +11853,15 @@
     "peel-leggings": {
      "name": "껍질 레깅스"
     },
+    "prism-magus-boots": {
+     "name": "프리즘 덧신"
+    },
+    "prism-magus-chest": {
+     "name": "프리즘 로브"
+    },
+    "prism-magus-hat": {
+     "name": "프리즘 후광"
+    },
     "sack-tunic": {
      "name": "자루 튜닉"
     },
@@ -11503,6 +11893,15 @@
     "straw-hat": {
      "name": "밀짚모자"
     },
+    "wyrm-hoarder-boots": {
+     "name": "용의 발톱"
+    },
+    "wyrm-hoarder-chest": {
+     "name": "용의 사슬 갑옷"
+    },
+    "wyrm-hoarder-legs": {
+     "name": "용의 허벅지 갑옷"
+    },
     "hoarfrost-mantle": {
      "name": "서리 망토",
      "desc": "순간 냉동이 적중할 때마다 냉기가 남아 있는 동안 대상과 주변 해충에 서리가 내립니다. 서리 내린 적은 모든 무기에게서 25% 더 많은 피해를 받습니다.",
@@ -11516,8 +11915,17 @@
     "buccaneer": {
      "name": "해적"
     },
+    "dawn-valkyrie": {
+     "name": "새벽의 발키리"
+    },
+    "ember-ronin": {
+     "name": "잉걸불 로닌"
+    },
     "fry-cook": {
      "name": "튀김 요리사"
+    },
+    "gravecaller": {
+     "name": "묘지 소환사"
     },
     "iron-skillet": {
      "name": "무쇠 프라이팬"
@@ -11528,11 +11936,17 @@
     "pack-ranger": {
      "name": "무리 레인저"
     },
+    "prism-magus": {
+     "name": "프리즘 마도사"
+    },
     "space-farmer": {
      "name": "우주 농부"
     },
     "storm-sage": {
      "name": "폭풍 현자"
+    },
+    "wyrm-hoarder": {
+     "name": "용의 수전노"
     }
    },
    "varietyPlace": {
@@ -11591,8 +12005,24 @@
     }
    },
    "setRule": {
+    "convergence": {
+     "desc": "수렴: {window}초 안에 {types}종류의 무기에 맞은 해충은 터지며, 그 공격들의 {damage}% 피해를 주변 해충에게 줍니다"
+    },
+    "dawn-ward": {
+     "desc": "수호 인장: 엘리트를 처치할 때마다 인장 1개 획득, 최대 {max}개. 인장은 다음 공격을 막고 터집니다"
+    },
     "event-horizon": {
      "desc": "사건의 지평선: 궤도 물체가 작은 적 탄환을 지운다 (물체마다 {dim}초에 한 번). 지울 때마다 {sec}초간 궤도 피해 +{gain}%, 최대 +{cap}%"
+    },
+    "flame-cut": {
+     "desc": "화염 베기: 불타는 해충을 다시 타격하면 불길이 {radius} 안의 해충에게 터져 나갑니다",
+     "label": "근접 타격 {every}번 중 1번이 해충에게 불을 붙입니다"
+    },
+    "grave-call": {
+     "desc": "무덤의 부름: {every}마리를 처치할 때마다 해골 망령이 일어나 {sec}초 동안 사냥합니다(최대 {max}). 망령의 물어뜯기는 가장 강한 소환 무기의 {bite}배 피해를 줍니다"
+    },
+    "hoard": {
+     "desc": "보물: 가진 골드 {step}마다 피해 +{gain}%, 최대 +{cap}%. 골드를 쓰면 줄어듭니다."
     },
     "hold-the-line": {
      "desc": "버티기: 방어력 최대 {cap}, 근접 범위 안의 해충은 {swing}배 피해의 공짜 일격을 맞고, 대시는 방어 자세가 되며, 다시 대시하면 자세를 풀고 빠져나갑니다",
@@ -13359,7 +13789,9 @@
     },
     "fry-sentry-rush-hour": {
      "name": "Hora pico",
-     "desc": "Espera y coloca el doble."
+     "desc": "Espera y coloca el doble.",
+     "fitted": "Espera y coloca el doble. Los centinelas disparan mucho más seguido.",
+     "fallback": "+35% de daño por disparo."
     },
     "gravy-boat-big-spill": {
      "name": "Gran derrame",
@@ -13387,15 +13819,18 @@
     },
     "root-spikes-big-root": {
      "name": "Gran raíz",
-     "desc": "Una púa enorme, no muchas."
+     "desc": "Una púa enorme, no muchas.",
+     "fallback": "+35% de daño por golpe."
     },
     "root-spikes-deep-roots": {
      "name": "Raíces profundas",
-     "desc": "Golpea primero a las plagas más grandes."
+     "desc": "Golpea primero a las plagas más grandes.",
+     "fallback": "+35% de daño por golpe."
     },
     "root-spikes-root-quake": {
      "name": "Sismo de raíz",
-     "desc": "Cada tercera erupción es enorme."
+     "desc": "Cada tercera erupción es enorme.",
+     "fallback": "+35% de daño por golpe."
     },
     "rosti-disc-big-rosti": {
      "name": "Gran rösti",
@@ -13439,7 +13874,8 @@
     },
     "spud-cannon-bullseye": {
      "name": "Diana",
-     "desc": "Tiros a la plaga más grande."
+     "desc": "Tiros a la plaga más grande.",
+     "fallback": "+35% de daño por disparo."
     },
     "spud-cannon-volley-fire": {
      "name": "Fuego en ráfaga",
@@ -13451,7 +13887,8 @@
     },
     "spud-lob-hot-landing": {
      "name": "Papa caliente",
-     "desc": "Las papas estallan al caer."
+     "desc": "Las papas estallan al caer.",
+     "fallback": "+35% de daño por disparo."
     },
     "spud-lob-wide-lob": {
      "name": "Tiro abierto",
@@ -13471,15 +13908,18 @@
     },
     "steam-vent-big-pot": {
      "name": "Ollota",
-     "desc": "El vapor se extiende mucho más."
+     "desc": "El vapor se extiende mucho más.",
+     "fallback": "+35% de daño por golpe."
     },
     "steam-vent-rolling-boil": {
      "name": "Hervor a tope",
-     "desc": "El vapor pulsa mucho más rápido."
+     "desc": "El vapor pulsa mucho más rápido.",
+     "fallback": "+35% de daño por golpe."
     },
     "steam-vent-scald": {
      "name": "Escaldada",
-     "desc": "El vapor daña mucho más a élites y jefes."
+     "desc": "El vapor daña mucho más a élites y jefes.",
+     "fallback": "+35% de daño por golpe."
     },
     "tater-pup-big-pup": {
      "name": "Perrote",
@@ -13680,6 +14120,24 @@
      "name": "Corona de la abundancia",
      "desc": "Las armas de disparo lanzan un proyectil más."
     },
+    "dawn-valkyrie-boots": {
+     "name": "Grebas del alba"
+    },
+    "dawn-valkyrie-hat": {
+     "name": "Yelmo alado"
+    },
+    "dawn-valkyrie-legs": {
+     "name": "Escarcelas del alba"
+    },
+    "ember-ronin-chest": {
+     "name": "Coraza de brasas"
+    },
+    "ember-ronin-hat": {
+     "name": "Kabuto de brasas"
+    },
+    "ember-ronin-legs": {
+     "name": "Hakama de brasas"
+    },
     "ember-striders": {
      "name": "Zancadas de brasa",
      "desc": "Los disparos atraviesan a un enemigo más."
@@ -13702,6 +14160,15 @@
     },
     "garden-clogs": {
      "name": "Zuecos de jardín"
+    },
+    "gravecaller-boots": {
+     "name": "Botas de llamatumbas"
+    },
+    "gravecaller-chest": {
+     "name": "Costillar de llamatumbas"
+    },
+    "gravecaller-hat": {
+     "name": "Capucha de llamatumbas"
     },
     "harvest-vest": {
      "name": "Chaleco de cosecha"
@@ -13761,6 +14228,15 @@
     "peel-leggings": {
      "name": "Mallas de cáscara"
     },
+    "prism-magus-boots": {
+     "name": "Babuchas prismáticas"
+    },
+    "prism-magus-chest": {
+     "name": "Túnica prismática"
+    },
+    "prism-magus-hat": {
+     "name": "Halo prismático"
+    },
     "sack-tunic": {
      "name": "Túnica de costal"
     },
@@ -13792,6 +14268,15 @@
     "straw-hat": {
      "name": "Sombrero de paja"
     },
+    "wyrm-hoarder-boots": {
+     "name": "Garras de sierpe"
+    },
+    "wyrm-hoarder-chest": {
+     "name": "Cota de sierpe"
+    },
+    "wyrm-hoarder-legs": {
+     "name": "Escarcelas de sierpe"
+    },
     "hoarfrost-mantle": {
      "name": "Manto de escarcha",
      "desc": "Cada golpe de Congelado exprés cubre de escarcha a su objetivo y a las plagas cercanas mientras dura el frío. Los enemigos escarchados reciben un 25 % más de daño de todas las armas.",
@@ -13805,8 +14290,17 @@
     "buccaneer": {
      "name": "Bucanero"
     },
+    "dawn-valkyrie": {
+     "name": "Valquiria del alba"
+    },
+    "ember-ronin": {
+     "name": "Ronin de brasas"
+    },
     "fry-cook": {
      "name": "Cocinero de fritas"
+    },
+    "gravecaller": {
+     "name": "Llamatumbas"
     },
     "iron-skillet": {
      "name": "Sartén de hierro"
@@ -13817,11 +14311,17 @@
     "pack-ranger": {
      "name": "Rastreador de manada"
     },
+    "prism-magus": {
+     "name": "Mago prismático"
+    },
     "space-farmer": {
      "name": "Granjero espacial"
     },
     "storm-sage": {
      "name": "Sabio de la tormenta"
+    },
+    "wyrm-hoarder": {
+     "name": "Acaparador de sierpe"
     }
    },
    "varietyPlace": {
@@ -13880,8 +14380,24 @@
     }
    },
    "setRule": {
+    "convergence": {
+     "desc": "Convergencia: una plaga golpeada por {types} tipos de arma en {window} s estalla e inflige a las plagas cercanas el {damage}% del daño de esos golpes"
+    },
+    "dawn-ward": {
+     "desc": "Égida: cada élite que matas forja una égida, hasta {max}. Una égida recibe por ti el siguiente golpe y estalla"
+    },
     "event-horizon": {
      "desc": "Horizonte de sucesos: los cuerpos en órbita borran balas enemigas pequeñas, cada uno una vez cada {dim} s. Cada borrado: +{gain}% de daño orbital durante {sec} s, hasta +{cap}%"
+    },
+    "flame-cut": {
+     "desc": "Corte ígneo: golpea otra vez a una plaga en llamas y su fuego estalla sobre las plagas a menos de {radius}",
+     "label": "1 de cada {every} golpes cuerpo a cuerpo prende fuego a una plaga"
+    },
+    "grave-call": {
+     "desc": "Llamada de la tumba: cada {every} bajas se alza un espectro calavera que caza durante {sec} s, hasta {max}. Sus mordiscos golpean con {bite}× tu arma de invocación más fuerte"
+    },
+    "hoard": {
+     "desc": "Tesoro: +{gain}% de daño por cada {step} de oro que llevas, hasta +{cap}%. Gastar oro lo reduce."
     },
     "hold-the-line": {
      "desc": "Mantener la línea: armadura hasta {cap}, las plagas al alcance cuerpo a cuerpo reciben un golpe gratis con {swing}× de daño y el impulso se vuelve Aguante; vuelve a impulsarte para romperlo",
@@ -15648,7 +16164,9 @@
     },
     "fry-sentry-rush-hour": {
      "name": "भीड़ का वक़्त",
-     "desc": "रुककर दोगुने संतरी रखता है।"
+     "desc": "रुककर दोगुने संतरी रखता है।",
+     "fitted": "रुककर दोगुने संतरी रखता है। संतरी कहीं ज़्यादा बार गोली चलाते हैं।",
+     "fallback": "हर शॉट पर +35% डैमेज।"
     },
     "gravy-boat-big-spill": {
      "name": "बड़ा छलकाव",
@@ -15676,15 +16194,18 @@
     },
     "root-spikes-big-root": {
      "name": "बड़ी जड़",
-     "desc": "कई नहीं, एक विशाल कांटा।"
+     "desc": "कई नहीं, एक विशाल कांटा।",
+     "fallback": "हर वार पर +35% डैमेज।"
     },
     "root-spikes-deep-roots": {
      "name": "गहरी जड़ें",
-     "desc": "कांटे पहले सबसे बड़े कीटों को मारते हैं।"
+     "desc": "कांटे पहले सबसे बड़े कीटों को मारते हैं।",
+     "fallback": "हर वार पर +35% डैमेज।"
     },
     "root-spikes-root-quake": {
      "name": "जड़ भूकंप",
-     "desc": "हर तीसरा धमाका विशाल होता है।"
+     "desc": "हर तीसरा धमाका विशाल होता है।",
+     "fallback": "हर वार पर +35% डैमेज।"
     },
     "rosti-disc-big-rosti": {
      "name": "बड़ा रॉस्टी",
@@ -15728,7 +16249,8 @@
     },
     "spud-cannon-bullseye": {
      "name": "सटीक निशाना",
-     "desc": "गोले सबसे बड़े कीट पर निशाना लगाते हैं।"
+     "desc": "गोले सबसे बड़े कीट पर निशाना लगाते हैं।",
+     "fallback": "हर शॉट पर +35% डैमेज।"
     },
     "spud-cannon-volley-fire": {
      "name": "तोप बौछार",
@@ -15740,7 +16262,8 @@
     },
     "spud-lob-hot-landing": {
      "name": "गरम लैंडिंग",
-     "desc": "आलू जहाँ गिरते हैं वहीं फटते हैं।"
+     "desc": "आलू जहाँ गिरते हैं वहीं फटते हैं।",
+     "fallback": "हर शॉट पर +35% डैमेज।"
     },
     "spud-lob-wide-lob": {
      "name": "चौड़ी फेंक",
@@ -15760,15 +16283,18 @@
     },
     "steam-vent-big-pot": {
      "name": "बड़ा पतीला",
-     "desc": "भाप बहुत चौड़ी फैलती है।"
+     "desc": "भाप बहुत चौड़ी फैलती है।",
+     "fallback": "हर वार पर +35% डैमेज।"
     },
     "steam-vent-rolling-boil": {
      "name": "खौलता उबाल",
-     "desc": "भाप के झोंके बहुत तेज़ी से आते हैं।"
+     "desc": "भाप के झोंके बहुत तेज़ी से आते हैं।",
+     "fallback": "हर वार पर +35% डैमेज।"
     },
     "steam-vent-scald": {
      "name": "झुलस",
-     "desc": "भाप एलीट और बॉस को बहुत ज़्यादा झुलसाती है।"
+     "desc": "भाप एलीट और बॉस को बहुत ज़्यादा झुलसाती है।",
+     "fallback": "हर वार पर +35% डैमेज।"
     },
     "tater-pup-big-pup": {
      "name": "बड़ा पिल्ला",
@@ -15969,6 +16495,24 @@
      "name": "भरपूर फसल का ताज",
      "desc": "शॉट हथियार एक प्रोजेक्टाइल ज़्यादा दागते हैं।"
     },
+    "dawn-valkyrie-boots": {
+     "name": "भोर के पैर-कवच"
+    },
+    "dawn-valkyrie-hat": {
+     "name": "पंखदार टोप"
+    },
+    "dawn-valkyrie-legs": {
+     "name": "भोर के जांघ-कवच"
+    },
+    "ember-ronin-chest": {
+     "name": "अंगारा बख़्तर"
+    },
+    "ember-ronin-hat": {
+     "name": "अंगारा काबुतो"
+    },
+    "ember-ronin-legs": {
+     "name": "अंगारा हाकामा"
+    },
     "ember-striders": {
      "name": "अंगारी जूते",
      "desc": "शॉट एक और दुश्मन को भेदते हैं।"
@@ -15991,6 +16535,15 @@
     },
     "garden-clogs": {
      "name": "बगीचे की खड़ाऊँ"
+    },
+    "gravecaller-boots": {
+     "name": "क़ब्र पुकारक के जूते"
+    },
+    "gravecaller-chest": {
+     "name": "क़ब्र पुकारक की पसलियाँ"
+    },
+    "gravecaller-hat": {
+     "name": "क़ब्र पुकारक का कनटोप"
     },
     "harvest-vest": {
      "name": "फसल की बंडी"
@@ -16050,6 +16603,15 @@
     "peel-leggings": {
      "name": "छिलका लेगिंग्स"
     },
+    "prism-magus-boots": {
+     "name": "प्रिज़्म जूतियाँ"
+    },
+    "prism-magus-chest": {
+     "name": "प्रिज़्म चोगा"
+    },
+    "prism-magus-hat": {
+     "name": "प्रिज़्म प्रभामंडल"
+    },
     "sack-tunic": {
      "name": "बोरी कुर्ता"
     },
@@ -16081,6 +16643,15 @@
     "straw-hat": {
      "name": "फूस की टोपी"
     },
+    "wyrm-hoarder-boots": {
+     "name": "वायर्म के पंजे"
+    },
+    "wyrm-hoarder-chest": {
+     "name": "वायर्म कवच"
+    },
+    "wyrm-hoarder-legs": {
+     "name": "वायर्म के जाँघ-कवच"
+    },
     "hoarfrost-mantle": {
      "name": "पाले का लबादा",
      "desc": "फटाफट फ्रीज़ का हर वार, जब तक ठंड रहती है, अपने निशाने और पास के कीटों पर पाला जमा देता है। पाले से ढके दुश्मनों को हर हथियार से 25% ज़्यादा डैमेज होता है।",
@@ -16094,8 +16665,17 @@
     "buccaneer": {
      "name": "समुद्री डाकू"
     },
+    "dawn-valkyrie": {
+     "name": "भोर की वाल्कीरी"
+    },
+    "ember-ronin": {
+     "name": "अंगारा रोनिन"
+    },
     "fry-cook": {
      "name": "फ्राई कुक"
+    },
+    "gravecaller": {
+     "name": "क़ब्र पुकारक"
     },
     "iron-skillet": {
      "name": "लोहे की कड़ाही"
@@ -16106,11 +16686,17 @@
     "pack-ranger": {
      "name": "झुंड रेंजर"
     },
+    "prism-magus": {
+     "name": "प्रिज़्म जादूगर"
+    },
     "space-farmer": {
      "name": "अंतरिक्ष किसान"
     },
     "storm-sage": {
      "name": "तूफ़ानी ऋषि"
+    },
+    "wyrm-hoarder": {
+     "name": "वायर्म जमाखोर"
     }
    },
    "varietyPlace": {
@@ -16169,8 +16755,24 @@
     }
    },
    "setRule": {
+    "convergence": {
+     "desc": "संगम: जिस कीट पर {window} सेकंड में {types} तरह के हथियारों के वार पड़ें, वह फट जाता है और पास के कीटों को उन वारों का {damage}% डैमेज देता है"
+    },
+    "dawn-ward": {
+     "desc": "रक्षा-कवच: हर एलीट को मारने पर एक बनता है, ज़्यादा से ज़्यादा {max}। वह आप पर पड़ने वाला अगला वार झेलकर फट पड़ता है"
+    },
     "event-horizon": {
      "desc": "इवेंट होराइज़न: कक्षा में घूमते पिंड छोटी दुश्मन गोलियाँ मिटाते हैं, हर एक {dim} सेकंड में एक बार। हर मिटाने पर: {sec} सेकंड के लिए +{gain}% कक्षा डैमेज, अधिकतम +{cap}%"
+    },
+    "flame-cut": {
+     "desc": "फ़्लेम कट: जलते कीट पर दोबारा वार करने से उसकी आग {radius} के भीतर के कीटों पर फट पड़ती है",
+     "label": "हर {every} मेली वारों में से 1 किसी कीट में आग लगा देता है"
+    },
+    "grave-call": {
+     "desc": "क़ब्र की पुकार: हर {every} किल पर एक खोपड़ी-प्रेत उठकर {sec} से. तक शिकार करता है (एक साथ अधिकतम {max})। उसका काटना आपके सबसे ताक़तवर मददगार वाले हथियार का {bite}× डैमेज करता है"
+    },
+    "hoard": {
+     "desc": "खज़ाना: आपके पास हर {step} गोल्ड पर +{gain}% डैमेज, अधिकतम +{cap}%। गोल्ड खर्च करने पर यह घटता है।"
     },
     "hold-the-line": {
      "desc": "डटे रहो: कवच {cap} तक, मेली पहुँच के हर कीट को {swing} गुना डैमेज का मुफ़्त वार मिलता है, और डैश बन जाता है ढाल-टेक; फिर से डैश करके बाहर निकलो",
@@ -16193,8 +16795,8 @@
      "desc": "स्टैटिक स्टेप: चलने से चिंगारियाँ जमा होती हैं, {max} तक। हर तूफ़ानी वॉली एक खर्च करके हर वार को दूसरे कीट पर तीन गुना नुकसान के साथ बाँट देती है। चिंगारी न होने पर तूफ़ानी हथियार {slow}% धीमे रिचार्ज होते हैं"
     },
     "the-hunt": {
-     "desc": "शिकार: समन और कुत्ते नज़र में सबसे सख़्त कीट का {quarry}% ज़्यादा नुकसान से शिकार करते हैं। उसके गिरने पर वे {seconds} से. तक {howl}% तेज़ होते हैं",
-     "label": "समन और कुत्ते एलीट और बॉस को {elite}% ज़्यादा नुकसान देते हैं"
+     "desc": "शिकार: मददगार और कुत्ते नज़र में सबसे सख़्त कीट का {quarry}% ज़्यादा नुकसान से शिकार करते हैं। उसके गिरने पर वे {seconds} से. तक {howl}% तेज़ होते हैं",
+     "label": "मददगार और कुत्ते एलीट और बॉस को {elite}% ज़्यादा नुकसान देते हैं"
     }
    },
    "affix": {
@@ -17937,7 +18539,9 @@
     },
     "fry-sentry-rush-hour": {
      "name": "Stoßzeit",
-     "desc": "Hält inne, stellt dann doppelt so viele auf."
+     "desc": "Hält inne, stellt dann doppelt so viele auf.",
+     "fitted": "Hält inne, stellt dann doppelt so viele auf. Die Türme schießen viel öfter.",
+     "fallback": "+35 % Schaden pro Schuss."
     },
     "gravy-boat-big-spill": {
      "name": "Großer Klecks",
@@ -17965,15 +18569,18 @@
     },
     "root-spikes-big-root": {
      "name": "Große Wurzel",
-     "desc": "Ein riesiger Spieß statt vieler."
+     "desc": "Ein riesiger Spieß statt vieler.",
+     "fallback": "+35 % Schaden pro Treffer."
     },
     "root-spikes-deep-roots": {
      "name": "Tiefe Wurzeln",
-     "desc": "Spieße treffen die größten Schädlinge zuerst."
+     "desc": "Spieße treffen die größten Schädlinge zuerst.",
+     "fallback": "+35 % Schaden pro Treffer."
     },
     "root-spikes-root-quake": {
      "name": "Wurzelbeben",
-     "desc": "Jeder dritte Ausbruch ist riesig."
+     "desc": "Jeder dritte Ausbruch ist riesig.",
+     "fallback": "+35 % Schaden pro Treffer."
     },
     "rosti-disc-big-rosti": {
      "name": "Großes Rösti",
@@ -18017,7 +18624,8 @@
     },
     "spud-cannon-bullseye": {
      "name": "Volltreffer",
-     "desc": "Schüsse zielen auf den größten Schädling."
+     "desc": "Schüsse zielen auf den größten Schädling.",
+     "fallback": "+35 % Schaden pro Schuss."
     },
     "spud-cannon-volley-fire": {
      "name": "Salvenfeuer",
@@ -18029,7 +18637,8 @@
     },
     "spud-lob-hot-landing": {
      "name": "Heiße Landung",
-     "desc": "Kartoffeln platzen, wo sie landen."
+     "desc": "Kartoffeln platzen, wo sie landen.",
+     "fallback": "+35 % Schaden pro Schuss."
     },
     "spud-lob-wide-lob": {
      "name": "Weiter Wurf",
@@ -18049,15 +18658,18 @@
     },
     "steam-vent-big-pot": {
      "name": "Großer Topf",
-     "desc": "Dampf wird viel breiter."
+     "desc": "Dampf wird viel breiter.",
+     "fallback": "+35 % Schaden pro Treffer."
     },
     "steam-vent-rolling-boil": {
      "name": "Volldampf",
-     "desc": "Dampf pulsiert viel schneller."
+     "desc": "Dampf pulsiert viel schneller.",
+     "fallback": "+35 % Schaden pro Treffer."
     },
     "steam-vent-scald": {
      "name": "Brühheiß",
-     "desc": "Dampf schadet Eliten und Bossen viel mehr."
+     "desc": "Dampf schadet Eliten und Bossen viel mehr.",
+     "fallback": "+35 % Schaden pro Treffer."
     },
     "tater-pup-big-pup": {
      "name": "Großer Welpe",
@@ -18258,6 +18870,24 @@
      "name": "Krone des Überflusses",
      "desc": "Schusswaffen feuern ein Projektil mehr."
     },
+    "dawn-valkyrie-boots": {
+     "name": "Morgenbeinschienen"
+    },
+    "dawn-valkyrie-hat": {
+     "name": "Flügelhelm"
+    },
+    "dawn-valkyrie-legs": {
+     "name": "Morgenbeintaschen"
+    },
+    "ember-ronin-chest": {
+     "name": "Glutkürass"
+    },
+    "ember-ronin-hat": {
+     "name": "Glut-Kabuto"
+    },
+    "ember-ronin-legs": {
+     "name": "Glut-Hakama"
+    },
     "ember-striders": {
      "name": "Glutschreiter",
      "desc": "Schüsse durchschlagen einen Gegner mehr."
@@ -18280,6 +18910,15 @@
     },
     "garden-clogs": {
      "name": "Gartenclogs"
+    },
+    "gravecaller-boots": {
+     "name": "Gruftrufer-Stiefel"
+    },
+    "gravecaller-chest": {
+     "name": "Gruftrufer-Rippen"
+    },
+    "gravecaller-hat": {
+     "name": "Gruftrufer-Kapuze"
     },
     "harvest-vest": {
      "name": "Erntweste"
@@ -18339,6 +18978,15 @@
     "peel-leggings": {
      "name": "Schalen-Leggings"
     },
+    "prism-magus-boots": {
+     "name": "Prisma-Pantoffeln"
+    },
+    "prism-magus-chest": {
+     "name": "Prisma-Robe"
+    },
+    "prism-magus-hat": {
+     "name": "Prisma-Halo"
+    },
     "sack-tunic": {
      "name": "Sacktunika"
     },
@@ -18370,6 +19018,15 @@
     "straw-hat": {
      "name": "Strohhut"
     },
+    "wyrm-hoarder-boots": {
+     "name": "Wyrmklauen"
+    },
+    "wyrm-hoarder-chest": {
+     "name": "Wyrmhaubert"
+    },
+    "wyrm-hoarder-legs": {
+     "name": "Wyrmschurz"
+    },
     "hoarfrost-mantle": {
      "name": "Raureifmantel",
      "desc": "Jeder Treffer von Schockfrost überzieht sein Ziel und Schädlinge in der Nähe mit Raureif, solange der Frost anhält. Bereifte Gegner nehmen von jeder Waffe 25 % mehr Schaden.",
@@ -18383,8 +19040,17 @@
     "buccaneer": {
      "name": "Freibeuter"
     },
+    "dawn-valkyrie": {
+     "name": "Morgenwalküre"
+    },
+    "ember-ronin": {
+     "name": "Glut-Ronin"
+    },
     "fry-cook": {
      "name": "Frittenkoch"
+    },
+    "gravecaller": {
+     "name": "Gruftrufer"
     },
     "iron-skillet": {
      "name": "Eisenpfanne"
@@ -18395,11 +19061,17 @@
     "pack-ranger": {
      "name": "Rudelläufer"
     },
+    "prism-magus": {
+     "name": "Prismamagier"
+    },
     "space-farmer": {
      "name": "Weltraumbauer"
     },
     "storm-sage": {
      "name": "Sturmweiser"
+    },
+    "wyrm-hoarder": {
+     "name": "Wyrmhorter"
     }
    },
    "varietyPlace": {
@@ -18458,8 +19130,24 @@
     }
    },
    "setRule": {
+    "convergence": {
+     "desc": "Konvergenz: Ein Schädling, den {types} Arten von Waffen in {window} s treffen, platzt und fügt Schädlingen in der Nähe {damage} % des Schadens dieser Treffer zu"
+    },
+    "dawn-ward": {
+     "desc": "Schutzsiegel: Jeder getötete Elite-Gegner schmiedet eins, bis zu {max}. Ein Siegel fängt für dich den nächsten Treffer ab und birst"
+    },
     "event-horizon": {
      "desc": "Ereignishorizont: Kreisende Körper löschen kleine feindliche Kugeln, jeder einmal pro {dim} s. Pro Löschung: +{gain}% Orbitschaden für {sec} s, bis zu +{cap}%"
+    },
+    "flame-cut": {
+     "desc": "Flammenschnitt: Triffst du einen brennenden Schädling erneut, schlägt sein Feuer auf Schädlinge im Umkreis von {radius} über",
+     "label": "1 von {every} Nahkampftreffern setzt einen Schädling in Brand"
+    },
+    "grave-call": {
+     "desc": "Gruftruf: Alle {every} Kills erhebt sich ein Schädelgeist (max. {max} gleichzeitig), der {sec} s lang jagt. Seine Bisse treffen mit dem {bite}-fachen Schaden deiner stärksten Beschwörungswaffe"
+    },
+    "hoard": {
+     "desc": "Hort: +{gain} % Schaden je {step} Gold, das du trägst, bis zu +{cap} %. Gold auszugeben senkt den Bonus."
     },
     "hold-the-line": {
      "desc": "Stellung halten: Rüstung bis {cap}, Schädlinge in Nahkampfreichweite kassieren einen Gratishieb mit {swing}-fachem Schaden, und der Spurt wird zum Stemmen; erneut spurten, um auszubrechen",
@@ -19119,7 +19807,7 @@
     },
     "spud-squall": {
      "name": "Bourrasque patate",
-     "desc": "Tibo lâche de petits tourbillons d’épluchures qui dérivent devant lui et broient les nuisibles sur leur passage. Deux tourbillons qui se touchent fusionnent en un tourbillon plus gros.",
+     "desc": "Tibo lâche de petits tourbillons d’épluchures qui dérivent devant lui et broient les nuisibles au passage. Deux tourbillons qui se touchent fusionnent en un seul, plus gros.",
      "where": "Une carte de niveau dans tes premières minutes."
     },
     "spud-yo-yo": {
@@ -20226,7 +20914,9 @@
     },
     "fry-sentry-rush-hour": {
      "name": "Coup de feu",
-     "desc": "Attend, puis en pose deux fois plus."
+     "desc": "Attend, puis en pose deux fois plus.",
+     "fitted": "Attend, puis en pose deux fois plus. Les sentinelles tirent bien plus souvent.",
+     "fallback": "+35% dégâts par tir."
     },
     "gravy-boat-big-spill": {
      "name": "Grosse tache",
@@ -20254,15 +20944,18 @@
     },
     "root-spikes-big-root": {
      "name": "Grosse racine",
-     "desc": "Un seul pic énorme."
+     "desc": "Un seul pic énorme.",
+     "fallback": "+35% dégâts par coup."
     },
     "root-spikes-deep-roots": {
      "name": "Racines profondes",
-     "desc": "Frappe d’abord les plus gros nuisibles."
+     "desc": "Frappe d’abord les plus gros nuisibles.",
+     "fallback": "+35% dégâts par coup."
     },
     "root-spikes-root-quake": {
      "name": "Séisme racinaire",
-     "desc": "Une éruption sur trois est énorme."
+     "desc": "Une éruption sur trois est énorme.",
+     "fallback": "+35% dégâts par coup."
     },
     "rosti-disc-big-rosti": {
      "name": "Gros rösti",
@@ -20306,7 +20999,8 @@
     },
     "spud-cannon-bullseye": {
      "name": "Dans le mille",
-     "desc": "Les tirs visent le plus gros nuisible."
+     "desc": "Les tirs visent le plus gros nuisible.",
+     "fallback": "+35% dégâts par tir."
     },
     "spud-cannon-volley-fire": {
      "name": "Feu de salve",
@@ -20318,7 +21012,8 @@
     },
     "spud-lob-hot-landing": {
      "name": "Patate chaude",
-     "desc": "Les patates éclatent à l’atterrissage."
+     "desc": "Les patates éclatent à l’atterrissage.",
+     "fallback": "+35% dégâts par tir."
     },
     "spud-lob-wide-lob": {
      "name": "Lob large",
@@ -20338,15 +21033,18 @@
     },
     "steam-vent-big-pot": {
      "name": "Grosse marmite",
-     "desc": "La vapeur s’étend bien plus large."
+     "desc": "La vapeur s’étend bien plus large.",
+     "fallback": "+35% dégâts par coup."
     },
     "steam-vent-rolling-boil": {
      "name": "À gros bouillons",
-     "desc": "La vapeur pulse bien plus vite."
+     "desc": "La vapeur pulse bien plus vite.",
+     "fallback": "+35% dégâts par coup."
     },
     "steam-vent-scald": {
      "name": "Brûlure",
-     "desc": "Bien plus de dégâts aux élites et boss."
+     "desc": "Bien plus de dégâts aux élites et boss.",
+     "fallback": "+35% dégâts par coup."
     },
     "tater-pup-big-pup": {
      "name": "Gros chiot",
@@ -20547,6 +21245,24 @@
      "name": "Couronne d’abondance",
      "desc": "Les armes de tir tirent un projectile de plus."
     },
+    "dawn-valkyrie-boots": {
+     "name": "Jambières de l’aube"
+    },
+    "dawn-valkyrie-hat": {
+     "name": "Heaume ailé"
+    },
+    "dawn-valkyrie-legs": {
+     "name": "Tassettes de l’aube"
+    },
+    "ember-ronin-chest": {
+     "name": "Cuirasse des braises"
+    },
+    "ember-ronin-hat": {
+     "name": "Kabuto des braises"
+    },
+    "ember-ronin-legs": {
+     "name": "Hakama des braises"
+    },
     "ember-striders": {
      "name": "Foulées de braise",
      "desc": "Les tirs transpercent un ennemi de plus."
@@ -20569,6 +21285,15 @@
     },
     "garden-clogs": {
      "name": "Sabots de jardin"
+    },
+    "gravecaller-boots": {
+     "name": "Bottes d’évocateur"
+    },
+    "gravecaller-chest": {
+     "name": "Côtes d’évocateur"
+    },
+    "gravecaller-hat": {
+     "name": "Capuchon d’évocateur"
     },
     "harvest-vest": {
      "name": "Gilet des moissons"
@@ -20628,6 +21353,15 @@
     "peel-leggings": {
      "name": "Jambières d’épluchure"
     },
+    "prism-magus-boots": {
+     "name": "Babouches prismatiques"
+    },
+    "prism-magus-chest": {
+     "name": "Robe prismatique"
+    },
+    "prism-magus-hat": {
+     "name": "Halo prismatique"
+    },
     "sack-tunic": {
      "name": "Tunique en sac"
     },
@@ -20659,6 +21393,15 @@
     "straw-hat": {
      "name": "Chapeau de paille"
     },
+    "wyrm-hoarder-boots": {
+     "name": "Serres de wyrm"
+    },
+    "wyrm-hoarder-chest": {
+     "name": "Haubert de wyrm"
+    },
+    "wyrm-hoarder-legs": {
+     "name": "Tassettes de wyrm"
+    },
     "hoarfrost-mantle": {
      "name": "Manteau de givre",
      "desc": "Chaque coup de Surgélation couvre de givre sa cible et les nuisibles proches tant que le froid dure. Les ennemis givrés subissent 25 % de dégâts en plus de toutes les armes.",
@@ -20672,8 +21415,17 @@
     "buccaneer": {
      "name": "Boucanier"
     },
+    "dawn-valkyrie": {
+     "name": "Valkyrie de l’aube"
+    },
+    "ember-ronin": {
+     "name": "Rônin des braises"
+    },
     "fry-cook": {
      "name": "Cuistot"
+    },
+    "gravecaller": {
+     "name": "Évocateur de tombes"
     },
     "iron-skillet": {
      "name": "Poêle de fer"
@@ -20684,11 +21436,17 @@
     "pack-ranger": {
      "name": "Rôdeur de meute"
     },
+    "prism-magus": {
+     "name": "Mage prismatique"
+    },
     "space-farmer": {
      "name": "Fermier spatial"
     },
     "storm-sage": {
      "name": "Sage des tempêtes"
+    },
+    "wyrm-hoarder": {
+     "name": "Thésauriseur de wyrm"
     }
    },
    "varietyPlace": {
@@ -20747,8 +21505,24 @@
     }
    },
    "setRule": {
+    "convergence": {
+     "desc": "Convergence : un nuisible touché par {types} types d’arme en {window} s éclate et inflige {damage}% de ces coups aux nuisibles proches"
+    },
+    "dawn-ward": {
+     "desc": "Égide : chaque élite tuée forge une égide ({max} au maximum). Une égide encaisse à ta place le prochain coup, puis éclate"
+    },
     "event-horizon": {
      "desc": "Horizon des événements : les corps en orbite effacent les petites balles ennemies, chacun une fois toutes les {dim} s. Chaque effacement : +{gain} % de dégâts d'orbite pendant {sec} s, jusqu'à +{cap} %"
+    },
+    "flame-cut": {
+     "desc": "Taille ardente : refrappe un nuisible en feu et ses flammes éclatent sur les nuisibles à moins de {radius}",
+     "label": "1 coup de mêlée sur {every} met le feu à un nuisible"
+    },
+    "grave-call": {
+     "desc": "Appel des tombes : toutes les {every} éliminations réveillent un crâne spectral qui chasse {sec} s (max {max}). Morsures : {bite}× les dégâts de ton arme d’invocation la plus forte"
+    },
+    "hoard": {
+     "desc": "Trésor : +{gain} % de dégâts par tranche de {step} or que tu portes, jusqu’à +{cap} %. Dépenser de l’or le réduit."
     },
     "hold-the-line": {
      "desc": "Tenir la ligne : armure jusqu’à {cap}, les nuisibles à portée de mêlée prennent un coup gratuit pour {swing}× les dégâts, et la ruée devient Parade ; ruez à nouveau pour en sortir",
@@ -22515,7 +23289,9 @@
     },
     "fry-sentry-rush-hour": {
      "name": "Hora do rush",
-     "desc": "Segura e põe o dobro."
+     "desc": "Segura e põe o dobro.",
+     "fitted": "Segura e põe o dobro. As sentinelas atiram com bem mais frequência.",
+     "fallback": "+35% de dano por tiro."
     },
     "gravy-boat-big-spill": {
      "name": "Lambança",
@@ -22543,15 +23319,18 @@
     },
     "root-spikes-big-root": {
      "name": "Raizona",
-     "desc": "Um espinho enorme, não vários."
+     "desc": "Um espinho enorme, não vários.",
+     "fallback": "+35% de dano por golpe."
     },
     "root-spikes-deep-roots": {
      "name": "Raízes fundas",
-     "desc": "Acerta primeiro as maiores pragas."
+     "desc": "Acerta primeiro as maiores pragas.",
+     "fallback": "+35% de dano por golpe."
     },
     "root-spikes-root-quake": {
      "name": "Tremor de raiz",
-     "desc": "Cada terceira erupção é enorme."
+     "desc": "Cada terceira erupção é enorme.",
+     "fallback": "+35% de dano por golpe."
     },
     "rosti-disc-big-rosti": {
      "name": "Röstizão",
@@ -22595,7 +23374,8 @@
     },
     "spud-cannon-bullseye": {
      "name": "Na mosca",
-     "desc": "Os tiros miram na maior praga."
+     "desc": "Os tiros miram na maior praga.",
+     "fallback": "+35% de dano por tiro."
     },
     "spud-cannon-volley-fire": {
      "name": "Fogo em rajada",
@@ -22607,7 +23387,8 @@
     },
     "spud-lob-hot-landing": {
      "name": "Batata quente",
-     "desc": "As batatas estouram onde caem."
+     "desc": "As batatas estouram onde caem.",
+     "fallback": "+35% de dano por tiro."
     },
     "spud-lob-wide-lob": {
      "name": "Lance aberto",
@@ -22627,15 +23408,18 @@
     },
     "steam-vent-big-pot": {
      "name": "Panelão",
-     "desc": "O vapor se espalha bem mais."
+     "desc": "O vapor se espalha bem mais.",
+     "fallback": "+35% de dano por golpe."
     },
     "steam-vent-rolling-boil": {
      "name": "Fervura total",
-     "desc": "O vapor pulsa bem mais rápido."
+     "desc": "O vapor pulsa bem mais rápido.",
+     "fallback": "+35% de dano por golpe."
     },
     "steam-vent-scald": {
      "name": "Escaldante",
-     "desc": "O vapor fere bem mais elites e chefes."
+     "desc": "O vapor fere bem mais elites e chefes.",
+     "fallback": "+35% de dano por golpe."
     },
     "tater-pup-big-pup": {
      "name": "Cãozão",
@@ -22836,6 +23620,24 @@
      "name": "Coroa da fartura",
      "desc": "Armas de tiro disparam um projétil a mais."
     },
+    "dawn-valkyrie-boots": {
+     "name": "Grevas da alvorada"
+    },
+    "dawn-valkyrie-hat": {
+     "name": "Elmo alado"
+    },
+    "dawn-valkyrie-legs": {
+     "name": "Escarcelas da alvorada"
+    },
+    "ember-ronin-chest": {
+     "name": "Couraça das brasas"
+    },
+    "ember-ronin-hat": {
+     "name": "Kabuto das brasas"
+    },
+    "ember-ronin-legs": {
+     "name": "Hakama das brasas"
+    },
     "ember-striders": {
      "name": "Passadas de brasa",
      "desc": "Tiros atravessam um inimigo a mais."
@@ -22858,6 +23660,15 @@
     },
     "garden-clogs": {
      "name": "Tamancos de jardim"
+    },
+    "gravecaller-boots": {
+     "name": "Botas do invocatumbas"
+    },
+    "gravecaller-chest": {
+     "name": "Costelas do invocatumbas"
+    },
+    "gravecaller-hat": {
+     "name": "Capuz do invocatumbas"
     },
     "harvest-vest": {
      "name": "Colete da colheita"
@@ -22917,6 +23728,15 @@
     "peel-leggings": {
      "name": "Perneiras de casca"
     },
+    "prism-magus-boots": {
+     "name": "Chinelas prismáticas"
+    },
+    "prism-magus-chest": {
+     "name": "Túnica prismática"
+    },
+    "prism-magus-hat": {
+     "name": "Halo prismático"
+    },
     "sack-tunic": {
      "name": "Túnica de saco"
     },
@@ -22948,6 +23768,15 @@
     "straw-hat": {
      "name": "Chapéu de palha"
     },
+    "wyrm-hoarder-boots": {
+     "name": "Garras do wyrm"
+    },
+    "wyrm-hoarder-chest": {
+     "name": "Cota do wyrm"
+    },
+    "wyrm-hoarder-legs": {
+     "name": "Escarcelas do wyrm"
+    },
     "hoarfrost-mantle": {
      "name": "Manto de geada",
      "desc": "Cada golpe do Congelamento relâmpago cobre de geada o alvo e as pragas próximas enquanto o frio dura. Inimigos com geada levam 25% a mais de dano de todas as armas.",
@@ -22961,8 +23790,17 @@
     "buccaneer": {
      "name": "Pirata"
     },
+    "dawn-valkyrie": {
+     "name": "Valquíria da alvorada"
+    },
+    "ember-ronin": {
+     "name": "Ronin das brasas"
+    },
     "fry-cook": {
      "name": "Chapeiro"
+    },
+    "gravecaller": {
+     "name": "Invocatumbas"
     },
     "iron-skillet": {
      "name": "Frigideira de ferro"
@@ -22973,11 +23811,17 @@
     "pack-ranger": {
      "name": "Guardião da matilha"
     },
+    "prism-magus": {
+     "name": "Mago prismático"
+    },
     "space-farmer": {
      "name": "Agricultor espacial"
     },
     "storm-sage": {
      "name": "Sábio da tempestade"
+    },
+    "wyrm-hoarder": {
+     "name": "Acumulador de wyrm"
     }
    },
    "varietyPlace": {
@@ -23011,7 +23855,7 @@
     },
     "item-coffer": {
      "name": "Cofre de itens",
-     "desc": "Custa brasas durante a Hora das brasas. Escolha um item."
+     "desc": "Custa brasas na Hora das brasas. Escolha um item."
     },
     "mash-pylon": {
      "name": "Pilar de Purê",
@@ -23019,7 +23863,7 @@
     },
     "mystery-coffer": {
      "name": "Cofre misterioso",
-     "desc": "Custa brasas durante a Hora das brasas. Guarda um baú: escolha uma recompensa."
+     "desc": "Custa brasas na Hora das brasas. Guarda um baú: escolha uma recompensa."
     },
     "thiefs-shrine": {
      "name": "Santuário do ladrão",
@@ -23032,12 +23876,28 @@
     },
     "weapon-coffer": {
      "name": "Cofre de armas",
-     "desc": "Custa brasas durante a Hora das brasas. Escolha uma melhoria de arma."
+     "desc": "Custa brasas na Hora das brasas. Escolha uma melhoria de arma."
     }
    },
    "setRule": {
+    "convergence": {
+     "desc": "Convergência: uma praga atingida por {types} tipos de arma em {window} s estoura e causa {damage}% desses golpes nas pragas próximas"
+    },
+    "dawn-ward": {
+     "desc": "Égide: cada elite que você mata forja uma égide, até {max}. Uma égide recebe por você o próximo golpe e explode"
+    },
     "event-horizon": {
      "desc": "Horizonte de eventos: corpos em órbita apagam balas inimigas pequenas, cada um uma vez a cada {dim} s. Cada apagamento: +{gain}% de dano orbital por {sec} s, até +{cap}%"
+    },
+    "flame-cut": {
+     "desc": "Corte flamejante: golpeie de novo uma praga em chamas e o fogo dela explode nas pragas a até {radius}",
+     "label": "1 a cada {every} golpes corpo a corpo põe fogo numa praga"
+    },
+    "grave-call": {
+     "desc": "Chamado do túmulo: a cada {every} abates ergue-se um espectro de caveira que caça por {sec} s, até {max}. As mordidas dele atingem com {bite}× a sua arma de invocação mais forte"
+    },
+    "hoard": {
+     "desc": "Tesouro: +{gain}% de dano a cada {step} de ouro que você carrega, até +{cap}%. Gastar ouro reduz o bônus."
     },
     "hold-the-line": {
      "desc": "Segurar a linha: armadura até {cap}, pragas ao alcance corpo a corpo levam um golpe grátis de {swing}× de dano e o impulso vira Firmeza; dê outro impulso para sair",
@@ -24804,7 +25664,9 @@
     },
     "fry-sentry-rush-hour": {
      "name": "Öğle Telaşı",
-     "desc": "Bekler, sonra iki katını kurar."
+     "desc": "Bekler, sonra iki katını kurar.",
+     "fitted": "Bekler, sonra iki katını kurar. Nöbetçiler çok daha sık ateş eder.",
+     "fallback": "Atış başına +%35 hasar."
     },
     "gravy-boat-big-spill": {
      "name": "Sos Seli",
@@ -24832,15 +25694,18 @@
     },
     "root-spikes-big-root": {
      "name": "Dev Kök",
-     "desc": "Tek ve dev bir diken."
+     "desc": "Tek ve dev bir diken.",
+     "fallback": "Vuruş başına +%35 hasar."
     },
     "root-spikes-deep-roots": {
      "name": "Derin Kökler",
-     "desc": "Dikenler önce en büyük haşereleri vurur."
+     "desc": "Dikenler önce en büyük haşereleri vurur.",
+     "fallback": "Vuruş başına +%35 hasar."
     },
     "root-spikes-root-quake": {
      "name": "Kök Depremi",
-     "desc": "Her üçüncü patlama devasa olur."
+     "desc": "Her üçüncü patlama devasa olur.",
+     "fallback": "Vuruş başına +%35 hasar."
     },
     "rosti-disc-big-rosti": {
      "name": "Dev Rösti",
@@ -24884,7 +25749,8 @@
     },
     "spud-cannon-bullseye": {
      "name": "On İkiden",
-     "desc": "Atışlar en büyük haşereyi hedefler."
+     "desc": "Atışlar en büyük haşereyi hedefler.",
+     "fallback": "Atış başına +%35 hasar."
     },
     "spud-cannon-volley-fire": {
      "name": "Yaylım Ateşi",
@@ -24896,7 +25762,8 @@
     },
     "spud-lob-hot-landing": {
      "name": "Sıcak Patates",
-     "desc": "Patatesler düştükleri yerde patlar."
+     "desc": "Patatesler düştükleri yerde patlar.",
+     "fallback": "Atış başına +%35 hasar."
     },
     "spud-lob-wide-lob": {
      "name": "Geniş Atış",
@@ -24916,15 +25783,18 @@
     },
     "steam-vent-big-pot": {
      "name": "Kazan",
-     "desc": "Buhar çok daha geniş yayılır."
+     "desc": "Buhar çok daha geniş yayılır.",
+     "fallback": "Vuruş başına +%35 hasar."
     },
     "steam-vent-rolling-boil": {
      "name": "Fokur Fokur",
-     "desc": "Buhar çok daha sık püskürür."
+     "desc": "Buhar çok daha sık püskürür.",
+     "fallback": "Vuruş başına +%35 hasar."
     },
     "steam-vent-scald": {
      "name": "Haşlama",
-     "desc": "Buhar elitlere ve bosslara çok daha fazla vurur."
+     "desc": "Buhar elitlere ve bosslara çok daha fazla vurur.",
+     "fallback": "Vuruş başına +%35 hasar."
     },
     "tater-pup-big-pup": {
      "name": "Koca Yavru",
@@ -25125,6 +25995,24 @@
      "name": "Bolluk Tacı",
      "desc": "Atış silahları bir mermi fazla atar."
     },
+    "dawn-valkyrie-boots": {
+     "name": "Şafak Baldırlığı"
+    },
+    "dawn-valkyrie-hat": {
+     "name": "Kanatlı Miğfer"
+    },
+    "dawn-valkyrie-legs": {
+     "name": "Şafak Uyluk Zırhı"
+    },
+    "ember-ronin-chest": {
+     "name": "Kor Göğüslüğü"
+    },
+    "ember-ronin-hat": {
+     "name": "Kor Kabuto"
+    },
+    "ember-ronin-legs": {
+     "name": "Kor Hakama"
+    },
     "ember-striders": {
      "name": "Kor Çizmeler",
      "desc": "Atışlar bir düşmanı daha deler."
@@ -25147,6 +26035,15 @@
     },
     "garden-clogs": {
      "name": "Bahçe Takunyası"
+    },
+    "gravecaller-boots": {
+     "name": "Mezar Çağıranın Çizmeleri"
+    },
+    "gravecaller-chest": {
+     "name": "Mezar Çağıranın Kaburgaları"
+    },
+    "gravecaller-hat": {
+     "name": "Mezar Çağıranın Kukuletası"
     },
     "harvest-vest": {
      "name": "Hasat Yeleği"
@@ -25206,6 +26103,15 @@
     "peel-leggings": {
      "name": "Kabuk Tozluk"
     },
+    "prism-magus-boots": {
+     "name": "Prizma Terlikleri"
+    },
+    "prism-magus-chest": {
+     "name": "Prizma Cübbesi"
+    },
+    "prism-magus-hat": {
+     "name": "Prizma Halesi"
+    },
     "sack-tunic": {
      "name": "Çuval Tunik"
     },
@@ -25237,6 +26143,15 @@
     "straw-hat": {
      "name": "Hasır Şapka"
     },
+    "wyrm-hoarder-boots": {
+     "name": "Ejder Pençeleri"
+    },
+    "wyrm-hoarder-chest": {
+     "name": "Ejder Zırhı"
+    },
+    "wyrm-hoarder-legs": {
+     "name": "Ejder Uyluk Zırhı"
+    },
     "hoarfrost-mantle": {
      "name": "Kırağı Pelerini",
      "desc": "Her Şok Dondurma vuruşu, soğuk sürdükçe hedefini ve yakındaki haşereleri kırağıyla kaplar. Kırağılı düşmanlar her silahtan %25 daha fazla hasar alır.",
@@ -25250,8 +26165,17 @@
     "buccaneer": {
      "name": "Korsan"
     },
+    "dawn-valkyrie": {
+     "name": "Şafak Valkürü"
+    },
+    "ember-ronin": {
+     "name": "Kor Ronin"
+    },
     "fry-cook": {
      "name": "Kızartma Aşçısı"
+    },
+    "gravecaller": {
+     "name": "Mezar Çağıran"
     },
     "iron-skillet": {
      "name": "Demir Tava"
@@ -25262,11 +26186,17 @@
     "pack-ranger": {
      "name": "Sürü İzcisi"
     },
+    "prism-magus": {
+     "name": "Prizma Büyücüsü"
+    },
     "space-farmer": {
      "name": "Uzay Çiftçisi"
     },
     "storm-sage": {
      "name": "Fırtına Bilgesi"
+    },
+    "wyrm-hoarder": {
+     "name": "Ejder İstifçisi"
     }
    },
    "varietyPlace": {
@@ -25325,8 +26255,24 @@
     }
    },
    "setRule": {
+    "convergence": {
+     "desc": "Kesişim: {window} sn içinde {types} tür silahla vurulan haşere patlar ve yakındaki haşerelere o vuruşların %{damage} kadarı hasar verir"
+    },
+    "dawn-ward": {
+     "desc": "Koruma Mührü: öldürdüğün her elit bir mühür kazandırır, en çok {max}. Mühür alacağın sıradaki darbeyi karşılayıp patlar"
+    },
     "event-horizon": {
      "desc": "Olay Ufku: yörüngedeki cisimler küçük düşman mermilerini siler, her biri {dim} sn'de bir. Her silme: {sec} sn boyunca +%{gain} yörünge hasarı, en fazla +%{cap}"
+    },
+    "flame-cut": {
+     "desc": "Alev Kesiği: yanan bir haşereye tekrar vurunca ateşi {radius} içindeki haşerelere patlar",
+     "label": "Her {every} yakın dövüş vuruşundan 1'i bir haşereyi tutuşturur"
+    },
+    "grave-call": {
+     "desc": "Mezar Çağrısı: her {every} öldürmede {sec} sn avlanan bir kafatası hayaleti dirilir, en fazla {max}. Isırıkları en güçlü çağırma silahının {bite}× hasarını verir"
+    },
+    "hoard": {
+     "desc": "Hazine: taşıdığın her {step} altın için +%{gain} hasar, en çok +%{cap}. Altın harcamak bunu düşürür."
     },
     "hold-the-line": {
      "desc": "Hattı Tut: {cap} zırha kadar, yakın dövüş menzilindeki haşereler {swing}× hasarlı bedava bir darbe yer ve atılma Siper olur; tekrar atılarak çıkılır",
@@ -27093,7 +28039,9 @@
     },
     "fry-sentry-rush-hour": {
      "name": "Jam Sibuk",
-     "desc": "Menahan, lalu memasang dua kali lipat."
+     "desc": "Menahan, lalu memasang dua kali lipat.",
+     "fitted": "Menahan, lalu memasang dua kali lipat. Menara menembak jauh lebih sering.",
+     "fallback": "+35% damage per tembakan."
     },
     "gravy-boat-big-spill": {
      "name": "Tumpah Besar",
@@ -27121,15 +28069,18 @@
     },
     "root-spikes-big-root": {
      "name": "Akar Besar",
-     "desc": "Satu duri raksasa saja."
+     "desc": "Satu duri raksasa saja.",
+     "fallback": "+35% damage per serangan."
     },
     "root-spikes-deep-roots": {
      "name": "Akar Dalam",
-     "desc": "Duri menyerang hama terbesar dulu."
+     "desc": "Duri menyerang hama terbesar dulu.",
+     "fallback": "+35% damage per serangan."
     },
     "root-spikes-root-quake": {
      "name": "Gempa Akar",
-     "desc": "Tiap semburan ketiga jadi raksasa."
+     "desc": "Tiap semburan ketiga jadi raksasa.",
+     "fallback": "+35% damage per serangan."
     },
     "rosti-disc-big-rosti": {
      "name": "Rösti Jumbo",
@@ -27173,7 +28124,8 @@
     },
     "spud-cannon-bullseye": {
      "name": "Tepat Sasaran",
-     "desc": "Peluru mengincar hama terbesar."
+     "desc": "Peluru mengincar hama terbesar.",
+     "fallback": "+35% damage per tembakan."
     },
     "spud-cannon-volley-fire": {
      "name": "Salvo",
@@ -27185,7 +28137,8 @@
     },
     "spud-lob-hot-landing": {
      "name": "Mendarat Panas",
-     "desc": "Kentang meledak di tempat jatuhnya."
+     "desc": "Kentang meledak di tempat jatuhnya.",
+     "fallback": "+35% damage per tembakan."
     },
     "spud-lob-wide-lob": {
      "name": "Lontar Lebar",
@@ -27205,15 +28158,18 @@
     },
     "steam-vent-big-pot": {
      "name": "Panci Besar",
-     "desc": "Uap menyebar jauh lebih lebar."
+     "desc": "Uap menyebar jauh lebih lebar.",
+     "fallback": "+35% damage per serangan."
     },
     "steam-vent-rolling-boil": {
      "name": "Didih Bergolak",
-     "desc": "Uap berdenyut jauh lebih cepat."
+     "desc": "Uap berdenyut jauh lebih cepat.",
+     "fallback": "+35% damage per serangan."
     },
     "steam-vent-scald": {
      "name": "Lepuh",
-     "desc": "Uap jauh lebih melukai elite dan bos."
+     "desc": "Uap jauh lebih melukai elite dan bos.",
+     "fallback": "+35% damage per serangan."
     },
     "tater-pup-big-pup": {
      "name": "Si Gembul",
@@ -27414,6 +28370,24 @@
      "name": "Mahkota Kelimpahan",
      "desc": "Senjata tembak menembakkan satu proyektil lagi."
     },
+    "dawn-valkyrie-boots": {
+     "name": "Pelindung Kaki Fajar"
+    },
+    "dawn-valkyrie-hat": {
+     "name": "Helm Bersayap"
+    },
+    "dawn-valkyrie-legs": {
+     "name": "Pelindung Paha Fajar"
+    },
+    "ember-ronin-chest": {
+     "name": "Zirah Dada Bara"
+    },
+    "ember-ronin-hat": {
+     "name": "Kabuto Bara"
+    },
+    "ember-ronin-legs": {
+     "name": "Hakama Bara"
+    },
     "ember-striders": {
      "name": "Langkah Bara",
      "desc": "Tembakan menembus satu musuh lagi."
@@ -27436,6 +28410,15 @@
     },
     "garden-clogs": {
      "name": "Bakiak Kebun"
+    },
+    "gravecaller-boots": {
+     "name": "Sepatu Pemanggil Kubur"
+    },
+    "gravecaller-chest": {
+     "name": "Rusuk Pemanggil Kubur"
+    },
+    "gravecaller-hat": {
+     "name": "Tudung Pemanggil Kubur"
     },
     "harvest-vest": {
      "name": "Rompi Panen"
@@ -27495,6 +28478,15 @@
     "peel-leggings": {
      "name": "Legging Kulit Kentang"
     },
+    "prism-magus-boots": {
+     "name": "Selop Prisma"
+    },
+    "prism-magus-chest": {
+     "name": "Jubah Prisma"
+    },
+    "prism-magus-hat": {
+     "name": "Lingkar Prisma"
+    },
     "sack-tunic": {
      "name": "Tunik Karung"
     },
@@ -27526,6 +28518,15 @@
     "straw-hat": {
      "name": "Topi Jerami"
     },
+    "wyrm-hoarder-boots": {
+     "name": "Cakar Wyrm"
+    },
+    "wyrm-hoarder-chest": {
+     "name": "Zirah Wyrm"
+    },
+    "wyrm-hoarder-legs": {
+     "name": "Pelindung Paha Wyrm"
+    },
     "hoarfrost-mantle": {
      "name": "Jubah Embun Beku",
      "desc": "Setiap serangan Beku Kilat menyelimuti sasarannya dan hama di dekatnya dengan embun beku selama dinginnya bertahan. Musuh berembun beku menerima 25% damage lebih banyak dari setiap senjata.",
@@ -27539,8 +28540,17 @@
     "buccaneer": {
      "name": "Bajak Laut"
     },
+    "dawn-valkyrie": {
+     "name": "Valkyrie Fajar"
+    },
+    "ember-ronin": {
+     "name": "Ronin Bara"
+    },
     "fry-cook": {
      "name": "Koki Gorengan"
+    },
+    "gravecaller": {
+     "name": "Pemanggil Kubur"
     },
     "iron-skillet": {
      "name": "Wajan Besi"
@@ -27551,11 +28561,17 @@
     "pack-ranger": {
      "name": "Ranger Kawanan"
     },
+    "prism-magus": {
+     "name": "Penyihir Prisma"
+    },
     "space-farmer": {
      "name": "Petani Angkasa"
     },
     "storm-sage": {
      "name": "Resi Badai"
+    },
+    "wyrm-hoarder": {
+     "name": "Penimbun Wyrm"
     }
    },
    "varietyPlace": {
@@ -27614,8 +28630,24 @@
     }
    },
    "setRule": {
+    "convergence": {
+     "desc": "Konvergensi: hama yang kena {types} jenis senjata dalam {window} dtk meledak dan memberi {damage}% damage serangan itu ke hama terdekat"
+    },
+    "dawn-ward": {
+     "desc": "Segel Pelindung: tiap elite yang kamu bunuh menempa segel, hingga {max}. Segel menahan pukulan berikutnya lalu meledak"
+    },
     "event-horizon": {
      "desc": "Cakrawala Peristiwa: benda yang mengorbit menghapus peluru musuh kecil, masing-masing sekali tiap {dim} dtk. Tiap hapusan: +{gain}% damage orbit selama {sec} dtk, hingga +{cap}%"
+    },
+    "flame-cut": {
+     "desc": "Tebasan Api: serang lagi hama yang terbakar dan apinya meledak ke hama dalam jarak {radius}",
+     "label": "1 dari {every} serangan jarak dekat membakar hama"
+    },
+    "grave-call": {
+     "desc": "Panggilan Kubur: setiap {every} kill membangkitkan arwah tengkorak yang berburu selama {sec} dtk, hingga {max}. Gigitannya memukul {bite}× senjata panggil terkuatmu"
+    },
+    "hoard": {
+     "desc": "Timbunan: +{gain}% damage untuk tiap {step} emas yang kamu bawa, hingga +{cap}%. Membelanjakan emas menguranginya."
     },
     "hold-the-line": {
      "desc": "Tahan Barisan: zirah hingga {cap}, hama dalam jangkauan jarak dekat kena pukulan gratis dengan {swing}× damage, dan lesat menjadi Bertahan; lesat lagi untuk lepas",
@@ -29382,7 +30414,9 @@
     },
     "fry-sentry-rush-hour": {
      "name": "Час пик",
-     "desc": "Копит, затем ставит вдвое больше."
+     "desc": "Копит, затем ставит вдвое больше.",
+     "fitted": "Копит, затем ставит вдвое больше. Часовые стреляют намного чаще.",
+     "fallback": "+35% к урону выстрелов."
     },
     "gravy-boat-big-spill": {
      "name": "Большой разлив",
@@ -29410,15 +30444,18 @@
     },
     "root-spikes-big-root": {
      "name": "Большой корень",
-     "desc": "Один шип, но огромный."
+     "desc": "Один шип, но огромный.",
+     "fallback": "+35% к урону ударов."
     },
     "root-spikes-deep-roots": {
      "name": "Глубокие корни",
-     "desc": "Шипы бьют сперва крупнейших вредителей."
+     "desc": "Шипы бьют сперва крупнейших вредителей.",
+     "fallback": "+35% к урону ударов."
     },
     "root-spikes-root-quake": {
      "name": "Корнетрясение",
-     "desc": "Каждый третий выброс огромный."
+     "desc": "Каждый третий выброс огромный.",
+     "fallback": "+35% к урону ударов."
     },
     "rosti-disc-big-rosti": {
      "name": "Большой рёшти",
@@ -29462,7 +30499,8 @@
     },
     "spud-cannon-bullseye": {
      "name": "В яблочко",
-     "desc": "Снаряды летят в крупнейшего вредителя."
+     "desc": "Снаряды летят в крупнейшего вредителя.",
+     "fallback": "+35% к урону выстрелов."
     },
     "spud-cannon-volley-fire": {
      "name": "Залповый огонь",
@@ -29474,7 +30512,8 @@
     },
     "spud-lob-hot-landing": {
      "name": "Горячая посадка",
-     "desc": "Картоха взрывается там, где падает."
+     "desc": "Картоха взрывается там, где падает.",
+     "fallback": "+35% к урону выстрелов."
     },
     "spud-lob-wide-lob": {
      "name": "Широкий бросок",
@@ -29494,15 +30533,18 @@
     },
     "steam-vent-big-pot": {
      "name": "Большая кастрюля",
-     "desc": "Пар расходится намного шире."
+     "desc": "Пар расходится намного шире.",
+     "fallback": "+35% к урону ударов."
     },
     "steam-vent-rolling-boil": {
      "name": "Крутой кипяток",
-     "desc": "Пар бьёт намного чаще."
+     "desc": "Пар бьёт намного чаще.",
+     "fallback": "+35% к урону ударов."
     },
     "steam-vent-scald": {
      "name": "Ожог",
-     "desc": "Пар жжёт элиту и боссов намного сильнее."
+     "desc": "Пар жжёт элиту и боссов намного сильнее.",
+     "fallback": "+35% к урону ударов."
     },
     "tater-pup-big-pup": {
      "name": "Большой щенок",
@@ -29703,6 +30745,24 @@
      "name": "Корона изобилия",
      "desc": "Стрелковое оружие выпускает на один снаряд больше."
     },
+    "dawn-valkyrie-boots": {
+     "name": "Поножи рассвета"
+    },
+    "dawn-valkyrie-hat": {
+     "name": "Крылатый шлем"
+    },
+    "dawn-valkyrie-legs": {
+     "name": "Набедренники рассвета"
+    },
+    "ember-ronin-chest": {
+     "name": "Угольная кираса"
+    },
+    "ember-ronin-hat": {
+     "name": "Угольный кабуто"
+    },
+    "ember-ronin-legs": {
+     "name": "Угольные хакама"
+    },
     "ember-striders": {
      "name": "Тлеющие скороходы",
      "desc": "Снаряды пробивают на одного врага больше."
@@ -29725,6 +30785,15 @@
     },
     "garden-clogs": {
      "name": "Садовые сабо"
+    },
+    "gravecaller-boots": {
+     "name": "Поступь зовущего мёртвых"
+    },
+    "gravecaller-chest": {
+     "name": "Рёбра зовущего мёртвых"
+    },
+    "gravecaller-hat": {
+     "name": "Капюшон зовущего мёртвых"
     },
     "harvest-vest": {
      "name": "Жилет жатвы"
@@ -29784,6 +30853,15 @@
     "peel-leggings": {
      "name": "Поножи из кожуры"
     },
+    "prism-magus-boots": {
+     "name": "Призматические туфли"
+    },
+    "prism-magus-chest": {
+     "name": "Призматическая мантия"
+    },
+    "prism-magus-hat": {
+     "name": "Призматический нимб"
+    },
     "sack-tunic": {
      "name": "Мешковатая туника"
     },
@@ -29815,6 +30893,15 @@
     "straw-hat": {
      "name": "Соломенная шляпа"
     },
+    "wyrm-hoarder-boots": {
+     "name": "Когти змея"
+    },
+    "wyrm-hoarder-chest": {
+     "name": "Кольчуга змея"
+    },
+    "wyrm-hoarder-legs": {
+     "name": "Набедренники змея"
+    },
     "hoarfrost-mantle": {
      "name": "Мантия инея",
      "desc": "Каждый удар Шоковой заморозки покрывает инеем цель и ближайших вредителей, пока держится холод. Покрытые инеем враги получают на 25% больше урона от любого оружия.",
@@ -29828,8 +30915,17 @@
     "buccaneer": {
      "name": "Буканьер"
     },
+    "dawn-valkyrie": {
+     "name": "Валькирия рассвета"
+    },
+    "ember-ronin": {
+     "name": "Ронин углей"
+    },
     "fry-cook": {
      "name": "Фритюрщик"
+    },
+    "gravecaller": {
+     "name": "Зовущий мёртвых"
     },
     "iron-skillet": {
      "name": "Чугунная сковорода"
@@ -29840,11 +30936,17 @@
     "pack-ranger": {
      "name": "Следопыт стаи"
     },
+    "prism-magus": {
+     "name": "Маг призмы"
+    },
     "space-farmer": {
      "name": "Космофермер"
     },
     "storm-sage": {
      "name": "Мудрец бури"
+    },
+    "wyrm-hoarder": {
+     "name": "Хранитель клада"
     }
    },
    "varietyPlace": {
@@ -29903,8 +31005,24 @@
     }
    },
    "setRule": {
+    "convergence": {
+     "desc": "Схождение: вредитель, по которому за {window} с попали {types} вида оружия, лопается и наносит {damage}% урона этих ударов вредителям рядом"
+    },
+    "dawn-ward": {
+     "desc": "Оберег: каждая убитая тобой элита куёт оберег, не больше {max}. Оберег принимает на себя следующий удар и взрывается"
+    },
     "event-horizon": {
      "desc": "Горизонт событий: орбитальные тела стирают мелкие вражеские пули, каждое раз в {dim} с. За каждое: +{gain}% урона орбиты на {sec} с, до +{cap}%"
+    },
+    "flame-cut": {
+     "desc": "Огненный разрез: ещё один удар по горящему вредителю взрывает его огонь по вредителям в радиусе {radius}",
+     "label": "1 из {every} ударов ближнего боя поджигает вредителя"
+    },
+    "grave-call": {
+     "desc": "Зов могилы: каждые {every} убийств поднимают призрака-черепа, который охотится {sec} с, не больше {max}. Его укусы наносят {bite}× урона твоего сильнейшего оружия призыва"
+    },
+    "hoard": {
+     "desc": "Клад: +{gain}% урона за каждые {step} золота при тебе, до +{cap}%. Траты золота снижают бонус."
     },
     "hold-the-line": {
      "desc": "Держать строй: броня до {cap}, вредители в зоне ближнего боя получают бесплатный удар с уроном ×{swing}, а рывок становится стойкой; повторный рывок выводит из стойки",
@@ -31671,7 +32789,9 @@
     },
     "fry-sentry-rush-hour": {
      "name": "Waktu Puncak",
-     "desc": "Menahan, kemudian meletakkan dua kali ganda."
+     "desc": "Menahan, kemudian meletakkan dua kali ganda.",
+     "fitted": "Menahan, kemudian meletakkan dua kali ganda. Pengawal menembak jauh lebih kerap.",
+     "fallback": "+35% kerosakan setiap tembakan."
     },
     "gravy-boat-big-spill": {
      "name": "Tumpah Besar",
@@ -31699,15 +32819,18 @@
     },
     "root-spikes-big-root": {
      "name": "Akar Besar",
-     "desc": "Satu pancang gergasi sahaja."
+     "desc": "Satu pancang gergasi sahaja.",
+     "fallback": "+35% kerosakan setiap serangan."
     },
     "root-spikes-deep-roots": {
      "name": "Akar Dalam",
-     "desc": "Pancang menyerang perosak terbesar dahulu."
+     "desc": "Pancang menyerang perosak terbesar dahulu.",
+     "fallback": "+35% kerosakan setiap serangan."
     },
     "root-spikes-root-quake": {
      "name": "Gempa Akar",
-     "desc": "Setiap letusan ketiga sangat besar."
+     "desc": "Setiap letusan ketiga sangat besar.",
+     "fallback": "+35% kerosakan setiap serangan."
     },
     "rosti-disc-big-rosti": {
      "name": "Rosti Gergasi",
@@ -31751,7 +32874,8 @@
     },
     "spud-cannon-bullseye": {
      "name": "Tepat Sasaran",
-     "desc": "Peluru menyasar perosak terbesar."
+     "desc": "Peluru menyasar perosak terbesar.",
+     "fallback": "+35% kerosakan setiap tembakan."
     },
     "spud-cannon-volley-fire": {
      "name": "Tembakan Voli",
@@ -31763,7 +32887,8 @@
     },
     "spud-lob-hot-landing": {
      "name": "Mendarat Panas",
-     "desc": "Kentang meletus di tempat ia jatuh."
+     "desc": "Kentang meletus di tempat ia jatuh.",
+     "fallback": "+35% kerosakan setiap tembakan."
     },
     "spud-lob-wide-lob": {
      "name": "Lambung Luas",
@@ -31783,15 +32908,18 @@
     },
     "steam-vent-big-pot": {
      "name": "Periuk Besar",
-     "desc": "Wap merebak jauh lebih luas."
+     "desc": "Wap merebak jauh lebih luas.",
+     "fallback": "+35% kerosakan setiap serangan."
     },
     "steam-vent-rolling-boil": {
      "name": "Gelegak",
-     "desc": "Wap berdenyut jauh lebih laju."
+     "desc": "Wap berdenyut jauh lebih laju.",
+     "fallback": "+35% kerosakan setiap serangan."
     },
     "steam-vent-scald": {
      "name": "Lecur",
-     "desc": "Wap jauh lebih mencederakan elit dan bos."
+     "desc": "Wap jauh lebih mencederakan elit dan bos.",
+     "fallback": "+35% kerosakan setiap serangan."
     },
     "tater-pup-big-pup": {
      "name": "Anjing Gemuk",
@@ -31992,6 +33120,24 @@
      "name": "Mahkota Limpahan",
      "desc": "Senjata tembakan menembak satu peluru lagi."
     },
+    "dawn-valkyrie-boots": {
+     "name": "Zirah Kaki Fajar"
+    },
+    "dawn-valkyrie-hat": {
+     "name": "Ketopong Bersayap"
+    },
+    "dawn-valkyrie-legs": {
+     "name": "Zirah Paha Fajar"
+    },
+    "ember-ronin-chest": {
+     "name": "Zirah Dada Bara"
+    },
+    "ember-ronin-hat": {
+     "name": "Kabuto Bara"
+    },
+    "ember-ronin-legs": {
+     "name": "Hakama Bara"
+    },
     "ember-striders": {
      "name": "Langkah Bara",
      "desc": "Tembakan menembusi satu lagi musuh."
@@ -32014,6 +33160,15 @@
     },
     "garden-clogs": {
      "name": "Terompah Taman"
+    },
+    "gravecaller-boots": {
+     "name": "But Pemanggil Kubur"
+    },
+    "gravecaller-chest": {
+     "name": "Rusuk Pemanggil Kubur"
+    },
+    "gravecaller-hat": {
+     "name": "Tudung Pemanggil Kubur"
     },
     "harvest-vest": {
      "name": "Rompi Tuaian"
@@ -32073,6 +33228,15 @@
     "peel-leggings": {
      "name": "Legging Kulit Ubi"
     },
+    "prism-magus-boots": {
+     "name": "Selipar Prisma"
+    },
+    "prism-magus-chest": {
+     "name": "Jubah Prisma"
+    },
+    "prism-magus-hat": {
+     "name": "Halo Prisma"
+    },
     "sack-tunic": {
      "name": "Tunik Guni"
     },
@@ -32104,6 +33268,15 @@
     "straw-hat": {
      "name": "Topi Jerami"
     },
+    "wyrm-hoarder-boots": {
+     "name": "Kuku Wyrm"
+    },
+    "wyrm-hoarder-chest": {
+     "name": "Zirah Wyrm"
+    },
+    "wyrm-hoarder-legs": {
+     "name": "Pelindung Paha Wyrm"
+    },
     "hoarfrost-mantle": {
      "name": "Jubah Fros",
      "desc": "Setiap pukulan Beku Kilat menyelubungi sasarannya dan perosak berdekatan dengan fros selagi sejuknya kekal. Musuh berfros menerima 25% lebih kerosakan daripada setiap senjata.",
@@ -32117,8 +33290,17 @@
     "buccaneer": {
      "name": "Lanun"
     },
+    "dawn-valkyrie": {
+     "name": "Valkyrie Fajar"
+    },
+    "ember-ronin": {
+     "name": "Ronin Bara"
+    },
     "fry-cook": {
      "name": "Tukang Goreng"
+    },
+    "gravecaller": {
+     "name": "Pemanggil Kubur"
     },
     "iron-skillet": {
      "name": "Kuali Besi"
@@ -32129,11 +33311,17 @@
     "pack-ranger": {
      "name": "Renjer Kawanan"
     },
+    "prism-magus": {
+     "name": "Ahli Sihir Prisma"
+    },
     "space-farmer": {
      "name": "Petani Angkasa"
     },
     "storm-sage": {
      "name": "Bomoh Ribut"
+    },
+    "wyrm-hoarder": {
+     "name": "Penimbun Wyrm"
     }
    },
    "varietyPlace": {
@@ -32166,7 +33354,7 @@
      "desc": "Baca untuk menanda sebuah X. Gali di X untuk mendapat peti."
     },
     "item-coffer": {
-     "name": "Khazanah Item",
+     "name": "Tabung Item",
      "desc": "Perlu bara semasa Jam Bara. Pilih satu item."
     },
     "mash-pylon": {
@@ -32174,7 +33362,7 @@
      "desc": "Sampai sebelum ia tenggelam: pukulan anda memberi kerosakan tiga kali ganda dan membesar selama 30 s."
     },
     "mystery-coffer": {
-     "name": "Khazanah Misteri",
+     "name": "Tabung Misteri",
      "desc": "Perlu bara semasa Jam Bara. Mengandungi peti: pilih satu ganjaran."
     },
     "thiefs-shrine": {
@@ -32187,13 +33375,29 @@
      "desc": "Sampai sebelum ia tenggelam: kilat menyambar perosak di sekeliling anda selama 30 s."
     },
     "weapon-coffer": {
-     "name": "Khazanah Senjata",
+     "name": "Tabung Senjata",
      "desc": "Perlu bara semasa Jam Bara. Pilih satu naik taraf senjata."
     }
    },
    "setRule": {
+    "convergence": {
+     "desc": "Penumpuan: perosak yang dipukul {types} jenis senjata dalam {window} s meletup dan memberi {damage}% kerosakan pukulan itu kepada perosak berdekatan"
+    },
+    "dawn-ward": {
+     "desc": "Azimat: setiap elit yang dibunuh menempa azimat, sehingga {max}. Azimat menahan pukulan seterusnya lalu meletup"
+    },
     "event-horizon": {
      "desc": "Ufuk Peristiwa: jasad yang mengorbit memadam peluru musuh kecil, setiap satu sekali setiap {dim} saat. Setiap padaman: +{gain}% kerosakan orbit selama {sec} saat, sehingga +{cap}%"
+    },
+    "flame-cut": {
+     "desc": "Tetakan Api: pukul perosak yang terbakar sekali lagi dan apinya meletus ke perosak dalam jarak {radius}",
+     "label": "1 daripada {every} serangan jarak dekat membakar perosak"
+    },
+    "grave-call": {
+     "desc": "Seruan Kubur: setiap {every} bunuhan membangkitkan roh tengkorak yang memburu selama {sec} s, sehingga {max}. Gigitannya menyerang {bite}× senjata seru anda yang paling kuat"
+    },
+    "hoard": {
+     "desc": "Timbunan: +{gain}% kerosakan bagi setiap {step} emas yang anda bawa, sehingga +{cap}%. Membelanjakan emas mengurangkannya."
     },
     "hold-the-line": {
      "desc": "Pertahan Barisan: zirah hingga {cap}, perosak dalam jarak dekat kena pukulan percuma dengan {swing}× kerosakan, dan pecut menjadi Bertahan; pecut lagi untuk lepas",
@@ -33960,7 +35164,9 @@
     },
     "fry-sentry-rush-hour": {
      "name": "Rush Hour",
-     "desc": "Ipon muna, saka doble ang ilalapag."
+     "desc": "Ipon muna, saka doble ang ilalapag.",
+     "fitted": "Ipon muna, saka doble ang ilalapag. Di-hamak na mas madalas bumaril ang mga bantay.",
+     "fallback": "+35% damage bawat tira."
     },
     "gravy-boat-big-spill": {
      "name": "Todo-Tapon",
@@ -33988,15 +35194,18 @@
     },
     "root-spikes-big-root": {
      "name": "Ugat-Higante",
-     "desc": "Isang higanteng tusok lang."
+     "desc": "Isang higanteng tusok lang.",
+     "fallback": "+35% damage bawat tama."
     },
     "root-spikes-deep-roots": {
      "name": "Malalim na Ugat",
-     "desc": "Tusok muna sa pinakamalalaking peste."
+     "desc": "Tusok muna sa pinakamalalaking peste.",
+     "fallback": "+35% damage bawat tama."
     },
     "root-spikes-root-quake": {
      "name": "Ugat-Lindol",
-     "desc": "Higante ang bawat ikatlong sabog."
+     "desc": "Higante ang bawat ikatlong sabog.",
+     "fallback": "+35% damage bawat tama."
     },
     "rosti-disc-big-rosti": {
      "name": "Jumbo Rosti",
@@ -34040,7 +35249,8 @@
     },
     "spud-cannon-bullseye": {
      "name": "Sapul",
-     "desc": "Puntirya ang pinakamalaking peste."
+     "desc": "Puntirya ang pinakamalaking peste.",
+     "fallback": "+35% damage bawat tira."
     },
     "spud-cannon-volley-fire": {
      "name": "Ratrat",
@@ -34052,7 +35262,8 @@
     },
     "spud-lob-hot-landing": {
      "name": "Lagapak",
-     "desc": "Sabog ang patatas pagbagsak."
+     "desc": "Sabog ang patatas pagbagsak.",
+     "fallback": "+35% damage bawat tira."
     },
     "spud-lob-wide-lob": {
      "name": "Kalat-Hagis",
@@ -34072,15 +35283,18 @@
     },
     "steam-vent-big-pot": {
      "name": "Kawa",
-     "desc": "Mas malawak na singaw."
+     "desc": "Mas malawak na singaw.",
+     "fallback": "+35% damage bawat tama."
     },
     "steam-vent-rolling-boil": {
      "name": "Todo-Kulo",
-     "desc": "Mas mabilis ang buga ng singaw."
+     "desc": "Mas mabilis ang buga ng singaw.",
+     "fallback": "+35% damage bawat tama."
     },
     "steam-vent-scald": {
      "name": "Paso",
-     "desc": "Mas masakit ang singaw sa elite at boss."
+     "desc": "Mas masakit ang singaw sa elite at boss.",
+     "fallback": "+35% damage bawat tama."
     },
     "tater-pup-big-pup": {
      "name": "Jumbo Tuta",
@@ -34281,6 +35495,24 @@
      "name": "Korona ng Kasaganaan",
      "desc": "May isa pang tira ang mga armas na pantira."
     },
+    "dawn-valkyrie-boots": {
+     "name": "Greaves ng Liwayway"
+    },
+    "dawn-valkyrie-hat": {
+     "name": "Pakpakang Helmet"
+    },
+    "dawn-valkyrie-legs": {
+     "name": "Saplot-Hita ng Liwayway"
+    },
+    "ember-ronin-chest": {
+     "name": "Baluti ng Baga"
+    },
+    "ember-ronin-hat": {
+     "name": "Kabuto ng Baga"
+    },
+    "ember-ronin-legs": {
+     "name": "Hakama ng Baga"
+    },
     "ember-striders": {
      "name": "Hakbang ng Baga",
      "desc": "Tumatagos sa isa pang kalaban ang mga tira."
@@ -34303,6 +35535,15 @@
     },
     "garden-clogs": {
      "name": "Bakya ng Hardin"
+    },
+    "gravecaller-boots": {
+     "name": "Bota ng Tagatawag"
+    },
+    "gravecaller-chest": {
+     "name": "Tadyang ng Tagatawag"
+    },
+    "gravecaller-hat": {
+     "name": "Talukbong ng Tagatawag"
     },
     "harvest-vest": {
      "name": "Tsaleko ng Ani"
@@ -34362,6 +35603,15 @@
     "peel-leggings": {
      "name": "Leggings na Balat"
     },
+    "prism-magus-boots": {
+     "name": "Tsinelas ng Prisma"
+    },
+    "prism-magus-chest": {
+     "name": "Balabal ng Prisma"
+    },
+    "prism-magus-hat": {
+     "name": "Halo ng Prisma"
+    },
     "sack-tunic": {
      "name": "Tunikang Sako"
     },
@@ -34393,6 +35643,15 @@
     "straw-hat": {
      "name": "Salakot"
     },
+    "wyrm-hoarder-boots": {
+     "name": "Kuko ng Wyrm"
+    },
+    "wyrm-hoarder-chest": {
+     "name": "Baluti ng Wyrm"
+    },
+    "wyrm-hoarder-legs": {
+     "name": "Saplot-Hita ng Wyrm"
+    },
     "hoarfrost-mantle": {
      "name": "Balabal ng Hamog na Yelo",
      "desc": "Bawat tama ng Flash Freeze ay nagbabalot ng hamog na yelo sa target at kalapit na peste habang may lamig. Ang may hamog na yelo ay may 25% dagdag na damage sa bawat armas.",
@@ -34406,8 +35665,17 @@
     "buccaneer": {
      "name": "Pirata"
     },
+    "dawn-valkyrie": {
+     "name": "Valkyrie ng Bukang-liwayway"
+    },
+    "ember-ronin": {
+     "name": "Ronin ng Baga"
+    },
     "fry-cook": {
      "name": "Tagaprito"
+    },
+    "gravecaller": {
+     "name": "Tagatawag ng Libingan"
     },
     "iron-skillet": {
      "name": "Kawaling Asero"
@@ -34418,11 +35686,17 @@
     "pack-ranger": {
      "name": "Ranger ng Barkada"
     },
+    "prism-magus": {
+     "name": "Salamangkero ng Prisma"
+    },
     "space-farmer": {
      "name": "Astro-Magsasaka"
     },
     "storm-sage": {
      "name": "Pantas ng Unos"
+    },
+    "wyrm-hoarder": {
+     "name": "Tagaimbak ng Wyrm"
     }
    },
    "varietyPlace": {
@@ -34481,8 +35755,24 @@
     }
    },
    "setRule": {
+    "convergence": {
+     "desc": "Pagtatagpo: sumasabog ang pesteng tinamaan ng {types} uri ng armas sa loob ng {window} s at nagbibigay ng {damage}% damage ng mga tamang iyon sa mga pesteng malapit"
+    },
+    "dawn-ward": {
+     "desc": "Pananggalang: isa sa bawat elite na mapatay mo, hanggang {max}. Sasalo ito sa susunod na tama sa iyo at sasabog"
+    },
     "event-horizon": {
      "desc": "Event Horizon: binubura ng mga umiikot na katawan ang maliliit na bala ng kaaway, bawat isa minsan kada {dim} s. Bawat bura: +{gain}% orbit damage nang {sec} s, hanggang +{cap}%"
+    },
+    "flame-cut": {
+     "desc": "Hiwang Apoy: tamaan ulit ang nasusunog na peste at sasabog ang apoy nito sa mga pesteng nasa loob ng {radius}",
+     "label": "1 sa bawat {every} tamang melee ang nagsusunog sa isang peste"
+    },
+    "grave-call": {
+     "desc": "Tawag ng Libingan: bawat {every} kill, may bumabangong multong bungo na nangangaso nang {sec} s (hanggang {max}). Kagat nito: {bite}× ng damage ng pinakamalakas mong armas na summon"
+    },
+    "hoard": {
+     "desc": "Imbak: +{gain}% damage sa bawat {step} gold na dala mo, hanggang +{cap}%. Bumababa ito kapag gumagastos ka ng gold."
     },
     "hold-the-line": {
      "desc": "Hawakan ang Linya: armor hanggang {cap}, ang pesteng abot ng melee ay tatamaan nang libre ng {swing}× damage, at ang Dash ay nagiging Tindig; mag-Dash ulit para kumawala",
@@ -35137,7 +36427,7 @@
     },
     "pot-lid": {
      "name": "पातेल्याचे झाकण",
-     "desc": "Tibo पातेल्याचे झाकण फेकतो, जे एका किड्यावरून दुसऱ्या किड्यावर टप्पा खाते आणि मग खणखणत त्याच्याकडे परत येते. प्रत्येक घावात Tibo च्या चिलखताचा काही भाग आणि त्याचे सगळे काटे जोडले जातात.",
+     "desc": "Tibo पातेल्याचे झाकण भिरकावतो, जे किड्याकडून किड्याकडे टप्पे खात जाते, मग खणखणत त्याच्याकडे परत येते. प्रत्येक घावात Tibo च्या चिलखताचा काही भाग आणि त्याचे सगळे काटे जोडले जातात.",
      "where": "सुरुवातीच्या मिनिटांत लेव्हल-अप कार्ड."
     },
     "spud-squall": {
@@ -36249,7 +37539,9 @@
     },
     "fry-sentry-rush-hour": {
      "name": "गर्दीची वेळ",
-     "desc": "थांबून दुप्पट पहारेकरी ठेवतो."
+     "desc": "थांबून दुप्पट पहारेकरी ठेवतो.",
+     "fitted": "थांबून दुप्पट पहारेकरी ठेवतो. पहारेकरी खूप जास्त वेळा गोळ्या झाडतात.",
+     "fallback": "प्रत्येक शॉटला +35% डॅमेज."
     },
     "gravy-boat-big-spill": {
      "name": "रस्सा सांड",
@@ -36277,15 +37569,18 @@
     },
     "root-spikes-big-root": {
      "name": "मोठे मूळ",
-     "desc": "अनेक नव्हे, एकच प्रचंड काटा."
+     "desc": "अनेक नव्हे, एकच प्रचंड काटा.",
+     "fallback": "प्रत्येक घावाला +35% डॅमेज."
     },
     "root-spikes-deep-roots": {
      "name": "खोल मुळे",
-     "desc": "काटे आधी सर्वात मोठ्या किड्यांना मारतात."
+     "desc": "काटे आधी सर्वात मोठ्या किड्यांना मारतात.",
+     "fallback": "प्रत्येक घावाला +35% डॅमेज."
     },
     "root-spikes-root-quake": {
      "name": "मूळकंप",
-     "desc": "प्रत्येक तिसरी उसळी प्रचंड असते."
+     "desc": "प्रत्येक तिसरी उसळी प्रचंड असते.",
+     "fallback": "प्रत्येक घावाला +35% डॅमेज."
     },
     "rosti-disc-big-rosti": {
      "name": "मोठे थालीपीठ",
@@ -36329,7 +37624,8 @@
     },
     "spud-cannon-bullseye": {
      "name": "अचूक नेम",
-     "desc": "गोळे सर्वात मोठ्या किड्यावर नेम धरतात."
+     "desc": "गोळे सर्वात मोठ्या किड्यावर नेम धरतात.",
+     "fallback": "प्रत्येक शॉटला +35% डॅमेज."
     },
     "spud-cannon-volley-fire": {
      "name": "फैरींचा मारा",
@@ -36341,7 +37637,8 @@
     },
     "spud-lob-hot-landing": {
      "name": "गरम लँडिंग",
-     "desc": "बटाटे जिथे पडतात तिथेच फुटतात."
+     "desc": "बटाटे जिथे पडतात तिथेच फुटतात.",
+     "fallback": "प्रत्येक शॉटला +35% डॅमेज."
     },
     "spud-lob-wide-lob": {
      "name": "रुंद भिरकाव",
@@ -36361,15 +37658,18 @@
     },
     "steam-vent-big-pot": {
      "name": "मोठे पातेले",
-     "desc": "वाफ खूप रुंद पसरते."
+     "desc": "वाफ खूप रुंद पसरते.",
+     "fallback": "प्रत्येक घावाला +35% डॅमेज."
     },
     "steam-vent-rolling-boil": {
      "name": "खळखळ उकळी",
-     "desc": "वाफेचे झोत खूप वेगाने येतात."
+     "desc": "वाफेचे झोत खूप वेगाने येतात.",
+     "fallback": "प्रत्येक घावाला +35% डॅमेज."
     },
     "steam-vent-scald": {
      "name": "चटका",
-     "desc": "वाफ एलिट आणि बॉसना खूप जास्त भाजते."
+     "desc": "वाफ एलिट आणि बॉसना खूप जास्त भाजते.",
+     "fallback": "प्रत्येक घावाला +35% डॅमेज."
     },
     "tater-pup-big-pup": {
      "name": "मोठे पिल्लू",
@@ -36570,6 +37870,24 @@
      "name": "सुबत्तेचा मुकुट",
      "desc": "शॉट शस्त्रे एक जास्तीचा शॉट झाडतात."
     },
+    "dawn-valkyrie-boots": {
+     "name": "पहाटेचे पायचिलखत"
+    },
+    "dawn-valkyrie-hat": {
+     "name": "पंखांचे शिरस्त्राण"
+    },
+    "dawn-valkyrie-legs": {
+     "name": "पहाटेचे मांडीचिलखत"
+    },
+    "ember-ronin-chest": {
+     "name": "निखारा चिलखत"
+    },
+    "ember-ronin-hat": {
+     "name": "निखारा काबुतो"
+    },
+    "ember-ronin-legs": {
+     "name": "निखारा हाकामा"
+    },
     "ember-striders": {
      "name": "निखाऱ्यांचे बूट",
      "desc": "शॉट आणखी एका शत्रूला भेदतात."
@@ -36592,6 +37910,15 @@
     },
     "garden-clogs": {
      "name": "बागेतल्या खडावा"
+    },
+    "gravecaller-boots": {
+     "name": "कबर-आवाहकाचे बूट"
+    },
+    "gravecaller-chest": {
+     "name": "कबर-आवाहकाच्या बरगड्या"
+    },
+    "gravecaller-hat": {
+     "name": "कबर-आवाहकाची कानटोपी"
     },
     "harvest-vest": {
      "name": "सुगीचे जाकीट"
@@ -36651,6 +37978,15 @@
     "peel-leggings": {
      "name": "सालीची लेगिंग्ज"
     },
+    "prism-magus-boots": {
+     "name": "प्रिझम मोजड्या"
+    },
+    "prism-magus-chest": {
+     "name": "प्रिझम झगा"
+    },
+    "prism-magus-hat": {
+     "name": "प्रिझम प्रभावलय"
+    },
     "sack-tunic": {
      "name": "गोणीचा अंगरखा"
     },
@@ -36682,6 +38018,15 @@
     "straw-hat": {
      "name": "गवती टोपी"
     },
+    "wyrm-hoarder-boots": {
+     "name": "वायर्मचे नखे-बूट"
+    },
+    "wyrm-hoarder-chest": {
+     "name": "वायर्म चिलखत"
+    },
+    "wyrm-hoarder-legs": {
+     "name": "वायर्मचे मांडी-कवच"
+    },
     "hoarfrost-mantle": {
      "name": "हिमकणांचा झगा",
      "desc": "झटपट गोठणचा प्रत्येक प्रहार, थंडी टिकेपर्यंत, लक्ष्य आणि जवळच्या किड्यांवर हिमकण चढवतो. हिमकणांनी झाकलेल्या शत्रूंना प्रत्येक शस्त्राकडून 25% अधिक डॅमेज होतो.",
@@ -36695,8 +38040,17 @@
     "buccaneer": {
      "name": "चाचा"
     },
+    "dawn-valkyrie": {
+     "name": "पहाटेची वाल्कीरी"
+    },
+    "ember-ronin": {
+     "name": "निखारा रोनिन"
+    },
     "fry-cook": {
      "name": "फ्राय कुक"
+    },
+    "gravecaller": {
+     "name": "कबर-आवाहक"
     },
     "iron-skillet": {
      "name": "लोखंडी तवा"
@@ -36707,11 +38061,17 @@
     "pack-ranger": {
      "name": "टोळी रेंजर"
     },
+    "prism-magus": {
+     "name": "प्रिझम जादूगार"
+    },
     "space-farmer": {
      "name": "अंतराळ शेतकरी"
     },
     "storm-sage": {
      "name": "वादळी ऋषी"
+    },
+    "wyrm-hoarder": {
+     "name": "वायर्म साठेबाज"
     }
    },
    "varietyPlace": {
@@ -36770,8 +38130,24 @@
     }
    },
    "setRule": {
+    "convergence": {
+     "desc": "संगम: {window} सेकंदात {types} प्रकारच्या शस्त्रांचे घाव लागलेला किडा फुटतो आणि जवळच्या किड्यांना त्या घावांच्या {damage}% डॅमेज देतो"
+    },
+    "dawn-ward": {
+     "desc": "रक्षाकवच: आपण मारलेल्या प्रत्येक एलिटमधून एक कवच घडते, कमाल {max}. कवच आपल्यावरचा पुढचा घाव झेलून फुटते"
+    },
     "event-horizon": {
      "desc": "इव्हेंट होरायझन: कक्षेतील वस्तू लहान शत्रू-गोळ्या पुसतात, प्रत्येकी {dim} सेकंदांत एकदा. प्रत्येक पुसण्याला: {sec} सेकंदांसाठी +{gain}% कक्षा नुकसान, कमाल +{cap}%"
+    },
+    "flame-cut": {
+     "desc": "फ्लेम कट: जळत्या किड्यावर पुन्हा घाव घातल्यास त्याची आग {radius} अंतराच्या आतल्या किड्यांवर फुटते",
+     "label": "दर {every} हातघाई घावांपैकी 1 घाव किड्याला पेटवतो"
+    },
+    "grave-call": {
+     "desc": "कबरीची हाक: दर {every} किलला एक कवटी-भूत उठून {sec} से. शिकार करते (एकावेळी कमाल {max}). त्याचा चावा आपल्या सर्वात ताकदवान मदतनीस शस्त्राच्या {bite}× डॅमेज करतो"
+    },
+    "hoard": {
+     "desc": "खजिना: आपल्याकडील दर {step} गोल्डमागे +{gain}% डॅमेज, कमाल +{cap}%. गोल्ड खर्च केल्यास तो कमी होतो."
     },
     "hold-the-line": {
      "desc": "मोर्चा धरा: चिलखत {cap} पर्यंत, हातघाईच्या पल्ल्यातील किड्यांना {swing}× डॅमेजचा फुकट फटका, आणि डॅश होतो पवित्रा; पुन्हा डॅश करून बाहेर पडा",
@@ -38538,7 +39914,9 @@
     },
     "fry-sentry-rush-hour": {
      "name": "Giờ Cao Điểm",
-     "desc": "Tụ lực, rồi đặt gấp đôi số tháp."
+     "desc": "Tụ lực, rồi đặt gấp đôi số tháp.",
+     "fitted": "Tụ lực, rồi đặt gấp đôi số tháp. Tháp bắn dồn dập hơn hẳn.",
+     "fallback": "+35% sát thương mỗi phát."
     },
     "gravy-boat-big-spill": {
      "name": "Đổ Tràn",
@@ -38566,15 +39944,18 @@
     },
     "root-spikes-big-root": {
      "name": "Rễ Cái",
-     "desc": "Một gai khổng lồ thay vì nhiều."
+     "desc": "Một gai khổng lồ thay vì nhiều.",
+     "fallback": "+35% sát thương mỗi đòn."
     },
     "root-spikes-deep-roots": {
      "name": "Rễ Sâu",
-     "desc": "Gai đâm quái to nhất trước."
+     "desc": "Gai đâm quái to nhất trước.",
+     "fallback": "+35% sát thương mỗi đòn."
     },
     "root-spikes-root-quake": {
      "name": "Địa Chấn Rễ",
-     "desc": "Mỗi đợt thứ ba cực lớn."
+     "desc": "Mỗi đợt thứ ba cực lớn.",
+     "fallback": "+35% sát thương mỗi đòn."
     },
     "rosti-disc-big-rosti": {
      "name": "Rösti Khủng",
@@ -38618,7 +39999,8 @@
     },
     "spud-cannon-bullseye": {
      "name": "Hồng Tâm",
-     "desc": "Đạn nhắm vào quái to nhất."
+     "desc": "Đạn nhắm vào quái to nhất.",
+     "fallback": "+35% sát thương mỗi phát."
     },
     "spud-cannon-volley-fire": {
      "name": "Bắn Loạt",
@@ -38630,7 +40012,8 @@
     },
     "spud-lob-hot-landing": {
      "name": "Đáp Nóng",
-     "desc": "Khoai nổ tung nơi rơi xuống."
+     "desc": "Khoai nổ tung nơi rơi xuống.",
+     "fallback": "+35% sát thương mỗi phát."
     },
     "spud-lob-wide-lob": {
      "name": "Vồng Rộng",
@@ -38650,15 +40033,18 @@
     },
     "steam-vent-big-pot": {
      "name": "Nồi Lớn",
-     "desc": "Hơi nước lan rộng hơn hẳn."
+     "desc": "Hơi nước lan rộng hơn hẳn.",
+     "fallback": "+35% sát thương mỗi đòn."
     },
     "steam-vent-rolling-boil": {
      "name": "Sôi Sùng Sục",
-     "desc": "Hơi nước xì nhanh hơn hẳn."
+     "desc": "Hơi nước xì nhanh hơn hẳn.",
+     "fallback": "+35% sát thương mỗi đòn."
     },
     "steam-vent-scald": {
      "name": "Bỏng Rát",
-     "desc": "Hơi đau hơn hẳn với tinh anh và boss."
+     "desc": "Hơi đau hơn hẳn với tinh anh và boss.",
+     "fallback": "+35% sát thương mỗi đòn."
     },
     "tater-pup-big-pup": {
      "name": "Cún Bự",
@@ -38859,6 +40245,24 @@
      "name": "Vương Miện Sung Túc",
      "desc": "Vũ khí bắn có thêm một viên đạn."
     },
+    "dawn-valkyrie-boots": {
+     "name": "Giáp Chân Bình Minh"
+    },
+    "dawn-valkyrie-hat": {
+     "name": "Mũ Giáp Có Cánh"
+    },
+    "dawn-valkyrie-legs": {
+     "name": "Giáp Hông Bình Minh"
+    },
+    "ember-ronin-chest": {
+     "name": "Giáp Ngực Than Hồng"
+    },
+    "ember-ronin-hat": {
+     "name": "Mũ Kabuto Than Hồng"
+    },
+    "ember-ronin-legs": {
+     "name": "Hakama Than Hồng"
+    },
     "ember-striders": {
      "name": "Giày Than Hồng",
      "desc": "Đạn xuyên thêm một quái."
@@ -38881,6 +40285,15 @@
     },
     "garden-clogs": {
      "name": "Guốc Làm Vườn"
+    },
+    "gravecaller-boots": {
+     "name": "Giày Kẻ Gọi Mộ"
+    },
+    "gravecaller-chest": {
+     "name": "Xương Sườn Kẻ Gọi Mộ"
+    },
+    "gravecaller-hat": {
+     "name": "Mũ Trùm Kẻ Gọi Mộ"
     },
     "harvest-vest": {
      "name": "Áo Gile Mùa Gặt"
@@ -38940,6 +40353,15 @@
     "peel-leggings": {
      "name": "Quần Bó Vỏ Khoai"
     },
+    "prism-magus-boots": {
+     "name": "Hài Lăng Kính"
+    },
+    "prism-magus-chest": {
+     "name": "Áo Choàng Lăng Kính"
+    },
+    "prism-magus-hat": {
+     "name": "Hào Quang Lăng Kính"
+    },
     "sack-tunic": {
      "name": "Áo Bao Tải"
     },
@@ -38971,6 +40393,15 @@
     "straw-hat": {
      "name": "Mũ Rơm"
     },
+    "wyrm-hoarder-boots": {
+     "name": "Vuốt Rồng"
+    },
+    "wyrm-hoarder-chest": {
+     "name": "Giáp Xích Rồng"
+    },
+    "wyrm-hoarder-legs": {
+     "name": "Giáp Đùi Rồng"
+    },
     "hoarfrost-mantle": {
      "name": "Áo Choàng Sương Giá",
      "desc": "Mỗi đòn Đông Chớp Nhoáng phủ sương giá lên mục tiêu và sâu bọ quanh đó khi cái lạnh còn kéo dài. Kẻ địch bị phủ sương giá chịu thêm 25% sát thương từ mọi vũ khí.",
@@ -38984,8 +40415,17 @@
     "buccaneer": {
      "name": "Hải Tặc"
     },
+    "dawn-valkyrie": {
+     "name": "Valkyrie Bình Minh"
+    },
+    "ember-ronin": {
+     "name": "Ronin Than Hồng"
+    },
     "fry-cook": {
      "name": "Đầu Bếp Chiên"
+    },
+    "gravecaller": {
+     "name": "Kẻ Gọi Mộ"
     },
     "iron-skillet": {
      "name": "Chảo Sắt"
@@ -38996,11 +40436,17 @@
     "pack-ranger": {
      "name": "Kiểm Lâm Bầy"
     },
+    "prism-magus": {
+     "name": "Pháp Sư Lăng Kính"
+    },
     "space-farmer": {
      "name": "Nông Dân Vũ Trụ"
     },
     "storm-sage": {
      "name": "Hiền Giả Bão Tố"
+    },
+    "wyrm-hoarder": {
+     "name": "Kẻ Giữ Kho Rồng"
     }
    },
    "varietyPlace": {
@@ -39059,8 +40505,24 @@
     }
    },
    "setRule": {
+    "convergence": {
+     "desc": "Hội Tụ: sâu bọ trúng {types} loại vũ khí trong {window} giây sẽ nổ tung, gây {damage}% sát thương của các đòn đó lên sâu bọ gần đấy"
+    },
+    "dawn-ward": {
+     "desc": "Ấn Hộ Mệnh: mỗi tinh anh bạn hạ rèn một ấn, tối đa {max}. Ấn đỡ đòn kế tiếp rồi nổ tung"
+    },
     "event-horizon": {
      "desc": "Chân trời sự kiện: vật thể quay quanh xóa đạn địch nhỏ, mỗi vật thể một lần mỗi {dim} giây. Mỗi lần xóa: +{gain}% sát thương quỹ đạo trong {sec} giây, tối đa +{cap}%"
+    },
+    "flame-cut": {
+     "desc": "Nhát Chém Lửa: đánh lại sâu bọ đang cháy, lửa của nó bùng nổ sang sâu bọ trong phạm vi {radius}",
+     "label": "Cứ {every} đòn cận chiến có 1 đòn thiêu cháy sâu bọ"
+    },
+    "grave-call": {
+     "desc": "Tiếng Gọi Mộ: cứ {every} mạng hạ gục lại dựng dậy một hồn ma đầu lâu đi săn trong {sec} giây, tối đa {max}. Cú cắn của nó gây {bite}× sát thương vũ khí triệu hồi mạnh nhất của bạn"
+    },
+    "hoard": {
+     "desc": "Kho báu: +{gain}% sát thương cho mỗi {step} vàng bạn mang, tối đa +{cap}%. Tiêu vàng sẽ làm giảm."
     },
     "hold-the-line": {
      "desc": "Giữ Trận: giáp tối đa {cap}, sâu bọ trong tầm cận chiến ăn một đòn miễn phí gây {swing}× sát thương, và lướt trở thành Thủ Thế; lướt lần nữa để thoát ra",
@@ -40827,7 +42289,9 @@
     },
     "fry-sentry-rush-hour": {
      "name": "రద్దీ వేళ",
-     "desc": "ఆగి, రెట్టింపు కాపలాలను పెడుతుంది."
+     "desc": "ఆగి, రెట్టింపు కాపలాలను పెడుతుంది.",
+     "fitted": "ఆగి, రెట్టింపు కాపలాలను పెడుతుంది. కాపలాలు మామూలు కంటే చాలా తరచుగా కాలుస్తాయి.",
+     "fallback": "ప్రతి షాట్ కి +35% డ్యామేజ్."
     },
     "gravy-boat-big-spill": {
      "name": "పెద్ద ఒలుకు",
@@ -40855,15 +42319,18 @@
     },
     "root-spikes-big-root": {
      "name": "పెద్ద వేరు",
-     "desc": "చాలా కాదు, ఒకే భారీ ముల్లు."
+     "desc": "చాలా కాదు, ఒకే భారీ ముల్లు.",
+     "fallback": "ప్రతి దెబ్బకి +35% డ్యామేజ్."
     },
     "root-spikes-deep-roots": {
      "name": "లోతు వేర్లు",
-     "desc": "ముళ్ళు ముందు అతి పెద్ద పురుగులను కొడతాయి."
+     "desc": "ముళ్ళు ముందు అతి పెద్ద పురుగులను కొడతాయి.",
+     "fallback": "ప్రతి దెబ్బకి +35% డ్యామేజ్."
     },
     "root-spikes-root-quake": {
      "name": "వేర్ల భూకంపం",
-     "desc": "ప్రతి మూడో పేలుడు భారీగా ఉంటుంది."
+     "desc": "ప్రతి మూడో పేలుడు భారీగా ఉంటుంది.",
+     "fallback": "ప్రతి దెబ్బకి +35% డ్యామేజ్."
     },
     "rosti-disc-big-rosti": {
      "name": "పెద్ద అట్టు",
@@ -40907,7 +42374,8 @@
     },
     "spud-cannon-bullseye": {
      "name": "గురి తప్పదు",
-     "desc": "గుండ్లు అతి పెద్ద పురుగుకి గురి పెడతాయి."
+     "desc": "గుండ్లు అతి పెద్ద పురుగుకి గురి పెడతాయి.",
+     "fallback": "ప్రతి షాట్ కి +35% డ్యామేజ్."
     },
     "spud-cannon-volley-fire": {
      "name": "వరుస కాల్పులు",
@@ -40919,7 +42387,8 @@
     },
     "spud-lob-hot-landing": {
      "name": "వేడి ల్యాండింగ్",
-     "desc": "ఆలూలు పడిన చోటే పేలతాయి."
+     "desc": "ఆలూలు పడిన చోటే పేలతాయి.",
+     "fallback": "ప్రతి షాట్ కి +35% డ్యామేజ్."
     },
     "spud-lob-wide-lob": {
      "name": "వెడల్పు విసురు",
@@ -40939,15 +42408,18 @@
     },
     "steam-vent-big-pot": {
      "name": "పెద్ద గంగాళం",
-     "desc": "ఆవిరి చాలా వెడల్పుగా వ్యాపిస్తుంది."
+     "desc": "ఆవిరి చాలా వెడల్పుగా వ్యాపిస్తుంది.",
+     "fallback": "ప్రతి దెబ్బకి +35% డ్యామేజ్."
     },
     "steam-vent-rolling-boil": {
      "name": "కుతకుత",
-     "desc": "ఆవిరి చాలా వేగంగా ఎగజిమ్ముతుంది."
+     "desc": "ఆవిరి చాలా వేగంగా ఎగజిమ్ముతుంది.",
+     "fallback": "ప్రతి దెబ్బకి +35% డ్యామేజ్."
     },
     "steam-vent-scald": {
      "name": "వాత",
-     "desc": "ఆవిరి ఎలైట్స్, బాసులను చాలా ఎక్కువ కాలుస్తుంది."
+     "desc": "ఆవిరి ఎలైట్స్, బాసులను చాలా ఎక్కువ కాలుస్తుంది.",
+     "fallback": "ప్రతి దెబ్బకి +35% డ్యామేజ్."
     },
     "tater-pup-big-pup": {
      "name": "పెద్ద కుక్క",
@@ -41148,6 +42620,24 @@
      "name": "సమృద్ధి కిరీటం",
      "desc": "షాట్ ఆయుధాలు ఒక షాట్ ఎక్కువ వేస్తాయి."
     },
+    "dawn-valkyrie-boots": {
+     "name": "ఉషోదయ కాలి కవచం"
+    },
+    "dawn-valkyrie-hat": {
+     "name": "రెక్కల శిరస్త్రాణం"
+    },
+    "dawn-valkyrie-legs": {
+     "name": "ఉషోదయ తొడ కవచం"
+    },
+    "ember-ronin-chest": {
+     "name": "నిప్పు కవచం"
+    },
+    "ember-ronin-hat": {
+     "name": "నిప్పు కబుటో"
+    },
+    "ember-ronin-legs": {
+     "name": "నిప్పు హకామా"
+    },
     "ember-striders": {
      "name": "నిప్పురవ్వ బూట్లు",
      "desc": "షాట్లు ఇంకో శత్రువును పియర్స్ చేస్తాయి."
@@ -41170,6 +42660,15 @@
     },
     "garden-clogs": {
      "name": "తోట పావుకోళ్ళు"
+    },
+    "gravecaller-boots": {
+     "name": "సమాధి పిలుపరి బూట్లు"
+    },
+    "gravecaller-chest": {
+     "name": "సమాధి పిలుపరి పక్కటెముకలు"
+    },
+    "gravecaller-hat": {
+     "name": "సమాధి పిలుపరి ముసుగు"
     },
     "harvest-vest": {
      "name": "పంట వెస్ట్"
@@ -41229,6 +42728,15 @@
     "peel-leggings": {
      "name": "తొక్క లెగ్గింగ్స్"
     },
+    "prism-magus-boots": {
+     "name": "ప్రిజం చెప్పులు"
+    },
+    "prism-magus-chest": {
+     "name": "ప్రిజం అంగీ"
+    },
+    "prism-magus-hat": {
+     "name": "ప్రిజం కాంతివలయం"
+    },
     "sack-tunic": {
      "name": "గోనె చొక్కా"
     },
@@ -41260,6 +42768,15 @@
     "straw-hat": {
      "name": "గడ్డి టోపీ"
     },
+    "wyrm-hoarder-boots": {
+     "name": "విర్మ్ గోళ్లు"
+    },
+    "wyrm-hoarder-chest": {
+     "name": "విర్మ్ కవచం"
+    },
+    "wyrm-hoarder-legs": {
+     "name": "విర్మ్ తొడ కవచం"
+    },
     "hoarfrost-mantle": {
      "name": "హిమపు అంగీ",
      "desc": "మెరుపు గడ్డకట్టు ప్రతి దెబ్బ, చలి ఉన్నంతసేపు, లక్ష్యాన్నీ దగ్గరి పురుగులనూ హిమంతో కప్పుతుంది. హిమం కప్పిన శత్రువులు ప్రతి ఆయుధం నుండి 25% ఎక్కువ డ్యామేజ్ పొందుతాయి.",
@@ -41273,8 +42790,17 @@
     "buccaneer": {
      "name": "బక్కనీర్"
     },
+    "dawn-valkyrie": {
+     "name": "ఉషోదయ వాల్కైరీ"
+    },
+    "ember-ronin": {
+     "name": "నిప్పు రోనిన్"
+    },
     "fry-cook": {
      "name": "ఫ్రై వంటవాడు"
+    },
+    "gravecaller": {
+     "name": "సమాధి పిలుపరి"
     },
     "iron-skillet": {
      "name": "ఇనుప బాణలి"
@@ -41285,11 +42811,17 @@
     "pack-ranger": {
      "name": "గుంపు రేంజర్"
     },
+    "prism-magus": {
+     "name": "ప్రిజం మాంత్రికుడు"
+    },
     "space-farmer": {
      "name": "అంతరిక్ష రైతు"
     },
     "storm-sage": {
      "name": "తుఫాను ముని"
+    },
+    "wyrm-hoarder": {
+     "name": "విర్మ్ నిధి కాపరి"
     }
    },
    "varietyPlace": {
@@ -41348,8 +42880,24 @@
     }
    },
    "setRule": {
+    "convergence": {
+     "desc": "సంగమం: {window} సె లోపు {types} రకాల ఆయుధాలు తగిలిన పురుగు పేలి, దగ్గరి పురుగులకు ఆ దెబ్బల్లో {damage}% డ్యామేజ్ చేస్తుంది"
+    },
+    "dawn-ward": {
+     "desc": "రక్ష: మీరు చంపే ప్రతి ఎలైట్ నుంచి ఒక రక్ష తయారవుతుంది, గరిష్ఠంగా {max}. మీకు తగిలే తర్వాతి దెబ్బను రక్ష కాచుకుని పేలుతుంది"
+    },
     "event-horizon": {
      "desc": "ఈవెంట్ హొరైజన్: కక్ష్యలో తిరిగే వస్తువులు చిన్న శత్రు తూటాలను చెరిపేస్తాయి, ఒక్కొక్కటి {dim} సె.కు ఒకసారి. ప్రతి చెరిపివేతకు: {sec} సె. పాటు +{gain}% కక్ష్య నష్టం, గరిష్ఠంగా +{cap}%"
+    },
+    "flame-cut": {
+     "desc": "ఫ్లేమ్ కట్: మండుతున్న పురుగును మళ్లీ కొడితే దాని మంట {radius} లోపలి పురుగులపై పేలుతుంది",
+     "label": "ప్రతి {every} దగ్గరి దెబ్బల్లో 1 దెబ్బ పురుగుకు నిప్పంటిస్తుంది"
+    },
+    "grave-call": {
+     "desc": "సమాధి పిలుపు: ప్రతి {every} కిల్స్ కు ఒక పుర్రె ప్రేతం లేచి {sec} సె పాటు వేటాడుతుంది (ఒకేసారి {max} వరకు). దాని కాటు డ్యామేజ్: మీ అత్యంత బలమైన సమన్ ఆయుధానికి {bite}×"
+    },
+    "hoard": {
+     "desc": "నిధి: మీ దగ్గరున్న ప్రతి {step} గోల్డ్ కు +{gain}% డ్యామేజ్, గరిష్ఠంగా +{cap}%. గోల్డ్ ఖర్చు చేస్తే ఇది తగ్గుతుంది."
     },
     "hold-the-line": {
      "desc": "నిలబడు: కవచం {cap} వరకు, దగ్గరి పరిధిలోని పురుగులకు {swing}× డ్యామేజ్ తో ఉచిత దెబ్బ, డాష్ రక్షణ భంగిమగా మారుతుంది; మళ్లీ డాష్ చేస్తే బయటపడతావు",
@@ -41372,8 +42920,8 @@
      "desc": "స్టాటిక్ స్టెప్: నడిస్తే నిప్పురవ్వలు {max} వరకు నిల్వ అవుతాయి. ప్రతి తుఫాను వాలీ ఒకటి ఖర్చు చేసి ప్రతి దెబ్బను రెండో పురుగుకు మూడు రెట్లు నష్టంతో చీలుస్తుంది. నిప్పురవ్వలు లేకపోతే తుఫాను ఆయుధాలు {slow}% నెమ్మదిగా రీఛార్జ్ అవుతాయి"
     },
     "the-hunt": {
-     "desc": "వేట: సమన్లు, కుక్కలు కనిపించే అత్యంత గట్టి పురుగును {quarry}% ఎక్కువ నష్టంతో వేటాడతాయి. అది పడితే {seconds} సె. పాటు {howl}% వేగంగా ఉంటాయి",
-     "label": "సమన్లు, కుక్కలు ఎలీట్లకు, బాస్లకు {elite}% ఎక్కువ నష్టం చేస్తాయి"
+     "desc": "వేట: కనిపించే అత్యంత గట్టి పురుగును సమన్ యూనిట్లు, కుక్కలు {quarry}% ఎక్కువ డ్యామేజ్ తో వేటాడతాయి. అది పడిపోతే {seconds} సె పాటు వాటి స్పీడ్ {howl}% పెరుగుతుంది",
+     "label": "సమన్ యూనిట్లు, కుక్కలు ఎలైట్స్ కి, బాసులకి {elite}% ఎక్కువ డ్యామేజ్ చేస్తాయి"
     }
    },
    "affix": {
@@ -43116,7 +44664,9 @@
     },
     "fry-sentry-rush-hour": {
      "name": "நெரிசல் நேரம்",
-     "desc": "காத்திருந்து, இரு மடங்கு காவலர்களை வைக்கும்."
+     "desc": "காத்திருந்து, இரு மடங்கு காவலர்களை வைக்கும்.",
+     "fitted": "காத்திருந்து, இரு மடங்கு வைக்கும். அவை சரமாரியாகச் சுடும்.",
+     "fallback": "ஷாட்டுக்கு +35% டேமேஜ்."
     },
     "gravy-boat-big-spill": {
      "name": "பெரும் சிந்தல்",
@@ -43144,15 +44694,18 @@
     },
     "root-spikes-big-root": {
      "name": "பெரும் வேர்",
-     "desc": "பல அல்ல, ஒரே ராட்சத முள்."
+     "desc": "பல அல்ல, ஒரே ராட்சத முள்.",
+     "fallback": "அடிக்கு +35% டேமேஜ்."
     },
     "root-spikes-deep-roots": {
      "name": "ஆழ வேர்கள்",
-     "desc": "முட்கள் முதலில் மிகப் பெரிய பூச்சிகளைத் தாக்கும்."
+     "desc": "முட்கள் முதலில் மிகப் பெரிய பூச்சிகளைத் தாக்கும்.",
+     "fallback": "அடிக்கு +35% டேமேஜ்."
     },
     "root-spikes-root-quake": {
      "name": "வேர் நடுக்கம்",
-     "desc": "ஒவ்வொரு மூன்றாம் வெடிப்பும் மிகப் பெரிது."
+     "desc": "ஒவ்வொரு மூன்றாம் வெடிப்பும் மிகப் பெரிது.",
+     "fallback": "அடிக்கு +35% டேமேஜ்."
     },
     "rosti-disc-big-rosti": {
      "name": "பெரிய அடை",
@@ -43196,7 +44749,8 @@
     },
     "spud-cannon-bullseye": {
      "name": "குறி தவறாது",
-     "desc": "குண்டுகள் மிகப் பெரிய பூச்சியைக் குறிவைக்கும்."
+     "desc": "குண்டுகள் மிகப் பெரிய பூச்சியைக் குறிவைக்கும்.",
+     "fallback": "ஷாட்டுக்கு +35% டேமேஜ்."
     },
     "spud-cannon-volley-fire": {
      "name": "சரமாரி",
@@ -43208,7 +44762,8 @@
     },
     "spud-lob-hot-landing": {
      "name": "சுடச்சுட இறக்கம்",
-     "desc": "உருளைகள் விழும் இடத்தில் வெடிக்கும்."
+     "desc": "உருளைகள் விழும் இடத்தில் வெடிக்கும்.",
+     "fallback": "ஷாட்டுக்கு +35% டேமேஜ்."
     },
     "spud-lob-wide-lob": {
      "name": "அகல வீச்சு",
@@ -43228,15 +44783,18 @@
     },
     "steam-vent-big-pot": {
      "name": "பெரிய அண்டா",
-     "desc": "நீராவி மிக அகலமாகப் பரவும்."
+     "desc": "நீராவி மிக அகலமாகப் பரவும்.",
+     "fallback": "அடிக்கு +35% டேமேஜ்."
     },
     "steam-vent-rolling-boil": {
      "name": "தளதளக் கொதி",
-     "desc": "நீராவி மிக வேகமாகத் துடிக்கும்."
+     "desc": "நீராவி மிக வேகமாகத் துடிக்கும்.",
+     "fallback": "அடிக்கு +35% டேமேஜ்."
     },
     "steam-vent-scald": {
      "name": "சூட்டுக் காயம்",
-     "desc": "நீராவி எலைட், பாஸ்களை மிக அதிகம் சுடும்."
+     "desc": "நீராவி எலைட், பாஸ்களை மிக அதிகம் சுடும்.",
+     "fallback": "அடிக்கு +35% டேமேஜ்."
     },
     "tater-pup-big-pup": {
      "name": "பெரிய குட்டி",
@@ -43437,6 +44995,24 @@
      "name": "செழிப்பின் கிரீடம்",
      "desc": "ஷாட் ஆயுதங்கள் ஒரு கூடுதல் ஷாட் சுடும்."
     },
+    "dawn-valkyrie-boots": {
+     "name": "விடியல் கால்கவசம்"
+    },
+    "dawn-valkyrie-hat": {
+     "name": "சிறகுத் தலைக்கவசம்"
+    },
+    "dawn-valkyrie-legs": {
+     "name": "விடியல் லெக்கிங்ஸ்"
+    },
+    "ember-ronin-chest": {
+     "name": "கனல் மார்புக் கவசம்"
+    },
+    "ember-ronin-hat": {
+     "name": "கனல் கபூட்டோ"
+    },
+    "ember-ronin-legs": {
+     "name": "கனல் ஹகாமா"
+    },
     "ember-striders": {
      "name": "தணல் மிதியடி",
      "desc": "ஷாட்கள் இன்னும் ஒரு எதிரியைத் துளைக்கும்."
@@ -43459,6 +45035,15 @@
     },
     "garden-clogs": {
      "name": "தோட்ட மரச்செருப்பு"
+    },
+    "gravecaller-boots": {
+     "name": "கல்லறை அழைப்பாளரின் காலணிகள்"
+    },
+    "gravecaller-chest": {
+     "name": "கல்லறை அழைப்பாளரின் விலா எலும்புகள்"
+    },
+    "gravecaller-hat": {
+     "name": "கல்லறை அழைப்பாளரின் முக்காடு"
     },
     "harvest-vest": {
      "name": "அறுவடை ஜாக்கெட்"
@@ -43518,6 +45103,15 @@
     "peel-leggings": {
      "name": "தோல் லெக்கிங்ஸ்"
     },
+    "prism-magus-boots": {
+     "name": "பட்டகக் காலணிகள்"
+    },
+    "prism-magus-chest": {
+     "name": "பட்டக அங்கி"
+    },
+    "prism-magus-hat": {
+     "name": "பட்டக ஒளிவட்டம்"
+    },
     "sack-tunic": {
      "name": "கோணி அங்கி"
     },
@@ -43549,6 +45143,15 @@
     "straw-hat": {
      "name": "வைக்கோல் தொப்பி"
     },
+    "wyrm-hoarder-boots": {
+     "name": "விர்ம் நகங்கள்"
+    },
+    "wyrm-hoarder-chest": {
+     "name": "விர்ம் கவசம்"
+    },
+    "wyrm-hoarder-legs": {
+     "name": "விர்ம் கால்கவசம்"
+    },
     "hoarfrost-mantle": {
      "name": "உறைபனி மேலங்கி",
      "desc": "மின்னல் உறைவின் இலக்கையும் அருகிலுள்ள பூச்சிகளையும் குளிர் உள்ளவரை உறைபனி மூடும். அவை எல்லா ஆயுதங்களாலும் 25% கூடுதல் டேமேஜ் பெறும்.",
@@ -43562,8 +45165,17 @@
     "buccaneer": {
      "name": "கடற்கொள்ளையன்"
     },
+    "dawn-valkyrie": {
+     "name": "விடியல் வால்கைரி"
+    },
+    "ember-ronin": {
+     "name": "கனல் ரோனின்"
+    },
     "fry-cook": {
      "name": "ஃப்ரை மாஸ்டர்"
+    },
+    "gravecaller": {
+     "name": "கல்லறை அழைப்பாளர்"
     },
     "iron-skillet": {
      "name": "இரும்புச் சட்டி"
@@ -43574,11 +45186,17 @@
     "pack-ranger": {
      "name": "குழு ரேஞ்சர்"
     },
+    "prism-magus": {
+     "name": "பட்டக மந்திரவாதி"
+    },
     "space-farmer": {
      "name": "விண்வெளி விவசாயி"
     },
     "storm-sage": {
      "name": "புயல் ஞானி"
+    },
+    "wyrm-hoarder": {
+     "name": "விர்ம் புதையல்காரன்"
     }
    },
    "varietyPlace": {
@@ -43612,7 +45230,7 @@
     },
     "item-coffer": {
      "name": "பொருள் பேழை",
-     "desc": "தணல் நேரத்தில் தணல்கள் செலவாகும். ஒரு பொருளைத் தேர்வுசெய்யவும்."
+     "desc": "தணல் நேரத்தில் தணல் செலவாகும். ஒரு பொருளைத் தேர்வுசெய்யவும்."
     },
     "mash-pylon": {
      "name": "மசியல் தூண்",
@@ -43620,7 +45238,7 @@
     },
     "mystery-coffer": {
      "name": "மர்மப் பேழை",
-     "desc": "தணல் நேரத்தில் தணல்கள் செலவாகும். உள்ளே ஒரு பெட்டி: ஒரு பரிசைத் தேர்வுசெய்யவும்."
+     "desc": "தணல் நேரத்தில் தணல் செலவாகும். உள்ளே ஒரு பெட்டி: ஒரு பரிசைத் தேர்வுசெய்யவும்."
     },
     "thiefs-shrine": {
      "name": "திருடன் பீடம்",
@@ -43633,12 +45251,28 @@
     },
     "weapon-coffer": {
      "name": "ஆயுதப் பேழை",
-     "desc": "தணல் நேரத்தில் தணல்கள் செலவாகும். ஓர் ஆயுத மேம்பாட்டைத் தேர்வுசெய்யவும்."
+     "desc": "தணல் நேரத்தில் தணல் செலவாகும். ஒரு ஆயுத அப்கிரேடைத் தேர்வுசெய்யவும்."
     }
    },
    "setRule": {
+    "convergence": {
+     "desc": "சங்கமம்: {window} வினாடிக்குள் {types} வகை ஆயுதங்கள் தாக்கிய பூச்சி வெடித்து, அருகிலுள்ள பூச்சிகளுக்கு அந்தத் தாக்குதல்களின் {damage}% டேமேஜ் தரும்"
+    },
+    "dawn-ward": {
+     "desc": "காப்பு: நீங்கள் கொல்லும் ஒவ்வொரு எலைட்டுக்கும் ஒன்று, {max} வரை. உங்கள் மேல் விழும் அடுத்த அடியைத் தாங்கி வெடிக்கும்"
+    },
     "event-horizon": {
      "desc": "நிகழ்வு எல்லை: சுற்றும் பொருட்கள் சிறிய எதிரி தோட்டாக்களை அழிக்கின்றன, ஒவ்வொன்றும் {dim} வி.க்கு ஒருமுறை. ஒவ்வொரு அழிப்பும்: {sec} வி. +{gain}% சுற்றுப்பாதை சேதம், அதிகபட்சம் +{cap}%"
+    },
+    "flame-cut": {
+     "desc": "ஃபிளேம் கட்: எரியும் பூச்சியை மீண்டும் அடித்தால் அதன் தீ {radius} தூரத்திலுள்ள பூச்சிகள்மீது வெடித்துப் பரவும்",
+     "label": "ஒவ்வொரு {every} கைகலப்பு அடிகளில் 1 ஒரு பூச்சியைத் தீப்பற்றவைக்கும்"
+    },
+    "grave-call": {
+     "desc": "கல்லறை அழைப்பு: ஒவ்வொரு {every} கில்களுக்கும் ஒரு மண்டை ஆவி எழுந்து {sec} வினாடி வேட்டையாடும் (ஒரே நேரத்தில் அதிகபட்சம் {max}). அதன் கடி உங்கள் மிக வலிமையான அழைப்பு ஆயுதத்தின் {bite}× டேமேஜ் தரும்"
+    },
+    "hoard": {
+     "desc": "புதையல்: நீங்கள் வைத்திருக்கும் ஒவ்வொரு {step} தங்கத்துக்கும் +{gain}% டேமேஜ், அதிகபட்சம் +{cap}%. தங்கம் செலவழித்தால் இது குறையும்."
     },
     "hold-the-line": {
      "desc": "வரிசையைப் பிடி: கவசம் {cap} வரை, கைகலப்பு தூரத்திலுள்ள பூச்சிகளுக்கு {swing}× டேமேஜுடன் இலவச அடி, டேஷ் தடுப்பு நிலையாகிறது; மீண்டும் டேஷ் செய்தால் வெளியேறலாம்",
@@ -45405,7 +47039,9 @@
     },
     "fry-sentry-rush-hour": {
      "name": "ভিড়ের সময়",
-     "desc": "থেমে থেকে দ্বিগুণ প্রহরী বসায়।"
+     "desc": "থেমে থেকে দ্বিগুণ প্রহরী বসায়।",
+     "fitted": "থেমে থেকে দ্বিগুণ প্রহরী বসায়। প্রহরীরা অনেক বেশি ঘন ঘন গুলি করে।",
+     "fallback": "প্রতি শটে +35% ড্যামেজ।"
     },
     "gravy-boat-big-spill": {
      "name": "উপচে পড়া",
@@ -45433,15 +47069,18 @@
     },
     "root-spikes-big-root": {
      "name": "বড় শিকড়",
-     "desc": "অনেকগুলো নয়, একটা বিশাল কাঁটা।"
+     "desc": "অনেকগুলো নয়, একটা বিশাল কাঁটা।",
+     "fallback": "প্রতি আঘাতে +35% ড্যামেজ।"
     },
     "root-spikes-deep-roots": {
      "name": "গভীর শিকড়",
-     "desc": "কাঁটা আগে সবচেয়ে বড় পোকাদের মারে।"
+     "desc": "কাঁটা আগে সবচেয়ে বড় পোকাদের মারে।",
+     "fallback": "প্রতি আঘাতে +35% ড্যামেজ।"
     },
     "root-spikes-root-quake": {
      "name": "শিকড়-কম্প",
-     "desc": "প্রতি তৃতীয় দফা বিশাল।"
+     "desc": "প্রতি তৃতীয় দফা বিশাল।",
+     "fallback": "প্রতি আঘাতে +35% ড্যামেজ।"
     },
     "rosti-disc-big-rosti": {
      "name": "বড় রোস্টি",
@@ -45485,7 +47124,8 @@
     },
     "spud-cannon-bullseye": {
      "name": "অব্যর্থ লক্ষ্য",
-     "desc": "গোলা সবচেয়ে বড় পোকাকে তাক করে।"
+     "desc": "গোলা সবচেয়ে বড় পোকাকে তাক করে।",
+     "fallback": "প্রতি শটে +35% ড্যামেজ।"
     },
     "spud-cannon-volley-fire": {
      "name": "ঝাঁক-গোলা",
@@ -45497,7 +47137,8 @@
     },
     "spud-lob-hot-landing": {
      "name": "গরম অবতরণ",
-     "desc": "আলু যেখানে পড়ে সেখানেই ফাটে।"
+     "desc": "আলু যেখানে পড়ে সেখানেই ফাটে।",
+     "fallback": "প্রতি শটে +35% ড্যামেজ।"
     },
     "spud-lob-wide-lob": {
      "name": "চওড়া ছোড়া",
@@ -45517,15 +47158,18 @@
     },
     "steam-vent-big-pot": {
      "name": "বড় হাঁড়ি",
-     "desc": "ভাপ অনেক বেশি চওড়া ছড়ায়।"
+     "desc": "ভাপ অনেক বেশি চওড়া ছড়ায়।",
+     "fallback": "প্রতি আঘাতে +35% ড্যামেজ।"
     },
     "steam-vent-rolling-boil": {
      "name": "টগবগে ফোটা",
-     "desc": "ভাপ অনেক দ্রুত দমকে ওঠে।"
+     "desc": "ভাপ অনেক দ্রুত দমকে ওঠে।",
+     "fallback": "প্রতি আঘাতে +35% ড্যামেজ।"
     },
     "steam-vent-scald": {
      "name": "ছ্যাঁকা",
-     "desc": "ভাপ এলিট আর বসদের অনেক বেশি আঘাত করে।"
+     "desc": "ভাপ এলিট আর বসদের অনেক বেশি আঘাত করে।",
+     "fallback": "প্রতি আঘাতে +35% ড্যামেজ।"
     },
     "tater-pup-big-pup": {
      "name": "বড় ছানা",
@@ -45726,6 +47370,24 @@
      "name": "প্রাচুর্যের মুকুট",
      "desc": "শট অস্ত্র আরও একটা শট ছোড়ে।"
     },
+    "dawn-valkyrie-boots": {
+     "name": "ভোরের পায়ের বর্ম"
+    },
+    "dawn-valkyrie-hat": {
+     "name": "ডানাওয়ালা শিরস্ত্রাণ"
+    },
+    "dawn-valkyrie-legs": {
+     "name": "ভোরের কোমরবর্ম"
+    },
+    "ember-ronin-chest": {
+     "name": "অঙ্গার বক্ষবর্ম"
+    },
+    "ember-ronin-hat": {
+     "name": "অঙ্গার কাবুতো"
+    },
+    "ember-ronin-legs": {
+     "name": "অঙ্গার হাকামা"
+    },
     "ember-striders": {
      "name": "অঙ্গার-চরণ",
      "desc": "শট আরও একটা শত্রু ভেদ করে।"
@@ -45748,6 +47410,15 @@
     },
     "garden-clogs": {
      "name": "বাগানের খড়ম"
+    },
+    "gravecaller-boots": {
+     "name": "কবর আহ্বায়কের বুট"
+    },
+    "gravecaller-chest": {
+     "name": "কবর আহ্বায়কের পাঁজর"
+    },
+    "gravecaller-hat": {
+     "name": "কবর আহ্বায়কের হুড"
     },
     "harvest-vest": {
      "name": "নবান্নের ফতুয়া"
@@ -45807,6 +47478,15 @@
     "peel-leggings": {
      "name": "খোসার লেগিংস"
     },
+    "prism-magus-boots": {
+     "name": "প্রিজম নাগরা"
+    },
+    "prism-magus-chest": {
+     "name": "প্রিজম আলখাল্লা"
+    },
+    "prism-magus-hat": {
+     "name": "প্রিজম জ্যোতির্বলয়"
+    },
     "sack-tunic": {
      "name": "বস্তার কুর্তা"
     },
@@ -45838,6 +47518,15 @@
     "straw-hat": {
      "name": "খড়ের টুপি"
     },
+    "wyrm-hoarder-boots": {
+     "name": "ওয়ার্মের নখর-বুট"
+    },
+    "wyrm-hoarder-chest": {
+     "name": "ওয়ার্মের বর্ম"
+    },
+    "wyrm-hoarder-legs": {
+     "name": "ওয়ার্মের ঊরুবর্ম"
+    },
     "hoarfrost-mantle": {
      "name": "হিমকণার আলখাল্লা",
      "desc": "ঝটপট বরফের প্রতিটা আঘাত, যতক্ষণ ঠান্ডা থাকে, লক্ষ্য আর আশপাশের পোকাদের হিমকণায় ঢেকে দেয়। হিমকণায় ঢাকা শত্রুরা প্রতিটা অস্ত্র থেকে 25% বেশি ড্যামেজ পায়।",
@@ -45851,8 +47540,17 @@
     "buccaneer": {
      "name": "জলদস্যু"
     },
+    "dawn-valkyrie": {
+     "name": "ভোরের ভালকিরি"
+    },
+    "ember-ronin": {
+     "name": "অঙ্গার রোনিন"
+    },
     "fry-cook": {
      "name": "ফ্রাই-কুক"
+    },
+    "gravecaller": {
+     "name": "কবর আহ্বায়ক"
     },
     "iron-skillet": {
      "name": "লোহার কড়াই"
@@ -45863,11 +47561,17 @@
     "pack-ranger": {
      "name": "দলের রেঞ্জার"
     },
+    "prism-magus": {
+     "name": "প্রিজম জাদুকর"
+    },
     "space-farmer": {
      "name": "মহাকাশ চাষি"
     },
     "storm-sage": {
      "name": "ঝড়ের ঋষি"
+    },
+    "wyrm-hoarder": {
+     "name": "ওয়ার্ম মজুতদার"
     }
    },
    "varietyPlace": {
@@ -45926,8 +47630,24 @@
     }
    },
    "setRule": {
+    "convergence": {
+     "desc": "সম্মিলন: {window} সেকেন্ডের মধ্যে {types} ধরনের অস্ত্রের আঘাত পেলে পোকা ফেটে যায় আর কাছের পোকাদের সেই আঘাতগুলোর {damage}% ড্যামেজ দেয়"
+    },
+    "dawn-ward": {
+     "desc": "রক্ষাকবচ: প্রতিবার এলিট মারলে একটা তৈরি হয়, সর্বোচ্চ {max}টা। সেটা আপনার দিকে আসা পরের আঘাত সয়ে নিয়ে ফেটে পড়ে"
+    },
     "event-horizon": {
      "desc": "ইভেন্ট হরাইজন: কক্ষপথের বস্তুগুলো ছোট শত্রু-গুলি মুছে দেয়, প্রতিটি {dim} সেকেন্ডে একবার। প্রতিটি মোছায়: {sec} সেকেন্ডের জন্য +{gain}% কক্ষপথ ক্ষতি, সর্বোচ্চ +{cap}%"
+    },
+    "flame-cut": {
+     "desc": "ফ্লেম কাট: জ্বলন্ত পোকাকে আবার আঘাত করলে তার আগুন {radius} দূরত্বের মধ্যে থাকা পোকাদের উপর ফেটে পড়ে",
+     "label": "প্রতি {every}টি হাতাহাতি আঘাতের 1টিতে একটা পোকার গায়ে আগুন ধরে"
+    },
+    "grave-call": {
+     "desc": "কবরের ডাক: প্রতি {every}টা কিলে একটা খুলি-প্রেত ওঠে আর {sec} সেকেন্ড শিকার করে, একসাথে সর্বোচ্চ {max}টা। এর কামড়ে আপনার সবচেয়ে শক্তিশালী সামন অস্ত্রের {bite}× ড্যামেজ হয়"
+    },
+    "hoard": {
+     "desc": "গুপ্তধন: আপনার সঙ্গে থাকা প্রতি {step} গোল্ডের জন্য +{gain}% ড্যামেজ, সর্বোচ্চ +{cap}%। গোল্ড খরচ করলে তা কমে যায়।"
     },
     "hold-the-line": {
      "desc": "লাইন ধরে রাখো: বর্ম সর্বোচ্চ {cap}, হাতাহাতি নাগালের পোকা {swing}× ড্যামেজের একটা ফ্রি আঘাত খায়, আর ড্যাশ হয়ে যায় ঢাল-ঠেকা; আবার ড্যাশ দিলে ঠেকা ভেঙে বেরিয়ে যাও",
@@ -45950,8 +47670,8 @@
      "desc": "স্ট্যাটিক স্টেপ: হাঁটলে স্ফুলিঙ্গ জমা হয়, {max} পর্যন্ত। প্রতিটি ঝড়ের ভলি একটি খরচ করে প্রতিটি আঘাতকে তিনগুণ ক্ষতিতে দ্বিতীয় একটি পোকার দিকে ভাগ করে। স্ফুলিঙ্গ না থাকলে ঝড়ের অস্ত্র {slow}% ধীরে রিচার্জ হয়"
     },
     "the-hunt": {
-     "desc": "শিকার: সমন আর কুকুরেরা দৃশ্যের সবচেয়ে শক্ত পোকাকে {quarry}% বেশি ক্ষতিতে শিকার করে। সেটি পড়লে তারা {seconds} সে. {howl}% দ্রুত হয়",
-     "label": "সমন আর কুকুরেরা এলিট ও বসদের {elite}% বেশি ক্ষতি করে"
+     "desc": "শিকার: সামন আর কুকুরেরা দৃশ্যের সবচেয়ে শক্ত পোকাকে {quarry}% বেশি ক্ষতিতে শিকার করে। সেটি পড়লে তারা {seconds} সে. {howl}% দ্রুত হয়",
+     "label": "সামন আর কুকুরেরা এলিট ও বসদের {elite}% বেশি ক্ষতি করে"
     }
    },
    "affix": {
@@ -47694,7 +49414,9 @@
     },
     "fry-sentry-rush-hour": {
      "name": "ชั่วโมงเร่งด่วน",
-     "desc": "ชาร์จก่อน แล้ววางเพิ่มเป็นสองเท่า"
+     "desc": "ชาร์จก่อน แล้ววางเพิ่มเป็นสองเท่า",
+     "fitted": "ชาร์จก่อน แล้ววางเพิ่มเป็นสองเท่า ป้อมยิงถี่ขึ้นมาก",
+     "fallback": "ดาเมจ +35% ต่อนัด"
     },
     "gravy-boat-big-spill": {
      "name": "ราดเต็มๆ",
@@ -47722,15 +49444,18 @@
     },
     "root-spikes-big-root": {
      "name": "รากยักษ์",
-     "desc": "หนามยักษ์อันเดียวแทนหลายอัน"
+     "desc": "หนามยักษ์อันเดียวแทนหลายอัน",
+     "fallback": "ดาเมจ +35% ต่อการโจมตี"
     },
     "root-spikes-deep-roots": {
      "name": "รากลึก",
-     "desc": "หนามแทงศัตรูพืชตัวใหญ่ก่อน"
+     "desc": "หนามแทงศัตรูพืชตัวใหญ่ก่อน",
+     "fallback": "ดาเมจ +35% ต่อการโจมตี"
     },
     "root-spikes-root-quake": {
      "name": "รากสะเทือน",
-     "desc": "พุ่งทุกครั้งที่สามใหญ่ยักษ์"
+     "desc": "พุ่งทุกครั้งที่สามใหญ่ยักษ์",
+     "fallback": "ดาเมจ +35% ต่อการโจมตี"
     },
     "rosti-disc-big-rosti": {
      "name": "รอสตีจัมโบ้",
@@ -47774,7 +49499,8 @@
     },
     "spud-cannon-bullseye": {
      "name": "เข้าเป้า",
-     "desc": "กระสุนเล็งศัตรูพืชตัวใหญ่สุด"
+     "desc": "กระสุนเล็งศัตรูพืชตัวใหญ่สุด",
+     "fallback": "ดาเมจ +35% ต่อนัด"
     },
     "spud-cannon-volley-fire": {
      "name": "ระดมยิง",
@@ -47786,7 +49512,8 @@
     },
     "spud-lob-hot-landing": {
      "name": "ลงจอดร้อนแรง",
-     "desc": "มันฝรั่งแตกตรงจุดที่ตก"
+     "desc": "มันฝรั่งแตกตรงจุดที่ตก",
+     "fallback": "ดาเมจ +35% ต่อนัด"
     },
     "spud-lob-wide-lob": {
      "name": "โยนกระจาย",
@@ -47806,15 +49533,18 @@
     },
     "steam-vent-big-pot": {
      "name": "หม้อใหญ่",
-     "desc": "ไอร้อนแผ่กว้างขึ้นมาก"
+     "desc": "ไอร้อนแผ่กว้างขึ้นมาก",
+     "fallback": "ดาเมจ +35% ต่อการโจมตี"
     },
     "steam-vent-rolling-boil": {
      "name": "เดือดพล่าน",
-     "desc": "ไอร้อนพุ่งถี่ขึ้นมาก"
+     "desc": "ไอร้อนพุ่งถี่ขึ้นมาก",
+     "fallback": "ดาเมจ +35% ต่อการโจมตี"
     },
     "steam-vent-scald": {
      "name": "ลวกเดือด",
-     "desc": "ไอร้อนทำดาเมจอีลีทและบอสมากขึ้นมาก"
+     "desc": "ไอร้อนทำดาเมจอีลีทและบอสมากขึ้นมาก",
+     "fallback": "ดาเมจ +35% ต่อการโจมตี"
     },
     "tater-pup-big-pup": {
      "name": "หมาตัวโต",
@@ -48015,6 +49745,24 @@
      "name": "มงกุฎแห่งความอุดม",
      "desc": "อาวุธยิงได้กระสุนเพิ่ม 1 ลูก"
     },
+    "dawn-valkyrie-boots": {
+     "name": "สนับแข้งรุ่งอรุณ"
+    },
+    "dawn-valkyrie-hat": {
+     "name": "หมวกเกราะติดปีก"
+    },
+    "dawn-valkyrie-legs": {
+     "name": "เกราะสะโพกรุ่งอรุณ"
+    },
+    "ember-ronin-chest": {
+     "name": "เกราะอกถ่านแดง"
+    },
+    "ember-ronin-hat": {
+     "name": "คาบูโตะถ่านแดง"
+    },
+    "ember-ronin-legs": {
+     "name": "ฮากามะถ่านแดง"
+    },
     "ember-striders": {
      "name": "บู๊ตถ่านเพลิง",
      "desc": "กระสุนทะลุศัตรูเพิ่ม 1 ตัว"
@@ -48037,6 +49785,15 @@
     },
     "garden-clogs": {
      "name": "เกี๊ยะทำสวน"
+    },
+    "gravecaller-boots": {
+     "name": "รองเท้าผู้เรียกหลุมศพ"
+    },
+    "gravecaller-chest": {
+     "name": "ซี่โครงผู้เรียกหลุมศพ"
+    },
+    "gravecaller-hat": {
+     "name": "ฮู้ดผู้เรียกหลุมศพ"
     },
     "harvest-vest": {
      "name": "เสื้อกั๊กเก็บเกี่ยว"
@@ -48096,6 +49853,15 @@
     "peel-leggings": {
      "name": "เลกกิ้งเปลือกมัน"
     },
+    "prism-magus-boots": {
+     "name": "รองเท้าแตะปริซึม"
+    },
+    "prism-magus-chest": {
+     "name": "เสื้อคลุมปริซึม"
+    },
+    "prism-magus-hat": {
+     "name": "รัศมีปริซึม"
+    },
     "sack-tunic": {
      "name": "เสื้อกระสอบ"
     },
@@ -48127,6 +49893,15 @@
     "straw-hat": {
      "name": "หมวกฟาง"
     },
+    "wyrm-hoarder-boots": {
+     "name": "กรงเล็บมังกร"
+    },
+    "wyrm-hoarder-chest": {
+     "name": "เกราะโซ่มังกร"
+    },
+    "wyrm-hoarder-legs": {
+     "name": "เกราะต้นขามังกร"
+    },
     "hoarfrost-mantle": {
      "name": "เสื้อคลุมน้ำค้างแข็ง",
      "desc": "ทุกครั้งที่แช่แข็งฉับพลันโดนเป้า จะเคลือบน้ำค้างแข็งให้เป้าและศัตรูพืชรอบๆ ตราบที่ความเย็นยังอยู่ ศัตรูที่ถูกเคลือบน้ำค้างแข็งจะรับดาเมจจากอาวุธทุกชิ้นเพิ่ม 25%",
@@ -48140,8 +49915,17 @@
     "buccaneer": {
      "name": "โจรสลัด"
     },
+    "dawn-valkyrie": {
+     "name": "วัลคีรีรุ่งอรุณ"
+    },
+    "ember-ronin": {
+     "name": "โรนินถ่านแดง"
+    },
     "fry-cook": {
      "name": "พ่อครัวมันทอด"
+    },
+    "gravecaller": {
+     "name": "ผู้เรียกหลุมศพ"
     },
     "iron-skillet": {
      "name": "กระทะเหล็ก"
@@ -48152,11 +49936,17 @@
     "pack-ranger": {
      "name": "เรนเจอร์ฝูงหมา"
     },
+    "prism-magus": {
+     "name": "จอมเวทปริซึม"
+    },
     "space-farmer": {
      "name": "ชาวไร่อวกาศ"
     },
     "storm-sage": {
      "name": "ปราชญ์พายุ"
+    },
+    "wyrm-hoarder": {
+     "name": "นักสะสมสมบัติมังกร"
     }
    },
    "varietyPlace": {
@@ -48215,8 +50005,24 @@
     }
    },
    "setRule": {
+    "convergence": {
+     "desc": "บรรจบ: ศัตรูพืชที่โดนอาวุธ {types} ชนิดภายใน {window} วินาทีจะระเบิด สร้างดาเมจ {damage}% ของการโจมตีเหล่านั้นใส่ศัตรูพืชใกล้เคียง"
+    },
+    "dawn-ward": {
+     "desc": "ยันต์คุ้มภัย: อีลีททุกตัวที่สังหารจะหลอมยันต์ 1 ผืน สูงสุด {max} ยันต์จะรับการโจมตีครั้งถัดไปแล้วระเบิด"
+    },
     "event-horizon": {
      "desc": "ขอบฟ้าเหตุการณ์: วัตถุที่โคจรลบกระสุนศัตรูขนาดเล็ก แต่ละชิ้นได้ครั้งละ {dim} วิ ลบแต่ละครั้ง: ความเสียหายวงโคจร +{gain}% นาน {sec} วิ สูงสุด +{cap}%"
+    },
+    "flame-cut": {
+     "desc": "คมดาบเพลิง: โจมตีศัตรูพืชที่ติดไฟซ้ำ แล้วไฟของมันจะระเบิดใส่ศัตรูพืชในระยะ {radius}",
+     "label": "การโจมตีระยะประชิด 1 ใน {every} ครั้งทำให้ศัตรูพืชติดไฟ"
+    },
+    "grave-call": {
+     "desc": "เสียงเรียกจากหลุมศพ: ทุกการสังหาร {every} ครั้ง จะปลุกภูตหัวกะโหลกที่ออกล่า {sec} วิ พร้อมกันได้สูงสุด {max} ตน การกัดของมันสร้างดาเมจ {bite}× ของอาวุธอัญเชิญที่แรงที่สุดของคุณ"
+    },
+    "hoard": {
+     "desc": "กองสมบัติ: ดาเมจ +{gain}% ต่อทองที่พกทุก {step} สูงสุด +{cap}% การใช้ทองจะทำให้ลดลง"
     },
     "hold-the-line": {
      "desc": "ยืนหยัด: เกราะสูงสุด {cap} ศัตรูพืชในระยะประชิดโดนฟันฟรีดาเมจ {swing} เท่า และแดชกลายเป็นตั้งรับ แดชอีกครั้งเพื่อหลุดออก",
@@ -48325,8 +50131,8 @@
      "desc": "Kowace zabura na yanka kowane ƙwaro a kan hanyar Tibo. Tsakanin zabura da zabura, yana kuma yankawa a kan hanyar da ya taka yanzu-yanzu."
     },
     "mash-mallet": {
-     "name": "Guduma na daka",
-     "desc": "Wani matukin daka yana bugun ƙwaron da ya fi kusa a ƙafafun Tibo."
+     "name": "Gudumar Daka",
+     "desc": "Wata taɓarya tana bugun ƙwaron da ya fi kusa a ƙafafun Tibo."
     },
     "mash-mortar": {
      "name": "Turmin Dankali",
@@ -48341,8 +50147,8 @@
      "desc": "Yana sara a gaban Tibo da bayansa. Yawan HP da Tibo ya rasa, yawan ƙarfin bugunsa."
     },
     "peel-lash": {
-     "name": "Bulala na bawo",
-     "desc": "Dogayen bawon dankali yana bugun ƙwaron da ya fi kusa, sa’an nan ya tsalle zuwa na gefe."
+     "name": "Bulalar Ɓawo",
+     "desc": "Dogon ɓawon dankali yana bugun ƙwaron da ya fi kusa, sa’an nan ya yi tsalle zuwa na gefe."
     },
     "peeler": {
      "name": "Abin Feɗe",
@@ -48381,8 +50187,8 @@
      "desc": "Toho da ke nufar maƙiya."
     },
     "skillet-flail": {
-     "name": "Bulala na kwano",
-     "desc": "Wani kwano na ƙarfe yana bugun ƙwari a gaban Tibo da ƙwari a bayansa."
+     "name": "Bulalar Kasko",
+     "desc": "Wani kasko na ƙarfe yana bugun ƙwari a gaban Tibo da ƙwari a bayansa."
     },
     "small-fry": {
      "name": "Ƙaramin Soya",
@@ -48402,7 +50208,7 @@
     },
     "spud-dynamo": {
      "name": "Dinamon Dankali",
-     "desc": "Tashin sitaci biyu na kewaye Tibo kuma suna harba abin da suka taɓa."
+     "desc": "Tartsatsin sitaci biyu na kewaye Tibo kuma suna harbin abin da suka taɓa."
     },
     "spud-lob": {
      "name": "Jifan Dankali",
@@ -48458,11 +50264,11 @@
     },
     "crater-pound": {
      "name": "Ramin daka",
-     "desc": "Matukin daka yana bugun ƙwari biyu a ƙafafun Tibo, kuma kowane bugu yana faɗuwa da faɗi."
+     "desc": "Taɓaryar tana bugun ƙwari biyu a ƙafafun Tibo, kuma kowane bugu yana faɗuwa da faɗi."
     },
     "dynamo-coil": {
-     "name": "Naɗar Dinamo",
-     "desc": "Tashin ya tsaya a waje, kuma na uku ya shiga."
+     "name": "Naɗin Dinamo",
+     "desc": "Tartsatsin suna tsayawa a waje, kuma na uku yana haɗuwa da su."
     },
     "eternal-sprouts": {
      "name": "Toho na Har Abada",
@@ -48509,8 +50315,8 @@
      "desc": "Dogon bugun man soya. Lahani ninki biyu ga gwaraza da shugabanni."
     },
     "iron-flail": {
-     "name": "Bulala na ƙarfe",
-     "desc": "Wani kwano mai nauyi yana bugun ƙwari a gaban Tibo da ƙwari a bayansa da faɗi."
+     "name": "Bulalar Ƙarfe",
+     "desc": "Wani kasko mai nauyi yana bugun ƙwari a gaban Tibo da ƙwari a bayansa da faɗi."
     },
     "kettle-cyclone": {
      "name": "Guguwar Tukunya",
@@ -48557,8 +50363,8 @@
      "desc": "Mashi uku da ke ratsa duk abin da ake gani."
     },
     "rind-whip": {
-     "name": "Bulala mai kauri",
-     "desc": "Dogayen bawon dankali yana bugun ƙwaron da ya fi kusa, sa’an nan ya tsalle kan ƙwarin da ke gefe."
+     "name": "Bulala Mai Kauri",
+     "desc": "Dogon ɓawon dankali yana bugun ƙwaron da ya fi kusa, sa’an nan ya yi tsalle kan ƙwarin da ke gefe."
     },
     "rosti-storm": {
      "name": "Guguwar Rösti",
@@ -49983,7 +51789,9 @@
     },
     "fry-sentry-rush-hour": {
      "name": "Cunkoso",
-     "desc": "Yana jira, sai ya ajiye ninki biyu."
+     "desc": "Yana jira, sai ya ajiye ninki biyu.",
+     "fitted": "Yana jira, sai ya ajiye ninki biyu. Masu gadin sun fi yawaita harbi sosai.",
+     "fallback": "+35% lahani a kowane harbi."
     },
     "gravy-boat-big-spill": {
      "name": "Zubar Miya",
@@ -50011,15 +51819,18 @@
     },
     "root-spikes-big-root": {
      "name": "Babbar Saiwa",
-     "desc": "Ƙatuwar ƙaya ɗaya kawai."
+     "desc": "Ƙatuwar ƙaya ɗaya kawai.",
+     "fallback": "+35% lahani a kowane bugu."
     },
     "root-spikes-deep-roots": {
      "name": "Saiwa Mai Zurfi",
-     "desc": "Ƙaya na fara da ƙwari mafi girma."
+     "desc": "Ƙaya na fara da ƙwari mafi girma.",
+     "fallback": "+35% lahani a kowane bugu."
     },
     "root-spikes-root-quake": {
      "name": "Girgizar Saiwa",
-     "desc": "Kowace fashewa ta uku ƙatuwa ce."
+     "desc": "Kowace fashewa ta uku ƙatuwa ce.",
+     "fallback": "+35% lahani a kowane bugu."
     },
     "rosti-disc-big-rosti": {
      "name": "Babban Rösti",
@@ -50063,7 +51874,8 @@
     },
     "spud-cannon-bullseye": {
      "name": "Kai Tsaye",
-     "desc": "Harsasai na nufar ƙwaro mafi girma."
+     "desc": "Harsasai na nufar ƙwaro mafi girma.",
+     "fallback": "+35% lahani a kowane harbi."
     },
     "spud-cannon-volley-fire": {
      "name": "Ruwan Harbi",
@@ -50075,7 +51887,8 @@
     },
     "spud-lob-hot-landing": {
      "name": "Saukar Zafi",
-     "desc": "Dankali na fashewa inda ya sauka."
+     "desc": "Dankali na fashewa inda ya sauka.",
+     "fallback": "+35% lahani a kowane harbi."
     },
     "spud-lob-wide-lob": {
      "name": "Jifa Mai Faɗi",
@@ -50095,15 +51908,18 @@
     },
     "steam-vent-big-pot": {
      "name": "Babbar Tukunya",
-     "desc": "Tururi ya fi bazuwa sosai."
+     "desc": "Tururi ya fi bazuwa sosai.",
+     "fallback": "+35% lahani a kowane bugu."
     },
     "steam-vent-rolling-boil": {
      "name": "Tafarfasa",
-     "desc": "Tururi na tashi da sauri sosai."
+     "desc": "Tururi na tashi da sauri sosai.",
+     "fallback": "+35% lahani a kowane bugu."
     },
     "steam-vent-scald": {
      "name": "Ƙuna",
-     "desc": "Tururi ya fi cutar gwaraza da shugabanni sosai."
+     "desc": "Tururi ya fi cutar gwaraza da shugabanni sosai.",
+     "fallback": "+35% lahani a kowane bugu."
     },
     "tater-pup-big-pup": {
      "name": "Ƙaton Kare",
@@ -50304,6 +52120,24 @@
      "name": "Kambin Yalwa",
      "desc": "Makaman harbi na harba ƙarin harsashi ɗaya."
     },
+    "dawn-valkyrie-boots": {
+     "name": "Sulken Ƙafar Alfijir"
+    },
+    "dawn-valkyrie-hat": {
+     "name": "Kwalkwali mai Fuka-fukai"
+    },
+    "dawn-valkyrie-legs": {
+     "name": "Sulken Kwankwason Alfijir"
+    },
+    "ember-ronin-chest": {
+     "name": "Sulken Garwashi"
+    },
+    "ember-ronin-hat": {
+     "name": "Kwalkwalin Garwashi"
+    },
+    "ember-ronin-legs": {
+     "name": "Hakamar Garwashi"
+    },
     "ember-striders": {
      "name": "Takalman Garwashi",
      "desc": "Harsasai na huda ƙarin maƙiyi ɗaya."
@@ -50326,6 +52160,15 @@
     },
     "garden-clogs": {
      "name": "Takalman Lambu"
+    },
+    "gravecaller-boots": {
+     "name": "Takalman Mai Kiran Kabari"
+    },
+    "gravecaller-chest": {
+     "name": "Haƙarƙarin Mai Kiran Kabari"
+    },
+    "gravecaller-hat": {
+     "name": "Hular Mai Kiran Kabari"
     },
     "harvest-vest": {
      "name": "Rigar Girbi"
@@ -50385,6 +52228,15 @@
     "peel-leggings": {
      "name": "Wandon Ɓawo"
     },
+    "prism-magus-boots": {
+     "name": "Takalman Madubi"
+    },
+    "prism-magus-chest": {
+     "name": "Rigar Madubi"
+    },
+    "prism-magus-hat": {
+     "name": "Hasken Madubi"
+    },
     "sack-tunic": {
      "name": "Rigar Buhu"
     },
@@ -50416,6 +52268,15 @@
     "straw-hat": {
      "name": "Malafa"
     },
+    "wyrm-hoarder-boots": {
+     "name": "Faratan Dodo"
+    },
+    "wyrm-hoarder-chest": {
+     "name": "Sulken Dodo"
+    },
+    "wyrm-hoarder-legs": {
+     "name": "Garkuwar Cinyar Dodo"
+    },
     "hoarfrost-mantle": {
      "name": "Mayafin Ƙanƙara",
      "desc": "Kowane bugun Daskarewa Nan Take yana lulluɓe abin da ya buga da ƙwarin da ke kusa da ƙanƙara muddin sanyin yana nan. Maƙiyan da ƙanƙara ta lulluɓe suna shan ƙarin lahani 25% daga kowane makami.",
@@ -50429,8 +52290,17 @@
     "buccaneer": {
      "name": "Ɗan Fashi"
     },
+    "dawn-valkyrie": {
+     "name": "Valkiriyar Alfijir"
+    },
+    "ember-ronin": {
+     "name": "Ronin Garwashi"
+    },
     "fry-cook": {
      "name": "Mai Soya"
+    },
+    "gravecaller": {
+     "name": "Mai Kiran Kabari"
     },
     "iron-skillet": {
      "name": "Kaskon Ƙarfe"
@@ -50441,11 +52311,17 @@
     "pack-ranger": {
      "name": "Jagoran Tawaga"
     },
+    "prism-magus": {
+     "name": "Bokan Madubi"
+    },
     "space-farmer": {
      "name": "Manomin Sama"
     },
     "storm-sage": {
      "name": "Masanin Hadari"
+    },
+    "wyrm-hoarder": {
+     "name": "Mai Tara Dukiyar Dodo"
     }
    },
    "varietyPlace": {
@@ -50487,7 +52363,7 @@
     },
     "mystery-coffer": {
      "name": "Taskar Asiri",
-     "desc": "Tana cin garwashi a Lokacin Garwashi. Akwai akwati a ciki: zaɓi kyauta ɗaya."
+     "desc": "Tana cin garwashi a Lokacin Garwashi. Akwai akwati a ciki: zaɓi lada ɗaya."
     },
     "thiefs-shrine": {
      "name": "Rumfar Ɓarawo",
@@ -50500,12 +52376,28 @@
     },
     "weapon-coffer": {
      "name": "Taskar Makamai",
-     "desc": "Tana cin garwashi a Lokacin Garwashi. Zaɓi ƙarin ƙarfin makami ɗaya."
+     "desc": "Tana cin garwashi a Lokacin Garwashi. Zaɓi haɓakawar makami ɗaya."
     }
    },
    "setRule": {
+    "convergence": {
+     "desc": "Haɗuwa: ƙwaron da nau’in makami {types} suka buga cikin daƙiƙa {window} yana fashewa kuma yana yi wa ƙwari na kusa {damage}% na lahanin waɗannan bugun"
+    },
+    "dawn-ward": {
+     "desc": "Garkuwa: kowane gwarzo da ka kashe yana ƙera garkuwa, har zuwa {max}. Garkuwa tana karɓar bugu na gaba ta fashe"
+    },
     "event-horizon": {
      "desc": "Event Horizon: abubuwan da ke kewayawa suna goge ƙananan harsasan maƙiya, kowanne sau ɗaya a kowace {dim} s. Kowace gogewa: +{gain}% lalacewar kewaye na {sec} s, har zuwa +{cap}%"
+    },
+    "flame-cut": {
+     "desc": "Yankan Wuta: sake bugun ƙwaro mai ci da wuta, wutarsa za ta fashe kan ƙwari a cikin {radius}",
+     "label": "Bugun kusa 1 cikin kowane {every} yana cinna wa ƙwaro wuta"
+    },
+    "grave-call": {
+     "desc": "Kiran Kabari: duk kisa {every} yana tayar da fatalwar ƙoƙon kai mai farauta na daƙiƙa {sec}, har zuwa {max}. Cizonta yana yin lahani {bite}× na makaminka na kira mafi ƙarfi"
+    },
+    "hoard": {
+     "desc": "Taska: +{gain}% lahani ga kowace zinariya {step} da kake ɗauke da ita, har zuwa +{cap}%. Kashe zinariya yana rage shi."
     },
     "hold-the-line": {
      "desc": "Riƙe Layi: sulke har {cap}, ƙwarin da ke nisan kusa suna shan bugu kyauta da lahani ninki {swing}, kuma zabura ta zama Tsayuwa; sake zabura don fita",
@@ -52272,7 +54164,9 @@
     },
     "fry-sentry-rush-hour": {
      "name": "Go-Slow",
-     "desc": "E go hold, then drop double."
+     "desc": "E go hold, then drop double.",
+     "fitted": "E go hold, then drop double. Di sentries dey shoot faster well well.",
+     "fallback": "+35% damage every shot."
     },
     "gravy-boat-big-spill": {
      "name": "Big Spill",
@@ -52300,15 +54194,18 @@
     },
     "root-spikes-big-root": {
      "name": "Big Root",
-     "desc": "One huge spike, no be plenti."
+     "desc": "One huge spike, no be plenti.",
+     "fallback": "+35% damage every hit."
     },
     "root-spikes-deep-roots": {
      "name": "Deep Roots",
-     "desc": "Spikes dey hit di biggest pests first."
+     "desc": "Spikes dey hit di biggest pests first.",
+     "fallback": "+35% damage every hit."
     },
     "root-spikes-root-quake": {
      "name": "Root Quake",
-     "desc": "Every third burst big well well."
+     "desc": "Every third burst big well well.",
+     "fallback": "+35% damage every hit."
     },
     "rosti-disc-big-rosti": {
      "name": "Big Rösti",
@@ -52352,7 +54249,8 @@
     },
     "spud-cannon-bullseye": {
      "name": "Bullseye",
-     "desc": "Shells dey aim di biggest pest."
+     "desc": "Shells dey aim di biggest pest.",
+     "fallback": "+35% damage every shot."
     },
     "spud-cannon-volley-fire": {
      "name": "Volley Fire",
@@ -52364,7 +54262,8 @@
     },
     "spud-lob-hot-landing": {
      "name": "Hot Landing",
-     "desc": "Potatoes dey burst where dem land."
+     "desc": "Potatoes dey burst where dem land.",
+     "fallback": "+35% damage every shot."
     },
     "spud-lob-wide-lob": {
      "name": "Wide Throw",
@@ -52384,15 +54283,18 @@
     },
     "steam-vent-big-pot": {
      "name": "Big Pot",
-     "desc": "Steam dey spread wide well well."
+     "desc": "Steam dey spread wide well well.",
+     "fallback": "+35% damage every hit."
     },
     "steam-vent-rolling-boil": {
      "name": "Rolling Boil",
-     "desc": "Steam dey pulse faster well well."
+     "desc": "Steam dey pulse faster well well.",
+     "fallback": "+35% damage every hit."
     },
     "steam-vent-scald": {
      "name": "Scald",
-     "desc": "Steam dey wound elites and ogas well well."
+     "desc": "Steam dey wound elites and ogas well well.",
+     "fallback": "+35% damage every hit."
     },
     "tater-pup-big-pup": {
      "name": "Big Puppy",
@@ -52593,6 +54495,24 @@
      "name": "Plenti Crown",
      "desc": "Shot weapons dey fire one more shot."
     },
+    "dawn-valkyrie-boots": {
+     "name": "Dawn Leg Armor"
+    },
+    "dawn-valkyrie-hat": {
+     "name": "Wing Helmet"
+    },
+    "dawn-valkyrie-legs": {
+     "name": "Dawn Thigh Armor"
+    },
+    "ember-ronin-chest": {
+     "name": "Fire Coal Breastplate"
+    },
+    "ember-ronin-hat": {
+     "name": "Fire Coal Kabuto"
+    },
+    "ember-ronin-legs": {
+     "name": "Fire Coal Hakama"
+    },
     "ember-striders": {
      "name": "Hot Coal Boots",
      "desc": "Shots dey chook one more enemy."
@@ -52615,6 +54535,15 @@
     },
     "garden-clogs": {
      "name": "Garden Clogs"
+    },
+    "gravecaller-boots": {
+     "name": "Gravecaller Boot"
+    },
+    "gravecaller-chest": {
+     "name": "Gravecaller Ribs"
+    },
+    "gravecaller-hat": {
+     "name": "Gravecaller Hood"
     },
     "harvest-vest": {
      "name": "Harvest Singlet"
@@ -52674,6 +54603,15 @@
     "peel-leggings": {
      "name": "Peel Leggings"
     },
+    "prism-magus-boots": {
+     "name": "Prism Slippers"
+    },
+    "prism-magus-chest": {
+     "name": "Prism Agbada"
+    },
+    "prism-magus-hat": {
+     "name": "Prism Halo"
+    },
     "sack-tunic": {
      "name": "Sack Kaftan"
     },
@@ -52705,6 +54643,15 @@
     "straw-hat": {
      "name": "Straw Hat"
     },
+    "wyrm-hoarder-boots": {
+     "name": "Wyrm Claws"
+    },
+    "wyrm-hoarder-chest": {
+     "name": "Wyrm Armor"
+    },
+    "wyrm-hoarder-legs": {
+     "name": "Wyrm Thigh Guard"
+    },
     "hoarfrost-mantle": {
      "name": "Hoarfrost Mantle",
      "desc": "Every Quick Freeze hit dey cover im target and pests wey near with frost as long as the cold still dey. Enemies wey frost cover dey take 25% more damage from every weapon.",
@@ -52718,8 +54665,17 @@
     "buccaneer": {
      "name": "Pirate"
     },
+    "dawn-valkyrie": {
+     "name": "Dawn Valkyrie"
+    },
+    "ember-ronin": {
+     "name": "Fire Coal Ronin"
+    },
     "fry-cook": {
      "name": "Fry Cook"
+    },
+    "gravecaller": {
+     "name": "Gravecaller"
     },
     "iron-skillet": {
      "name": "Iron Pot"
@@ -52730,11 +54686,17 @@
     "pack-ranger": {
      "name": "Gang Ranger"
     },
+    "prism-magus": {
+     "name": "Prism Baba"
+    },
     "space-farmer": {
      "name": "Space Farmer"
     },
     "storm-sage": {
      "name": "Storm Baba"
+    },
+    "wyrm-hoarder": {
+     "name": "Wyrm Hoarder"
     }
    },
    "varietyPlace": {
@@ -52793,8 +54755,24 @@
     }
    },
    "setRule": {
+    "convergence": {
+     "desc": "Convergence: if {types} kain weapon hit one pest inside {window} s, e go burst and give pests wey dey near am {damage}% of di damage wey di hits do"
+    },
+    "dawn-ward": {
+     "desc": "Ward: every elite wey you kill dey make one ward, reach {max}. Ward go chop your next hit then burst"
+    },
     "event-horizon": {
      "desc": "Event Horizon: di tins wey dey orbit dey wipe small enemy bullet, each one once every {dim} s. Each wipe: +{gain}% orbit damage for {sec} s, reach +{cap}%"
+    },
+    "flame-cut": {
+     "desc": "Flame Cut: hit pest wey dey burn again and im fire go burst on top pests wey dey within {radius}",
+     "label": "1 for every {every} melee hits dey put fire for pest"
+    },
+    "grave-call": {
+     "desc": "Grave Call: every {every} kill dey raise one skull ghost wey go hunt for {sec} s, reach {max}. Im bite dey hit {bite}× your strongest summon weapon"
+    },
+    "hoard": {
+     "desc": "Hoard: +{gain}% damage for every {step} gold wey you carry, reach +{cap}%. If you spend gold, e go reduce."
     },
     "hold-the-line": {
      "desc": "Hold the Line: armor reach {cap}, pests wey dey melee reach go chop free blow for {swing}× damage, and Rush go turn Brace; Rush again to break out",
@@ -53424,7 +55402,7 @@
     },
     "dutch-oven": {
      "name": "قدر الزهر",
-     "desc": "غطاء من حديد الزهر ينقسم إلى ثلاثة أغطية صغيرة عند أول ضربة، وكل منها يواصل الارتداد بين الحشد. كل ضربة تضيف جزءًا من درع Tibo ومن أشواكه.",
+     "desc": "ينقسم غطاء من حديد الزهر عند أول إصابة إلى ثلاثة أغطية صغيرة، ويواصل كل منها الارتداد وسط الحشد. كل ضربة تضيف جزءًا من درع Tibo وأشواكه.",
      "where": "صندوق زعيم، من غطاء القدر في أعلى مستوى وصفائح النشا."
     },
     "hard-frost": {
@@ -54561,7 +56539,9 @@
     },
     "fry-sentry-rush-hour": {
      "name": "ساعة الذروة",
-     "desc": "يتمهّل، ثم يضع ضعف العدد."
+     "desc": "يتمهّل، ثم يضع ضعف العدد.",
+     "fitted": "يتمهّل، ثم يضع ضعف العدد. تطلق الأبراج النار أسرع بكثير.",
+     "fallback": "‎+‎35%‎ ضرر لكل طلقة."
     },
     "gravy-boat-big-spill": {
      "name": "انسكاب كبير",
@@ -54589,15 +56569,18 @@
     },
     "root-spikes-big-root": {
      "name": "جذر عملاق",
-     "desc": "شوكة واحدة ضخمة بدل الكثير."
+     "desc": "شوكة واحدة ضخمة بدل الكثير.",
+     "fallback": "‎+‎35%‎ ضرر لكل ضربة."
     },
     "root-spikes-deep-roots": {
      "name": "جذور عميقة",
-     "desc": "تضرب الأشواك أكبر الآفات أولًا."
+     "desc": "تضرب الأشواك أكبر الآفات أولًا.",
+     "fallback": "‎+‎35%‎ ضرر لكل ضربة."
     },
     "root-spikes-root-quake": {
      "name": "زلزال الجذور",
-     "desc": "كل انفجار ثالث ضخم."
+     "desc": "كل انفجار ثالث ضخم.",
+     "fallback": "‎+‎35%‎ ضرر لكل ضربة."
     },
     "rosti-disc-big-rosti": {
      "name": "روستي كبير",
@@ -54641,7 +56624,8 @@
     },
     "spud-cannon-bullseye": {
      "name": "في الصميم",
-     "desc": "تصوّب القذائف نحو أكبر آفة."
+     "desc": "تصوّب القذائف نحو أكبر آفة.",
+     "fallback": "‎+‎35%‎ ضرر لكل طلقة."
     },
     "spud-cannon-volley-fire": {
      "name": "نيران متتابعة",
@@ -54653,7 +56637,8 @@
     },
     "spud-lob-hot-landing": {
      "name": "هبوط ساخن",
-     "desc": "تنفجر البطاطس حيث تهبط."
+     "desc": "تنفجر البطاطس حيث تهبط.",
+     "fallback": "‎+‎35%‎ ضرر لكل طلقة."
     },
     "spud-lob-wide-lob": {
      "name": "قذفة واسعة",
@@ -54673,15 +56658,18 @@
     },
     "steam-vent-big-pot": {
      "name": "قدر كبير",
-     "desc": "ينتشر البخار أوسع بكثير."
+     "desc": "ينتشر البخار أوسع بكثير.",
+     "fallback": "‎+‎35%‎ ضرر لكل ضربة."
     },
     "steam-vent-rolling-boil": {
      "name": "غليان شديد",
-     "desc": "ينبض البخار أسرع بكثير."
+     "desc": "ينبض البخار أسرع بكثير.",
+     "fallback": "‎+‎35%‎ ضرر لكل ضربة."
     },
     "steam-vent-scald": {
      "name": "لسعة حارقة",
-     "desc": "يؤذي البخار النخبة والزعماء أكثر بكثير."
+     "desc": "يؤذي البخار النخبة والزعماء أكثر بكثير.",
+     "fallback": "‎+‎35%‎ ضرر لكل ضربة."
     },
     "tater-pup-big-pup": {
      "name": "جرو عملاق",
@@ -54882,6 +56870,24 @@
      "name": "تاج الوفرة",
      "desc": "تطلق أسلحة الرماية مقذوفًا إضافيًا."
     },
+    "dawn-valkyrie-boots": {
+     "name": "واقيات ساق الفجر"
+    },
+    "dawn-valkyrie-hat": {
+     "name": "الخوذة المجنحة"
+    },
+    "dawn-valkyrie-legs": {
+     "name": "واقيات فخذ الفجر"
+    },
+    "ember-ronin-chest": {
+     "name": "درع صدر الجمر"
+    },
+    "ember-ronin-hat": {
+     "name": "كابوتو الجمر"
+    },
+    "ember-ronin-legs": {
+     "name": "هاكاما الجمر"
+    },
     "ember-striders": {
      "name": "خطى الجمر",
      "desc": "تخترق الطلقات عدوًا إضافيًا."
@@ -54904,6 +56910,15 @@
     },
     "garden-clogs": {
      "name": "قبقاب الحديقة"
+    },
+    "gravecaller-boots": {
+     "name": "حذاء منادي القبور"
+    },
+    "gravecaller-chest": {
+     "name": "أضلاع منادي القبور"
+    },
+    "gravecaller-hat": {
+     "name": "قلنسوة منادي القبور"
     },
     "harvest-vest": {
      "name": "سترة الحصاد"
@@ -54946,7 +56961,7 @@
     },
     "one-potato-clogs": {
      "name": "قبقاب البطاطس الواحدة",
-     "desc": "يحمل Tibo {weapons} أسلحة على الأكثر. كل خانة سلاح يغلقها القبقاب تمنح كل سلاح محمول ضررًا أكثر بنسبة {damage}%‎ ونطاقًا أكبر بنسبة {area}%‎."
+     "desc": "يحمل Tibo‏ {weapons} أسلحة على الأكثر. كل خانة سلاح يغلقها القبقاب تمنح كل سلاح محمول ضررًا أكثر بنسبة {damage}%‎ ونطاقًا أكبر بنسبة {area}%‎."
     },
     "pack-ranger-boots": {
      "name": "حذاء مخلب الكشّاف"
@@ -54962,6 +56977,15 @@
     },
     "peel-leggings": {
      "name": "طماق القشور"
+    },
+    "prism-magus-boots": {
+     "name": "خفّا المنشور"
+    },
+    "prism-magus-chest": {
+     "name": "رداء المنشور"
+    },
+    "prism-magus-hat": {
+     "name": "هالة المنشور"
     },
     "sack-tunic": {
      "name": "قميص الكيس"
@@ -54994,6 +57018,15 @@
     "straw-hat": {
      "name": "قبعة القش"
     },
+    "wyrm-hoarder-boots": {
+     "name": "مخالب التنين"
+    },
+    "wyrm-hoarder-chest": {
+     "name": "درع التنين"
+    },
+    "wyrm-hoarder-legs": {
+     "name": "صفائح التنين"
+    },
     "hoarfrost-mantle": {
      "name": "عباءة الصقيع",
      "desc": "كل ضربة من التجميد الخاطف تكسو هدفها والآفات القريبة بالصقيع ما دام البرد باقيًا. الأعداء المكسوّون بالصقيع يتلقون ضررًا أكبر بنسبة ‎25%‎ من كل سلاح.",
@@ -55007,8 +57040,17 @@
     "buccaneer": {
      "name": "القرصان"
     },
+    "dawn-valkyrie": {
+     "name": "فالكيري الفجر"
+    },
+    "ember-ronin": {
+     "name": "رونين الجمر"
+    },
     "fry-cook": {
      "name": "طاهي القلي"
+    },
+    "gravecaller": {
+     "name": "منادي القبور"
     },
     "iron-skillet": {
      "name": "المقلاة الحديدية"
@@ -55019,11 +57061,17 @@
     "pack-ranger": {
      "name": "كشّاف القطيع"
     },
+    "prism-magus": {
+     "name": "ساحر المنشور"
+    },
     "space-farmer": {
      "name": "مزارع الفضاء"
     },
     "storm-sage": {
      "name": "عرّاف العاصفة"
+    },
+    "wyrm-hoarder": {
+     "name": "مكتنز التنين"
     }
    },
    "varietyPlace": {
@@ -55082,8 +57130,24 @@
     }
    },
    "setRule": {
+    "convergence": {
+     "desc": "التقاء: تنفجر الآفة التي يصيبها {types} أنواع من الأسلحة خلال {window} ث، وتُلحق بالآفات القريبة ‎{damage}%‎ من تلك الضربات"
+    },
+    "dawn-ward": {
+     "desc": "الحرز: كل نخبة تقتلها تصنع لك حرزًا، وبحد أقصى {max}. يتلقى الحرز عنك الضربة التالية وينفجر"
+    },
     "event-horizon": {
      "desc": "أفق الحدث: الأجسام المدارية تمحو رصاص الأعداء الصغير، كل جسم مرة كل {dim} ث. كل محو: ‎+{gain}% ضرر مداري لمدة {sec} ث، حتى ‎+{cap}%"
+    },
+    "flame-cut": {
+     "desc": "قطع اللهب: اضرب آفة مشتعلة مجددًا فتنفجر نارها على الآفات ضمن {radius}",
+     "label": "ضربة من كل {every} ضربات التحام تُشعل النار في آفة"
+    },
+    "grave-call": {
+     "desc": "نداء القبور: مع كل {every} قتيلًا ينهض شبح جمجمة يصطاد {sec} ث، وبحد أقصى {max} معًا. عضّاته تُلحق ‎{bite}×‎ من ضرر أقوى سلاح استدعاء لديك"
+    },
+    "hoard": {
+     "desc": "الكنز: ‎+{gain}%‎ ضرر لكل {step} ذهب تحمله، حتى ‎+{cap}%‎. إنفاق الذهب يقلله."
     },
     "hold-the-line": {
      "desc": "اثبت مكانك: درع حتى {cap}، والآفات في مدى الالتحام تتلقى ضربة مجانية بضرر ‎{swing}×‎، ويصبح الاندفاع تحصّنًا؛ اندفع مجددًا لتكسره وتنطلق",
@@ -55094,13 +57158,13 @@
      "label": "الاندفاع عبر رصاصة يعيد {refund}% من شحن الاندفاع"
     },
     "ricochet": {
-     "desc": "ارتداد: كل اختراق، مع {jumps}، يصبح قفزة إلى أقرب آفة جديدة ضمن {reach} أو عودة من حافة المشهد، مقابل +{gain}% ضرر لكل قفزة."
+     "desc": "ارتداد: كل اختراق، مع {jumps}، يصبح قفزة إلى أقرب آفة جديدة ضمن {reach} أو عودة من حافة المشهد، مقابل ‎+{gain}% ضرر لكل قفزة."
     },
     "ships-bell": {
      "desc": "جرس السفينة: كل {period} ث، ومبكرًا عند الاندفاع، تطلق أسلحة التفجير وابلًا إضافيًا"
     },
     "spreading-bog": {
-     "desc": "الآفات التي تموت في بركك تترك مستنقعات ({damage}% ضرر، حتى {cap}). Tibo -{wade}% سرعة في المستنقعات"
+     "desc": "الآفات التي تموت في بركك تترك مستنقعات ({damage}% ضرر، حتى {cap}). Tibo‏ ‎-{wade}% سرعة في المستنقعات"
     },
     "static-step": {
      "desc": "الخطوة الساكنة: المشي يخزّن شرارات، حتى {max}. كل رشقة عاصفة تنفق واحدة لتشعّب كل ضربة إلى آفة ثانية بثلاثة أضعاف الضرر. بلا شرارات، تُعاد تعبئة أسلحة العاصفة أبطأ بنسبة ‎{slow}%‎"
@@ -55863,7 +57927,7 @@
     },
     "lean-lunch": {
      "name": "ناهار سبک",
-     "desc": "به ازای هر جایگاه سلاح خالی، هر سطح +‎4%‎ آسیب و -‎2%‎ بازیابی."
+     "desc": "به ازای هر جایگاه سلاح خالی، هر سطح ‎+4%‎ آسیب و ‎-2%‎ بازیابی."
     },
     "mash-finisher": {
      "name": "تیر خلاص پوره",
@@ -56850,7 +58914,9 @@
     },
     "fry-sentry-rush-hour": {
      "name": "ساعت شلوغی",
-     "desc": "صبر می‌کند، سپس دو برابر می‌گذارد."
+     "desc": "صبر می‌کند، سپس دو برابر می‌گذارد.",
+     "fitted": "صبر می‌کند، سپس دو برابر می‌گذارد. برجک‌ها خیلی تندتر شلیک می‌کنند.",
+     "fallback": "‎+‎35%‎ آسیب در هر شلیک."
     },
     "gravy-boat-big-spill": {
      "name": "شتک بزرگ",
@@ -56878,15 +58944,18 @@
     },
     "root-spikes-big-root": {
      "name": "ریشه‌ی بزرگ",
-     "desc": "یک خار عظیم، نه چندتا."
+     "desc": "یک خار عظیم، نه چندتا.",
+     "fallback": "‎+‎35%‎ آسیب در هر ضربه."
     },
     "root-spikes-deep-roots": {
      "name": "ریشه‌ی عمیق",
-     "desc": "خارها اول به بزرگ‌ترین آفت‌ها می‌زنند."
+     "desc": "خارها اول به بزرگ‌ترین آفت‌ها می‌زنند.",
+     "fallback": "‎+‎35%‎ آسیب در هر ضربه."
     },
     "root-spikes-root-quake": {
      "name": "ریشه‌لرزه",
-     "desc": "هر فوران سوم عظیم است."
+     "desc": "هر فوران سوم عظیم است.",
+     "fallback": "‎+‎35%‎ آسیب در هر ضربه."
     },
     "rosti-disc-big-rosti": {
      "name": "کوکوی بزرگ",
@@ -56930,7 +58999,8 @@
     },
     "spud-cannon-bullseye": {
      "name": "وسط خال",
-     "desc": "گلوله‌ها بزرگ‌ترین آفت را نشانه می‌گیرند."
+     "desc": "گلوله‌ها بزرگ‌ترین آفت را نشانه می‌گیرند.",
+     "fallback": "‎+‎35%‎ آسیب در هر شلیک."
     },
     "spud-cannon-volley-fire": {
      "name": "آتش رگبار",
@@ -56942,7 +59012,8 @@
     },
     "spud-lob-hot-landing": {
      "name": "فرود داغ",
-     "desc": "سیب‌زمینی‌ها جایی که فرود می‌آیند می‌ترکند."
+     "desc": "سیب‌زمینی‌ها جایی که فرود می‌آیند می‌ترکند.",
+     "fallback": "‎+‎35%‎ آسیب در هر شلیک."
     },
     "spud-lob-wide-lob": {
      "name": "پرتاب باز",
@@ -56962,15 +59033,18 @@
     },
     "steam-vent-big-pot": {
      "name": "قابلمه‌ی بزرگ",
-     "desc": "بخار خیلی پهن‌تر پخش می‌شود."
+     "desc": "بخار خیلی پهن‌تر پخش می‌شود.",
+     "fallback": "‎+‎35%‎ آسیب در هر ضربه."
     },
     "steam-vent-rolling-boil": {
      "name": "جوش تند",
-     "desc": "بخار خیلی تندتر می‌زند."
+     "desc": "بخار خیلی تندتر می‌زند.",
+     "fallback": "‎+‎35%‎ آسیب در هر ضربه."
     },
     "steam-vent-scald": {
      "name": "سوزش",
-     "desc": "بخار به نخبه‌ها و باس‌ها خیلی بیشتر آسیب می‌زند."
+     "desc": "بخار به نخبه‌ها و باس‌ها خیلی بیشتر آسیب می‌زند.",
+     "fallback": "‎+‎35%‎ آسیب در هر ضربه."
     },
     "tater-pup-big-pup": {
      "name": "توله‌ی بزرگ",
@@ -57171,6 +59245,24 @@
      "name": "تاج فراوانی",
      "desc": "سلاح‌های شلیکی یک پرتابه‌ی بیشتر شلیک می‌کنند."
     },
+    "dawn-valkyrie-boots": {
+     "name": "ساق‌پوش سپیده‌دم"
+    },
+    "dawn-valkyrie-hat": {
+     "name": "کلاهخود بال‌دار"
+    },
+    "dawn-valkyrie-legs": {
+     "name": "ران‌پوش سپیده‌دم"
+    },
+    "ember-ronin-chest": {
+     "name": "جوشن اخگر"
+    },
+    "ember-ronin-hat": {
+     "name": "کابوتوی اخگر"
+    },
+    "ember-ronin-legs": {
+     "name": "هاکامای اخگر"
+    },
     "ember-striders": {
      "name": "گام‌های اخگر",
      "desc": "تیرها از یک دشمن بیشتر رد می‌شوند."
@@ -57189,10 +59281,19 @@
     },
     "fryers-apron": {
      "name": "پیش‌بند سرخ‌کن",
-     "desc": "کشتن یک نخبه {elite} ثانیه جنون و کشتن یک باس {boss} ثانیه جنون اضافه می‌کند، تا {cap} ثانیه. در جنون، سلاح‌ها {fire} برابر سریع‌تر شلیک می‌کنند، Tibo {move} برابر سریع‌تر می‌دود و {hurt}%‎ آسیب کمتری می‌گیرد."
+     "desc": "کشتن یک نخبه {elite} ثانیه جنون و کشتن یک باس {boss} ثانیه جنون اضافه می‌کند، تا {cap} ثانیه. در جنون، سلاح‌ها {fire} برابر سریع‌تر شلیک می‌کنند، Tibo‏ {move} برابر سریع‌تر می‌دود و {hurt}%‎ آسیب کمتری می‌گیرد."
     },
     "garden-clogs": {
      "name": "کفش چوبی باغ"
+    },
+    "gravecaller-boots": {
+     "name": "چکمه‌ی احضارگر گور"
+    },
+    "gravecaller-chest": {
+     "name": "دنده‌های احضارگر گور"
+    },
+    "gravecaller-hat": {
+     "name": "باشلق احضارگر گور"
     },
     "harvest-vest": {
      "name": "جلیقه‌ی برداشت"
@@ -57252,6 +59353,15 @@
     "peel-leggings": {
      "name": "ساق‌پوش پوستی"
     },
+    "prism-magus-boots": {
+     "name": "دمپایی منشور"
+    },
+    "prism-magus-chest": {
+     "name": "ردای منشور"
+    },
+    "prism-magus-hat": {
+     "name": "هاله‌ی منشور"
+    },
     "sack-tunic": {
      "name": "تن‌پوش گونی"
     },
@@ -57283,6 +59393,15 @@
     "straw-hat": {
      "name": "کلاه حصیری"
     },
+    "wyrm-hoarder-boots": {
+     "name": "چنگال‌های اژدها"
+    },
+    "wyrm-hoarder-chest": {
+     "name": "زره اژدها"
+    },
+    "wyrm-hoarder-legs": {
+     "name": "ران‌بند اژدها"
+    },
     "hoarfrost-mantle": {
      "name": "ردای برفک",
      "desc": "هر ضربه‌ی یخ‌زدگی آنی، تا وقتی سرما باقی است، هدفش و آفت‌های نزدیک را برفک‌زده می‌کند. دشمنان برفک‌زده از هر سلاحی ‎25%‎ آسیب بیشتر می‌گیرند.",
@@ -57296,8 +59415,17 @@
     "buccaneer": {
      "name": "دزد دریایی"
     },
+    "dawn-valkyrie": {
+     "name": "والکری سپیده‌دم"
+    },
+    "ember-ronin": {
+     "name": "رونین اخگر"
+    },
     "fry-cook": {
      "name": "استاد سرخ‌کن"
+    },
+    "gravecaller": {
+     "name": "احضارگر گور"
     },
     "iron-skillet": {
      "name": "تابه‌ی آهنی"
@@ -57308,11 +59436,17 @@
     "pack-ranger": {
      "name": "تکاور گله"
     },
+    "prism-magus": {
+     "name": "جادوگر منشور"
+    },
     "space-farmer": {
      "name": "کشاورز فضایی"
     },
     "storm-sage": {
      "name": "فرزانه‌ی طوفان"
+    },
+    "wyrm-hoarder": {
+     "name": "گنج‌اندوز اژدها"
     }
    },
    "varietyPlace": {
@@ -57371,8 +59505,24 @@
     }
    },
    "setRule": {
+    "convergence": {
+     "desc": "همگرایی: آفتی که ظرف {window} ثانیه از {types} نوع سلاح ضربه بخورد می‌ترکد و ‎{damage}%‎ آن ضربه‌ها را به آفت‌های نزدیک می‌زند"
+    },
+    "dawn-ward": {
+     "desc": "طلسم: با کشتن هر نخبه یک طلسم ساخته می‌شود، حداکثر {max}. طلسم ضربه‌ی بعدی را به جای شما می‌گیرد و منفجر می‌شود"
+    },
     "event-horizon": {
      "desc": "افق رویداد: اجسام مداری گلوله‌های کوچک دشمن را پاک می‌کنند، هر کدام یک بار در هر {dim} ثانیه. هر پاک‌کردن: ‎+{gain}% آسیب مداری به مدت {sec} ثانیه، تا ‎+{cap}%"
+    },
+    "flame-cut": {
+     "desc": "برش شعله: ضربه‌ی دوباره به آفت شعله‌ور، آتشش را روی آفت‌های تا فاصله‌ی {radius} منفجر می‌کند",
+     "label": "از هر {every} ضربه‌ی تن‌به‌تن، 1 ضربه آفتی را آتش می‌زند"
+    },
+    "grave-call": {
+     "desc": "ندای گور: با هر {every} کشته، یک شبح جمجمه برمی‌خیزد و {sec} ثانیه شکار می‌کند (حداکثر {max} شبح هم‌زمان). هر گازش ‎{bite}×‎ آسیب قوی‌ترین سلاح احضاری شما را وارد می‌کند"
+    },
+    "hoard": {
+     "desc": "گنجینه: به ازای هر {step} طلای همراه، ‎+{gain}%‎ آسیب، تا ‎+{cap}%‎. خرج کردن طلا آن را کم می‌کند."
     },
     "hold-the-line": {
      "desc": "خط را نگه دار: زره تا {cap}، آفت‌های در برد تن‌به‌تن یک ضربه‌ی مجانی با {swing} برابر آسیب می‌خورند، و خیز به سنگر تبدیل می‌شود؛ دوباره خیز بزن تا از آن بیرون بزنی",
@@ -57383,13 +59533,13 @@
      "label": "خیز از میان گلوله {refund}% بازیابی خیز را برمی‌گرداند"
     },
     "ricochet": {
-     "desc": "کمانه: هر نفوذ، به‌علاوه {jumps}، جهشی می‌شود به نزدیک‌ترین آفت تازه در {reach} یا برگشت از لبه‌ی دید، برای +{gain}% آسیب در هر جهش."
+     "desc": "کمانه: هر نفوذ، به‌علاوه {jumps}، جهشی می‌شود به نزدیک‌ترین آفت تازه در {reach} یا برگشت از لبه‌ی دید، برای ‎+{gain}% آسیب در هر جهش."
     },
     "ships-bell": {
      "desc": "ناقوس کشتی: هر {period} ثانیه، و با خیز زودتر، سلاح‌های انفجاری یک رگبار اضافه شلیک می‌کنند"
     },
     "spreading-bog": {
-     "desc": "آفت‌هایی که در حوضچه‌هایت می‌میرند مرداب به جا می‌گذارند ({damage}% آسیب، تا {cap}). Tibo در مرداب -{wade}% سرعت"
+     "desc": "آفت‌هایی که در حوضچه‌هایت می‌میرند مرداب به جا می‌گذارند ({damage}% آسیب، تا {cap}). Tibo در مرداب ‎-{wade}% سرعت"
     },
     "static-step": {
      "desc": "گام ایستا: راه رفتن جرقه ذخیره می‌کند، تا {max}. هر رگبار طوفان یکی را خرج می‌کند تا هر ضربه را با آسیب سه‌برابر به آفت دوم منشعب کند. بدون جرقه، سلاح‌های طوفان ‎{slow}%‎ کندتر شارژ می‌شوند"
@@ -59139,7 +61289,9 @@
     },
     "fry-sentry-rush-hour": {
      "name": "שעת עומס",
-     "desc": "מחכה, ואז מציב פי שניים."
+     "desc": "מחכה, ואז מציב פי שניים.",
+     "fitted": "מחכה, ואז מציב פי שניים. הצריחים יורים בקצב מהיר בהרבה.",
+     "fallback": "‎+35%‎ נזק לכל ירייה."
     },
     "gravy-boat-big-spill": {
      "name": "שפיכה גדולה",
@@ -59167,15 +61319,18 @@
     },
     "root-spikes-big-root": {
      "name": "שורש ענק",
-     "desc": "דוקרן ענק אחד, לא הרבה."
+     "desc": "דוקרן ענק אחד, לא הרבה.",
+     "fallback": "‎+35%‎ נזק לכל פגיעה."
     },
     "root-spikes-deep-roots": {
      "name": "שורשים עמוקים",
-     "desc": "הדוקרנים פוגעים קודם במזיקים הגדולים."
+     "desc": "הדוקרנים פוגעים קודם במזיקים הגדולים.",
+     "fallback": "‎+35%‎ נזק לכל פגיעה."
     },
     "root-spikes-root-quake": {
      "name": "רעידת שורשים",
-     "desc": "כל פרץ שלישי ענק."
+     "desc": "כל פרץ שלישי ענק.",
+     "fallback": "‎+35%‎ נזק לכל פגיעה."
     },
     "rosti-disc-big-rosti": {
      "name": "רוסטי ענק",
@@ -59219,7 +61374,8 @@
     },
     "spud-cannon-bullseye": {
      "name": "בול",
-     "desc": "הפגזים מכוונים למזיק הגדול ביותר."
+     "desc": "הפגזים מכוונים למזיק הגדול ביותר.",
+     "fallback": "‎+35%‎ נזק לכל ירייה."
     },
     "spud-cannon-volley-fire": {
      "name": "אש מטחים",
@@ -59231,7 +61387,8 @@
     },
     "spud-lob-hot-landing": {
      "name": "נחיתה חמה",
-     "desc": "התפודים מתפוצצים איפה שהם נוחתים."
+     "desc": "התפודים מתפוצצים איפה שהם נוחתים.",
+     "fallback": "‎+35%‎ נזק לכל ירייה."
     },
     "spud-lob-wide-lob": {
      "name": "קשת רחבה",
@@ -59251,15 +61408,18 @@
     },
     "steam-vent-big-pot": {
      "name": "סיר גדול",
-     "desc": "הקיטור מתפשט רחב הרבה יותר."
+     "desc": "הקיטור מתפשט רחב הרבה יותר.",
+     "fallback": "‎+35%‎ נזק לכל פגיעה."
     },
     "steam-vent-rolling-boil": {
      "name": "רתיחה סוערת",
-     "desc": "הקיטור פועם הרבה יותר מהר."
+     "desc": "הקיטור פועם הרבה יותר מהר.",
+     "fallback": "‎+35%‎ נזק לכל פגיעה."
     },
     "steam-vent-scald": {
      "name": "כווייה",
-     "desc": "הקיטור פוגע הרבה יותר בעילית ובבוסים."
+     "desc": "הקיטור פוגע הרבה יותר בעילית ובבוסים.",
+     "fallback": "‎+35%‎ נזק לכל פגיעה."
     },
     "tater-pup-big-pup": {
      "name": "גור ענק",
@@ -59460,6 +61620,24 @@
      "name": "כתר השפע",
      "desc": "נשקי ירי יורים קליע אחד נוסף."
     },
+    "dawn-valkyrie-boots": {
+     "name": "שוקיות השחר"
+    },
+    "dawn-valkyrie-hat": {
+     "name": "קסדה מכונפת"
+    },
+    "dawn-valkyrie-legs": {
+     "name": "מגיני הירכיים של השחר"
+    },
+    "ember-ronin-chest": {
+     "name": "שריון הגחלים"
+    },
+    "ember-ronin-hat": {
+     "name": "קבוטו הגחלים"
+    },
+    "ember-ronin-legs": {
+     "name": "הקאמת הגחלים"
+    },
     "ember-striders": {
      "name": "צועדי הגחלים",
      "desc": "יריות חודרות אויב אחד נוסף."
@@ -59482,6 +61660,15 @@
     },
     "garden-clogs": {
      "name": "קבקבי גינה"
+    },
+    "gravecaller-boots": {
+     "name": "מגפי קורא הקברים"
+    },
+    "gravecaller-chest": {
+     "name": "צלעות קורא הקברים"
+    },
+    "gravecaller-hat": {
+     "name": "ברדס קורא הקברים"
     },
     "harvest-vest": {
      "name": "אפוד הקציר"
@@ -59541,6 +61728,15 @@
     "peel-leggings": {
      "name": "חותלות קליפה"
     },
+    "prism-magus-boots": {
+     "name": "נעלי בית של המנסרה"
+    },
+    "prism-magus-chest": {
+     "name": "גלימת המנסרה"
+    },
+    "prism-magus-hat": {
+     "name": "הילת המנסרה"
+    },
     "sack-tunic": {
      "name": "טוניקת שק"
     },
@@ -59572,6 +61768,15 @@
     "straw-hat": {
      "name": "כובע קש"
     },
+    "wyrm-hoarder-boots": {
+     "name": "טפרי הדרקון"
+    },
+    "wyrm-hoarder-chest": {
+     "name": "שריון הדרקון"
+    },
+    "wyrm-hoarder-legs": {
+     "name": "מגיני ירך של הדרקון"
+    },
     "hoarfrost-mantle": {
      "name": "גלימת כפור",
      "desc": "כל פגיעה של הקפאת בזק מכסה בכפור את המטרה שלה ואת המזיקים הקרובים כל עוד הקור נמשך. אויבים מכוסי כפור חוטפים ‎25%‎ יותר נזק מכל נשק.",
@@ -59585,8 +61790,17 @@
     "buccaneer": {
      "name": "פיראט"
     },
+    "dawn-valkyrie": {
+     "name": "ולקירית השחר"
+    },
+    "ember-ronin": {
+     "name": "רונין הגחלים"
+    },
     "fry-cook": {
      "name": "טבח הצ׳יפס"
+    },
+    "gravecaller": {
+     "name": "קורא הקברים"
     },
     "iron-skillet": {
      "name": "מחבת ברזל"
@@ -59597,11 +61811,17 @@
     "pack-ranger": {
      "name": "סייר הלהקה"
     },
+    "prism-magus": {
+     "name": "קוסם המנסרה"
+    },
     "space-farmer": {
      "name": "חוואי החלל"
     },
     "storm-sage": {
      "name": "קוסם הסערה"
+    },
+    "wyrm-hoarder": {
+     "name": "אוגר הדרקון"
     }
    },
    "varietyPlace": {
@@ -59660,8 +61880,24 @@
     }
    },
    "setRule": {
+    "convergence": {
+     "desc": "התכנסות: מזיק שנפגע מ־{types} סוגי נשק בתוך {window} שנ׳ מתפוצץ ומסב למזיקים בקרבתו ‎{damage}%‎ מאותן פגיעות"
+    },
+    "dawn-ward": {
+     "desc": "מגן: כל עילית שמחסלים מחשלת מגן, עד {max}. מגן סופג את המכה הבאה ומתפוצץ"
+    },
     "event-horizon": {
      "desc": "אופק האירועים: גופים במסלול מוחקים קליעי אויב קטנים, כל גוף פעם ב־{dim} שנ׳. כל מחיקה: ‎+{gain}% נזק מסלול למשך {sec} שנ׳, עד ‎+{cap}%"
+    },
+    "flame-cut": {
+     "desc": "חיתוך להבה: פגיעה נוספת במזיק בוער מפוצצת את האש שלו על מזיקים בטווח {radius}",
+     "label": "1 מכל {every} פגיעות תגרה מציתה מזיק"
+    },
+    "grave-call": {
+     "desc": "קריאת הקבר: כל {every} הריגות מקימות רוח גולגולת שצדה במשך {sec} שנ׳, עד {max} בו־זמנית. הנשיכות שלה גורמות ‎{bite}×‎ מהנזק של נשק הזימון החזק ביותר שלך"
+    },
+    "hoard": {
+     "desc": "אוצר: ‎+{gain}%‎ נזק על כל {step} זהב שנושאים, עד ‎+{cap}%‎. כשמוציאים זהב, הבונוס יורד."
     },
     "hold-the-line": {
      "desc": "החזק את הקו: שריון עד {cap}, מזיקים בטווח תגרה חוטפים מכה חינם בנזק פי {swing}, והזינוק הופך להתבצרות; זנקו שוב כדי לפרוץ החוצה",
@@ -59672,13 +61908,13 @@
      "label": "זינוק דרך כדור מחזיר {refund}% מטעינת הזינוק"
     },
     "ricochet": {
-     "desc": "ריקושט: כל חדירה, ועוד {jumps}, הופכת לקפיצה אל המזיק החדש הקרוב ביותר בתוך {reach} או חזרה מקצה התצוגה, תמורת +{gain}% נזק לכל קפיצה."
+     "desc": "ריקושט: כל חדירה, ועוד {jumps}, הופכת לקפיצה אל המזיק החדש הקרוב ביותר בתוך {reach} או חזרה מקצה התצוגה, תמורת ‎+{gain}% נזק לכל קפיצה."
     },
     "ships-bell": {
      "desc": "פעמון הספינה: כל {period} שנ׳, ומוקדם יותר בזינוק, נשקי פיצוץ יורים מטח נוסף"
     },
     "spreading-bog": {
-     "desc": "מזיקים שמתים בשלוליות שלך משאירים ביצות ({damage}% נזק, עד {cap}). Tibo -{wade}% מהירות בביצות"
+     "desc": "מזיקים שמתים בשלוליות שלך משאירים ביצות ({damage}% נזק, עד {cap}). Tibo‏ ‎-{wade}% מהירות בביצות"
     },
     "static-step": {
      "desc": "צעד סטטי: הליכה אוגרת ניצוצות, עד {max}. כל מטח סערה מוציא אחד כדי לפצל כל פגיעה למזיק שני בנזק משולש. בלי ניצוצות, נשקי הסערה נטענים לאט יותר ב־‎{slow}%‎"
@@ -59923,7 +62159,7 @@
     },
     "ghee-glide": {
      "name": "گھی کی پھسلن",
-     "desc": "ہر ڈیش گرم گھی کی پٹی چھوڑتا ہے جو کیڑوں کو سست کرتی اور جلاتی ہے۔ ڈیش کے بیچ بھی، یہ Tibo کے ابھی چلے راستے پر ایک پٹی چھوڑتا ہے۔ گھی پر Tibo ‎15%‎ تیز چلتا ہے۔"
+     "desc": "ہر ڈیش گرم گھی کی پٹی چھوڑتا ہے جو کیڑوں کو سست کرتی اور جلاتی ہے۔ ڈیش کے بیچ بھی، یہ Tibo کے ابھی چلے راستے پر ایک پٹی چھوڑتا ہے۔ گھی پر Tibo‏ ‎15%‎ تیز چلتا ہے۔"
     },
     "golden-harvest": {
      "name": "سنہری فصل",
@@ -60087,7 +62323,7 @@
     },
     "salted-butter": {
      "name": "نمکین مکھن",
-     "desc": "ہر قدم اور ہر ڈیش نمکین مکھن چھوڑتا ہے جو کیڑوں کو چبھتا اور سست کرتا ہے، انہیں Tibo کے راستے سے ہٹاتا ہے اور آگ لگا دیتا ہے۔ اس پر Tibo ‎15%‎ تیز چلتا ہے۔ ایک ہتھیار سلاٹ خالی کرتا ہے۔"
+     "desc": "ہر قدم اور ہر ڈیش نمکین مکھن چھوڑتا ہے جو کیڑوں کو چبھتا اور سست کرتا ہے، انہیں Tibo کے راستے سے ہٹاتا ہے اور آگ لگا دیتا ہے۔ اس پر Tibo‏ ‎15%‎ تیز چلتا ہے۔ ایک ہتھیار سلاٹ خالی کرتا ہے۔"
     },
     "sowing-season": {
      "name": "بوائی کا موسم",
@@ -60715,7 +62951,7 @@
     },
     "panic-fry": {
      "name": "خوف کا فرائز",
-     "desc": "ہر منٹ میں پہلی بار جب Tibo 50%‎ HP سے نیچے گرتا ہے، کیڑے 3 سیکنڈ کے لیے 5%‎ آہستہ ہو جاتے ہیں، اور اس کے وار 25%‎ زیادہ نقصان کرتے ہیں۔"
+     "desc": "ہر منٹ میں پہلی بار جب Tibo‏ 50%‎ HP سے نیچے گرتا ہے، کیڑے 3 سیکنڈ کے لیے 5%‎ آہستہ ہو جاتے ہیں، اور اس کے وار 25%‎ زیادہ نقصان کرتے ہیں۔"
     },
     "second-helping": {
      "name": "دوسری پلیٹ",
@@ -61428,7 +63664,9 @@
     },
     "fry-sentry-rush-hour": {
      "name": "رش کا وقت",
-     "desc": "رک کر دگنے پہرے دار رکھتا ہے۔"
+     "desc": "رک کر دگنے پہرے دار رکھتا ہے۔",
+     "fitted": "رک کر دگنے رکھتا ہے۔ ہر ایک کہیں تیز فائر کرتا ہے۔",
+     "fallback": "ہر شاٹ پر ‎+‎35%‎ نقصان۔"
     },
     "gravy-boat-big-spill": {
      "name": "بڑا چھینٹا",
@@ -61456,15 +63694,18 @@
     },
     "root-spikes-big-root": {
      "name": "بڑی جڑ",
-     "desc": "بہت سے نہیں، ایک بہت بڑا کانٹا۔"
+     "desc": "بہت سے نہیں، ایک بہت بڑا کانٹا۔",
+     "fallback": "ہر وار پر ‎+‎35%‎ نقصان۔"
     },
     "root-spikes-deep-roots": {
      "name": "گہری جڑیں",
-     "desc": "کانٹے پہلے سب سے بڑے کیڑوں کو مارتے ہیں۔"
+     "desc": "کانٹے پہلے سب سے بڑے کیڑوں کو مارتے ہیں۔",
+     "fallback": "ہر وار پر ‎+‎35%‎ نقصان۔"
     },
     "root-spikes-root-quake": {
      "name": "جڑوں کا زلزلہ",
-     "desc": "ہر تیسرا دھماکا بہت بڑا ہوتا ہے۔"
+     "desc": "ہر تیسرا دھماکا بہت بڑا ہوتا ہے۔",
+     "fallback": "ہر وار پر ‎+‎35%‎ نقصان۔"
     },
     "rosti-disc-big-rosti": {
      "name": "بڑا روسٹی",
@@ -61508,7 +63749,8 @@
     },
     "spud-cannon-bullseye": {
      "name": "عین نشانہ",
-     "desc": "گولے سب سے بڑے کیڑے کو تاکتے ہیں۔"
+     "desc": "گولے سب سے بڑے کیڑے کو تاکتے ہیں۔",
+     "fallback": "ہر شاٹ پر ‎+‎35%‎ نقصان۔"
     },
     "spud-cannon-volley-fire": {
      "name": "بوچھاڑ فائر",
@@ -61520,7 +63762,8 @@
     },
     "spud-lob-hot-landing": {
      "name": "گرم لینڈنگ",
-     "desc": "آلو جہاں گرتے ہیں وہیں پھٹتے ہیں۔"
+     "desc": "آلو جہاں گرتے ہیں وہیں پھٹتے ہیں۔",
+     "fallback": "ہر شاٹ پر ‎+‎35%‎ نقصان۔"
     },
     "spud-lob-wide-lob": {
      "name": "کھلا اچھال",
@@ -61540,15 +63783,18 @@
     },
     "steam-vent-big-pot": {
      "name": "بڑی دیگ",
-     "desc": "بھاپ کہیں چوڑی پھیلتی ہے۔"
+     "desc": "بھاپ کہیں چوڑی پھیلتی ہے۔",
+     "fallback": "ہر وار پر ‎+‎35%‎ نقصان۔"
     },
     "steam-vent-rolling-boil": {
      "name": "تیز ابال",
-     "desc": "بھاپ کہیں جلدی جلدی نکلتی ہے۔"
+     "desc": "بھاپ کہیں جلدی جلدی نکلتی ہے۔",
+     "fallback": "ہر وار پر ‎+‎35%‎ نقصان۔"
     },
     "steam-vent-scald": {
      "name": "جھلساؤ",
-     "desc": "بھاپ ایلیٹ اور باس کو کہیں زیادہ نقصان دیتی ہے۔"
+     "desc": "بھاپ ایلیٹ اور باس کو کہیں زیادہ نقصان دیتی ہے۔",
+     "fallback": "ہر وار پر ‎+‎35%‎ نقصان۔"
     },
     "tater-pup-big-pup": {
      "name": "بڑا پلا",
@@ -61749,6 +63995,24 @@
      "name": "فراوانی کا تاج",
      "desc": "گولی ہتھیار ایک اضافی گولی چلاتے ہیں۔"
     },
+    "dawn-valkyrie-boots": {
+     "name": "سحر کے ساق پوش"
+    },
+    "dawn-valkyrie-hat": {
+     "name": "پر دار خود"
+    },
+    "dawn-valkyrie-legs": {
+     "name": "سحر کے ران پوش"
+    },
+    "ember-ronin-chest": {
+     "name": "انگارہ بکتر"
+    },
+    "ember-ronin-hat": {
+     "name": "انگارہ کابوتو"
+    },
+    "ember-ronin-legs": {
+     "name": "انگارہ ہاکاما"
+    },
     "ember-striders": {
      "name": "انگاروں کے جوتے",
      "desc": "گولیاں ایک اور دشمن کے آر پار جاتی ہیں۔"
@@ -61767,10 +64031,19 @@
     },
     "fryers-apron": {
      "name": "کڑاہی والے کا ایپرن",
-     "desc": "ایلیٹ مارنے پر {elite} سیکنڈ جنون ملتا ہے اور باس مارنے پر {boss} سیکنڈ، زیادہ سے زیادہ {cap} سیکنڈ۔ جنون میں ہتھیار {fire} گنا تیز چلتے ہیں، Tibo {move} گنا تیز دوڑتا ہے اور Tibo کو {hurt}%‎ کم نقصان پہنچتا ہے۔"
+     "desc": "ایلیٹ مارنے پر {elite} سیکنڈ جنون ملتا ہے اور باس مارنے پر {boss} سیکنڈ، زیادہ سے زیادہ {cap} سیکنڈ۔ جنون میں ہتھیار {fire} گنا تیز چلتے ہیں، Tibo‏ {move} گنا تیز دوڑتا ہے اور Tibo کو {hurt}%‎ کم نقصان پہنچتا ہے۔"
     },
     "garden-clogs": {
      "name": "باغبانی کھڑاؤں"
+    },
+    "gravecaller-boots": {
+     "name": "قبر پکارنے والے کے جوتے"
+    },
+    "gravecaller-chest": {
+     "name": "قبر پکارنے والے کی پسلیاں"
+    },
+    "gravecaller-hat": {
+     "name": "قبر پکارنے والے کا کنٹوپ"
     },
     "harvest-vest": {
      "name": "فصل کی واسکٹ"
@@ -61830,6 +64103,15 @@
     "peel-leggings": {
      "name": "چھلکے کی لیگنگز"
     },
+    "prism-magus-boots": {
+     "name": "منشوری جوتیاں"
+    },
+    "prism-magus-chest": {
+     "name": "منشوری لبادہ"
+    },
+    "prism-magus-hat": {
+     "name": "منشوری ہالہ"
+    },
     "sack-tunic": {
      "name": "بوری کا کرتا"
     },
@@ -61861,6 +64143,15 @@
     "straw-hat": {
      "name": "تنکوں کی ٹوپی"
     },
+    "wyrm-hoarder-boots": {
+     "name": "اژدہے کے پنجے"
+    },
+    "wyrm-hoarder-chest": {
+     "name": "اژدہے کی زرہ"
+    },
+    "wyrm-hoarder-legs": {
+     "name": "اژدہے کے ران پوش"
+    },
     "hoarfrost-mantle": {
      "name": "پالے کا چوغہ",
      "desc": "فوری جماؤ کا ہر وار، جب تک ٹھنڈ رہے، اپنے نشانے اور قریبی کیڑوں پر پالا جما دیتا ہے۔ پالے سے ڈھکے دشمنوں کو ہر ہتھیار سے ‎25%‎ زیادہ نقصان ہوتا ہے۔",
@@ -61874,8 +64165,17 @@
     "buccaneer": {
      "name": "بحری قزاق"
     },
+    "dawn-valkyrie": {
+     "name": "سحر کی والکیری"
+    },
+    "ember-ronin": {
+     "name": "انگارہ رونن"
+    },
     "fry-cook": {
      "name": "فرائز باورچی"
+    },
+    "gravecaller": {
+     "name": "قبر پکارنے والا"
     },
     "iron-skillet": {
      "name": "آہنی توا"
@@ -61886,17 +64186,23 @@
     "pack-ranger": {
      "name": "ٹولی رینجر"
     },
+    "prism-magus": {
+     "name": "منشوری جادوگر"
+    },
     "space-farmer": {
      "name": "خلائی کسان"
     },
     "storm-sage": {
      "name": "طوفانی دانا"
+    },
+    "wyrm-hoarder": {
+     "name": "اژدہا ذخیرہ اندوز"
     }
    },
    "varietyPlace": {
     "chili-bottle": {
      "name": "مرچ کی بوتل",
-     "desc": "اٹھائیں تو Tibo 10 سیکنڈ تک اپنے رخ پر آگ اگلتا ہے۔ آگ اس کے نقصان اور دائرے کے ساتھ بڑھتی ہے۔"
+     "desc": "اٹھائیں تو Tibo‏ 10 سیکنڈ تک اپنے رخ پر آگ اگلتا ہے۔ آگ اس کے نقصان اور دائرے کے ساتھ بڑھتی ہے۔"
     },
     "dig-spot": {
      "name": "یہیں ہے X",
@@ -61949,8 +64255,24 @@
     }
    },
    "setRule": {
+    "convergence": {
+     "desc": "اتصال: {window} سیکنڈ میں {types} قسم کے ہتھیاروں کا نشانہ بننے والا کیڑا پھٹ جاتا ہے اور قریبی کیڑوں کو ان ضربوں کا ‎{damage}%‎ نقصان دیتا ہے"
+    },
+    "dawn-ward": {
+     "desc": "حفاظتی مہر: آپ کے مارے ہر ایلیٹ سے ایک مہر ڈھلتی ہے، زیادہ سے زیادہ {max}۔ مہر آپ پر ہونے والا اگلا وار خود سہہ کر پھٹ جاتی ہے"
+    },
     "event-horizon": {
      "desc": "ایونٹ ہورائزن: مدار میں گھومتے اجسام دشمن کی چھوٹی گولیاں مٹاتے ہیں، ہر ایک {dim} سیکنڈ میں ایک بار۔ ہر مٹانے پر: {sec} سیکنڈ کے لیے ‎+{gain}% مداری نقصان، زیادہ سے زیادہ ‎+{cap}%"
+    },
+    "flame-cut": {
+     "desc": "فلیم کٹ: جلتے کیڑے پر دوبارہ وار کرنے سے اس کی آگ {radius} کے اندر کے کیڑوں پر پھٹ پڑتی ہے",
+     "label": "ہر {every} قریبی واروں میں سے 1 کسی کیڑے کو آگ لگا دیتا ہے"
+    },
+    "grave-call": {
+     "desc": "قبر کی پکار: ہر {every} شکار پر ایک کھوپڑی بھوت اٹھ کر {sec} سیکنڈ تک شکار کرتا ہے (زیادہ سے زیادہ {max})۔ اس کا کاٹنا آپ کے سب سے طاقتور مددگار ہتھیار کا ‎{bite}×‎ نقصان کرتا ہے"
+    },
+    "hoard": {
+     "desc": "خزانہ: آپ کے پاس ہر {step} سونے پر ‎+{gain}%‎ نقصان، زیادہ سے زیادہ ‎+{cap}%‎۔ سونا خرچ کرنے سے یہ کم ہوتا ہے۔"
     },
     "hold-the-line": {
      "desc": "ڈٹے رہو: زرہ {cap} تک، قریبی پہنچ کے کیڑے ‎{swing}×‎ نقصان کا مفت وار کھاتے ہیں، اور ڈیش مورچہ بن جاتا ہے؛ دوبارہ ڈیش کرو تو مورچہ ٹوٹ جاتا ہے",
@@ -61961,20 +64283,20 @@
      "label": "گولی کے آر پار ڈیش کرنے سے ڈیش ری چارج کا {refund}% واپس ملتا ہے"
     },
     "ricochet": {
-     "desc": "ریکوشے: ہر آر پار، اور {jumps}، {reach} کے اندر قریب ترین نئے کیڑے کی طرف چھلانگ بن جاتا ہے یا منظر کے کنارے سے واپس آتا ہے، ہر چھلانگ پر +{gain}% نقصان۔"
+     "desc": "ریکوشے: ہر آر پار، اور {jumps}، {reach} کے اندر قریب ترین نئے کیڑے کی طرف چھلانگ بن جاتا ہے یا منظر کے کنارے سے واپس آتا ہے، ہر چھلانگ پر ‎+{gain}% نقصان۔"
     },
     "ships-bell": {
      "desc": "جہاز کی گھنٹی: ہر {period} سیکنڈ، اور ڈیش پر جلدی، دھماکا ہتھیار ایک اضافی بوچھاڑ چلاتے ہیں"
     },
     "spreading-bog": {
-     "desc": "تالاب میں مرنے والے کیڑے دلدل چھوڑتے ہیں ({damage}% نقصان، {cap} تک)۔ دلدل میں Tibo -{wade}% رفتار"
+     "desc": "تالاب میں مرنے والے کیڑے دلدل چھوڑتے ہیں ({damage}% نقصان، {cap} تک)۔ دلدل میں Tibo‏ ‎-{wade}% رفتار"
     },
     "static-step": {
      "desc": "اسٹیٹک اسٹیپ: چلنے سے چنگاریاں جمع ہوتی ہیں، {max} تک۔ ہر طوفانی بوچھاڑ ایک خرچ کر کے ہر وار کو تین گنا نقصان کے ساتھ دوسرے کیڑے کی طرف تقسیم کر دیتی ہے۔ چنگاری نہ ہو تو طوفانی ہتھیار ‎{slow}%‎ آہستہ ری چارج ہوتے ہیں"
     },
     "the-hunt": {
-     "desc": "شکار: طلبی مخلوق اور کتے نظر میں سب سے سخت کیڑے کا {quarry}% زیادہ نقصان سے شکار کرتے ہیں۔ اس کے گرنے پر وہ {seconds} سیکنڈ تک {howl}% تیز ہو جاتے ہیں",
-     "label": "طلبی مخلوق اور کتے ایلیٹ اور باسز کو {elite}% زیادہ نقصان دیتے ہیں"
+     "desc": "شکار: مددگار اور کتے نظر میں سب سے سخت کیڑے کا {quarry}% زیادہ نقصان سے شکار کرتے ہیں۔ اس کے گرنے پر وہ {seconds} سیکنڈ تک {howl}% تیز ہو جاتے ہیں",
+     "label": "{elite}% زیادہ نقصان، جو مددگار اور کتے ایلیٹ اور باسز کو دیتے ہیں"
     }
    },
    "affix": {
@@ -62004,144 +64326,144 @@
  "sources": {
   "index": {
    "url": "https://tibo.dog/data/v1/index.json",
-   "bytes": 18987,
-   "sha256": "be8fc9cf2a1c38d45d20adeac8b36b7a427e0cbedd11f69a9d27d7ac94a67def"
+   "bytes": 18988,
+   "sha256": "075e12881f1197ce83d66e8d6d3be74633b47a83d9d8a1cb4691e0d0fe5f13f2"
   },
   "locales": {
    "en": {
     "url": "https://tibo.dog/data/v1/text/en.json",
-    "bytes": 63043,
-    "sha256": "b2889425c34604e095edf79c349d996e9b035c6e18b7fb1530b54917366b34f0"
+    "bytes": 65000,
+    "sha256": "6b72299574d9a08762971fbfa682c14193a7466dd205ac5015bac4cf5d9d8dc1"
    },
    "zh-CN": {
     "url": "https://tibo.dog/data/v1/text/zh-CN.json",
-    "bytes": 62139,
-    "sha256": "368b53e6b7def7ffa20deb3a2abef35b609bbfdd72735c2188adf72cc1874f92"
+    "bytes": 64157,
+    "sha256": "d480703d0fda02a44a831e249a2b46d0a5080328c8268865e90042bbb437318c"
    },
    "zh-TW": {
     "url": "https://tibo.dog/data/v1/text/zh-TW.json",
-    "bytes": 62424,
-    "sha256": "c9598585b7d1ceaa7eb80a2815c26c4a1f42e638a5776052dd3de7400aa1c2e7"
+    "bytes": 64442,
+    "sha256": "a2a65aef613b88e77720133baac329babe5ac20f6a1bdbbac2d1b27abbed2b41"
    },
    "ja": {
     "url": "https://tibo.dog/data/v1/text/ja.json",
-    "bytes": 76199,
-    "sha256": "c58ececf8e374c5036577f531a6dc7977a47f78a8cef9757d4de75189f0a415e"
+    "bytes": 78453,
+    "sha256": "810561eacbabd7afb984bfc4b2114a274f76ee431984e5fa122e7d361785eed3"
    },
    "ko": {
     "url": "https://tibo.dog/data/v1/text/ko.json",
-    "bytes": 76564,
-    "sha256": "a73472e330ab0f82003d67ccc60d12a63bbef0abb36e5d8dcd4783737ffdfe6c"
+    "bytes": 78870,
+    "sha256": "cc4160014a6d9c07b7ec31d2a368c4447c41a1ea6f9f0ac9da9176f23547f465"
    },
    "es": {
     "url": "https://tibo.dog/data/v1/text/es.json",
-    "bytes": 71359,
-    "sha256": "629d89a0f4336dcb3fe4a4fc304c8f317967c7710eb7f6d351eeeb8e1d61cc6d"
+    "bytes": 73584,
+    "sha256": "6499322547d5a90928cb7ba968d8594f09c79408d93c843ab99339e51e83a022"
    },
    "hi": {
     "url": "https://tibo.dog/data/v1/text/hi.json",
-    "bytes": 132327,
-    "sha256": "20dd62de15a1ba5ad553233a45dfc2bf7b31e302b72679085b1e0f46bf1907b5"
+    "bytes": 136218,
+    "sha256": "839098620fcefedbb381356c67a8cff2a45e3f6a5e5aafffe5bb9afcbe3977ed"
    },
    "de": {
     "url": "https://tibo.dog/data/v1/text/de.json",
-    "bytes": 70522,
-    "sha256": "2df6177c1e4ec2c912c27afdc3b5b9c272606ce3ef4ffae5f4481d46fa8d16a7"
+    "bytes": 72766,
+    "sha256": "ac625f1bf10a38cbaba1d86b300540675a831f7bfcdc8aef1519b4d167211ade"
    },
    "fr": {
     "url": "https://tibo.dog/data/v1/text/fr.json",
-    "bytes": 74082,
-    "sha256": "22cebd291b3a0ebb40dc3df7268c5474cd5c97d2440cd8c51eb43734389db94e"
+    "bytes": 76360,
+    "sha256": "4a7e0083a41b85b01f8e767a666618957c364169a86126b0835d424141f2eeed"
    },
    "pt": {
     "url": "https://tibo.dog/data/v1/text/pt.json",
-    "bytes": 69844,
-    "sha256": "f9f3ffbd6f5166e95ba69dc5940ee5387eb94b2ae911b42bdbcb956fcc7b792e"
+    "bytes": 72031,
+    "sha256": "75fc3661b17dfc3e634deaf5144cae5ad6310718bcf0f6ca84843589c9983a6c"
    },
    "tr": {
     "url": "https://tibo.dog/data/v1/text/tr.json",
-    "bytes": 72382,
-    "sha256": "5a2ce2d4c559a6740329a8a27a13e64edbfa129e838ae39f294b797f96685e0d"
+    "bytes": 74676,
+    "sha256": "189e26c063075cb81b3b4b00fa68a3445882d769b20bca9bc602c7616c6d8631"
    },
    "id": {
     "url": "https://tibo.dog/data/v1/text/id.json",
-    "bytes": 69458,
-    "sha256": "ed2239c9810d1634babec1d22b7a3e353b0ae33ffa37209c881c6f20735f1ed4"
+    "bytes": 71606,
+    "sha256": "fa4d17b33f3d3ec767db66c4906a9692f6e647cdf99f6c9cbd4ef5f82f2fd749"
    },
    "ru": {
     "url": "https://tibo.dog/data/v1/text/ru.json",
-    "bytes": 103909,
-    "sha256": "c1ea7365cd21e6b62cd702e656452d45d643f831d4940a73ce5bee6093413e8e"
+    "bytes": 107005,
+    "sha256": "f7a81fc046aed6bde7ed66ca7c3c3cca9c273bb1e0fb4343330aca35e6f62e5b"
    },
    "ms": {
     "url": "https://tibo.dog/data/v1/text/ms.json",
-    "bytes": 71842,
-    "sha256": "17d47e3b7d669a1d1f23da7a0542ccab1d09e8c2d2b6f267f0ea810384d03f69"
+    "bytes": 74080,
+    "sha256": "ef905c1c3c9940ac4a9ba390c565c2952c273ea72d6902addc4fe65d0cd64fe0"
    },
    "fil": {
     "url": "https://tibo.dog/data/v1/text/fil.json",
-    "bytes": 75879,
-    "sha256": "2318725db1bb9c223f0f7e32317e84a9a656fcca07d395ab68e8da652897c459"
+    "bytes": 78143,
+    "sha256": "09b0bf035feae72248cd0a53499c550af0264b824a4f28b059ef4f6d3a8a9b86"
    },
    "mr": {
     "url": "https://tibo.dog/data/v1/text/mr.json",
-    "bytes": 136789,
-    "sha256": "21799c287e91902a9c0006de90a6b0feecf9da13e8ef529e62f3bb7bd9e6e7f2"
+    "bytes": 140785,
+    "sha256": "75404a9d0db6eb4ad6cfafd541a1d0a4dd8915531abfebd16523fcad3a184344"
    },
    "vi": {
     "url": "https://tibo.dog/data/v1/text/vi.json",
-    "bytes": 76740,
-    "sha256": "6f8c847ad0c27a69bc0d9962e9a2413dc3294adb49702659299eb913ac105ad5"
+    "bytes": 79221,
+    "sha256": "5657197c324fb726a5035e8ae312c7360be54f8f62bae6ceb60779d4684bc20d"
    },
    "te": {
     "url": "https://tibo.dog/data/v1/text/te.json",
-    "bytes": 144030,
-    "sha256": "2ee354530f0ce8dd0da45f2aca95cf38a8064f684853075b0b0ebd1040cacef5"
+    "bytes": 148308,
+    "sha256": "bbb844d51958b41ba39cb21c151583336794a041a60b869b1bc49b1655088b75"
    },
    "ta": {
     "url": "https://tibo.dog/data/v1/text/ta.json",
-    "bytes": 156913,
-    "sha256": "fb50e16c5da6aa4a00bca1681b7efa6615a90caeaa9d78e0cd81e44830d345ae"
+    "bytes": 161278,
+    "sha256": "4362dd42ffd91ad47253b7f23c18aee1682187349d206f5e78b541ae62c722de"
    },
    "bn": {
     "url": "https://tibo.dog/data/v1/text/bn.json",
-    "bytes": 133469,
-    "sha256": "603e12d3fadf5db28062aee59ddc997dcd6a992f2ed17082bd82739d07e44691"
+    "bytes": 137624,
+    "sha256": "03bb6f992b18fa4a554e4b713f19c4a9fee1e3fcef8395ff9750b8d0e0bcdba8"
    },
    "th": {
     "url": "https://tibo.dog/data/v1/text/th.json",
-    "bytes": 128549,
-    "sha256": "2c0a4d3b63f6d516ec88d90dbf936d38a43d35d28aa02a929fef407b4820e80f"
+    "bytes": 132546,
+    "sha256": "d0be3aba0119e372e72b88fa09b770e90b680b83c831704217702fb3931360e6"
    },
    "ha": {
     "url": "https://tibo.dog/data/v1/text/ha.json",
-    "bytes": 72305,
-    "sha256": "d60b2c00d909d3a670a32036c4500d32dae7f9078c4c9f1b4218d522be1545f3"
+    "bytes": 74583,
+    "sha256": "19176ee03c108ffdbbf9f7048325e3cae4737ce4ac18701926078c2d7880cafe"
    },
    "pcm": {
     "url": "https://tibo.dog/data/v1/text/pcm.json",
-    "bytes": 66441,
-    "sha256": "1f9783b2edd82eba3d0e1981fe836d90a3a2f70dfcbf2eece4739c7f765a906e"
+    "bytes": 68513,
+    "sha256": "31818238638ebbcd118ea974672e692e9f910d00f3e155049bec0dd1f0fe9170"
    },
    "ar": {
     "url": "https://tibo.dog/data/v1/text/ar.json",
-    "bytes": 87309,
-    "sha256": "941f2e00383f853b436fb1edfe6858cdb58e5dee2dd6c7e33add7e63dc2f7835"
+    "bytes": 90060,
+    "sha256": "bbfac1eabf03e13ff5afea76ce9410480e660a2fdbd844e2032795eed0fe8171"
    },
    "fa": {
     "url": "https://tibo.dog/data/v1/text/fa.json",
-    "bytes": 102556,
-    "sha256": "feaa35cab7a3c5468f184a19546f26d7f299635a7b7b9248d3ce416267f15ca1"
+    "bytes": 105597,
+    "sha256": "1afec23c41c17eb0a82c6564d24cca4b07aea013e1d4ba39550639c02c1f9d1b"
    },
    "he": {
     "url": "https://tibo.dog/data/v1/text/he.json",
-    "bytes": 86811,
-    "sha256": "395a5922513f97091752698ff2af6c10322f41a0ebc0a6e1307247bb6e135167"
+    "bytes": 89515,
+    "sha256": "e4838ef563849f0d47568c4d25b11bf5e5304a1c90ebb37ce322af1ef5435a67"
    },
    "ur": {
     "url": "https://tibo.dog/data/v1/text/ur.json",
-    "bytes": 98840,
-    "sha256": "8a7ae7e1149d19005f4ba6741b9b6cd303989e1c8082c6dce31e2b8450ce2a42"
+    "bytes": 101935,
+    "sha256": "2102aef0d9b48e659b6b500b934aac8b26c68ea45ac9cae45c03ef106c72c332"
    }
   }
  }
