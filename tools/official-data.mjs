@@ -124,7 +124,10 @@ function validateData(catalogs, text, locales) {
       for (const [id, fields] of Object.entries(entries)) {
         if (!idOK(id)) fail(`text/${tag}/${type}: invalid ID`);
         // Acquisition hints belong to localization, never the playable catalog.
-        keys(fields, type === 'weapon' || type === 'enemy' ? [...TEXT_FIELDS[type], 'where'] : TEXT_FIELDS[type], `text/${tag}/${type}/${id}`);
+        // Rune cards may carry per-weapon wording: the game shows `fitted` when the
+        // rune's effects fit the weapon's behavior, `fallback` otherwise, else `desc`.
+        const optional = type === 'weapon' || type === 'enemy' ? ['where'] : type === 'rune' ? ['fitted', 'fallback'] : [];
+        keys(fields, [...TEXT_FIELDS[type], ...optional], `text/${tag}/${type}/${id}`);
         if (!Object.keys(fields).length || Object.values(fields).some((v) => typeof v !== 'string')) fail(`text/${tag}/${type}/${id}: invalid fields`);
         if (tag === 'en' && type === 'rune' && TEXT_FIELDS.rune.some((field) => typeof fields[field] !== 'string')) fail(`text/en/rune/${id}: missing name or desc`);
         if (tag !== 'en') {

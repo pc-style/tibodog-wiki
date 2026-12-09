@@ -142,7 +142,8 @@ test('rune text exports verbatim and maps compiled English while rejecting unkno
     [{ id: 'peeler-backhand', weapon: 'unknown', effects: [] }]]) {
     assert.throws(() => applyOfficialData({ ...f.dumped, registry: { ...f.dumped.registry, runes } }, result), /registry.runes/);
   }
-  for (const fields of [{ damage: 1 }, { name: 3 }, { desc: null }, [], {}, { name: 'Backhand' }, { desc: 'Reflects' }, { name: 'Backhand', extra: 'No' }]) {
+  for (const fields of [{ damage: 1 }, { name: 3 }, { desc: null }, [], {}, { name: 'Backhand' }, { desc: 'Reflects' }, { name: 'Backhand', extra: 'No' },
+    { name: 'Backhand', desc: 'Reflects', fitted: 2 }, { name: 'Backhand', desc: 'Reflects', where: 'Not a rune field' }]) {
     const g = fixture();
     g.rewrite('text/en.json', (doc) => { doc.texts.rune = { 'peeler-backhand': fields }; return doc; });
     await assert.rejects(fetchOfficialData(COMMIT, g), /official data:/);
@@ -150,6 +151,23 @@ test('rune text exports verbatim and maps compiled English while rejecting unkno
   const g = fixture();
   g.rewrite('text/fr.json', (doc) => { doc.texts.rune = { 'peeler-backhand': { name: 'Revers' } }; return doc; });
   await assert.rejects(fetchOfficialData(COMMIT, g), /unknown English mapping/);
+});
+
+test('rune fitted/fallback card wording exports verbatim and must match compiled English', async () => {
+  const f = fixture();
+  const rune = { name: 'Rush Hour', desc: 'Holds, then sets down twice as many.',
+    fitted: 'Holds, then sets down twice as many. They shoot much faster.', fallback: '+35% damage per shot.' };
+  f.rewrite('text/en.json', (doc) => { doc.texts.rune = { 'fry-sentry-rush-hour': rune }; return doc; });
+  f.rewrite('text/fr.json', (doc) => { doc.texts.rune = { 'fry-sentry-rush-hour': { fitted: 'Tirent bien plus vite.' } }; return doc; });
+  const result = await fetchOfficialData(COMMIT, f);
+  f.dumped.registry.runes = [{ id: 'fry-sentry-rush-hour', weapon: 'sample', axis: 'rhythm', effects: [] }];
+  for (const [field, value] of Object.entries(rune)) f.dumped.content[`content.rune.fry-sentry-rush-hour.${field}`] = [value];
+  assert.deepEqual(localizedTextExport(result, f.dumped).text.en.rune['fry-sentry-rush-hour'], rune);
+  assert.deepEqual(localizedTextExport(result, f.dumped).text.fr.rune, { 'fry-sentry-rush-hour': { fitted: 'Tirent bien plus vite.' } });
+  delete f.dumped.content['content.rune.fry-sentry-rush-hour.fallback'];
+  assert.throws(() => applyOfficialData(f.dumped, result), /fallback: unmapped English field/);
+  f.dumped.content['content.rune.fry-sentry-rush-hour.fallback'] = ['+36% damage per shot.'];
+  assert.throws(() => applyOfficialData(f.dumped, result), /fallback: English mismatch/);
 });
 
 test('optional weapon text and localization-only IDs survive without catalog or registry promotion', async () => {
