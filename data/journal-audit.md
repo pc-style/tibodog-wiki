@@ -1629,3 +1629,164 @@ The importer collected the live full journal and every expanded panel date in di
 - Full live journal captured `2026-12-07T23:10:59.416Z`, HTML SHA-256 `05ffd03288e9a1b29e9d2b729cc90a19ed42a83b0b657f4e84cea56047e625e8`.
 
 Reproducible evidence: shadow `2026-12-07T23-10-55-000Z-5dcc6423` (the failed readiness attempt is `2026-12-07T23-05-17-350Z-d152749b`), worker session `0e07b7e5-86fd-4d77-a073-699551527382`, event `cbbc83d1-3099-4f30-97d8-a166c87b49d2`.
+
+## Build 276: eight new notes, and 141 next notes get dates
+
+`main-1BASNlUb.js` → `main-1D5GzGWB.js` (game commit `5b84a318905f`) adds eight notes to the current undated **next** group, published `2026-12-12T10:43`–`2026-12-13T09:41`: `stand-mixer-softer-slam` (Dy0xlv, art), `reach-marks` (2YYQtZ, weapon), `calm-potato-drops` (j1fIrV, art), `objective-bar-clear-of-tibo` (QDRvhe, fix), `set-weapons-show-up-more` (67jmgG, balance), `shots-over-chest-light` (YzQgzA, fix), `story-end-fits-the-frame` (9XkbJU, fix), `graphics-stop-restarts-lighter` (OO01Wk, fix).
+
+Every one of the 141 notes that were in **next** moves, with unchanged id, kind and wording, into two dated groups: 57 to **2026-12-08 / 8a2e712** (published 2026-12-06 to 2026-12-08) and 84 to **2026-12-12 / f5c054a** (published 2026-11-25 to 2026-12-12). The official group date is not when a mechanic first appeared; source introduction stays in the earlier build entries. The dated groups drop each note's publication time, so it is kept here.
+
+Matching source changes: `sim` adds the gear-set weapon weight (`setWeaponLean` 1.15) behind `set-weapons-show-up-more`; `boot` and `no-webgl2-screen` add the lighter-graphics reload behind `graphics-stop-restarts-lighter`, and `boot` lifts the objective bar when a lower panel or banner shows (`objective-bar-clear-of-tibo`). The art and layout notes change drawing only.
+
+The importer collected the live full journal and every expanded panel date in display order: 555 notes, 26 dates, 190 codes, with full-page and panel records matching.
+
+- Old journal: https://tibo.dog/assets/changelog-panel-1DiUoGL6.js — SHA-256 `5802310e0515fa798dbf417f9aaeb84ba3af1b6d7c5da6ecde4bed37a50ef67a`.
+- Current journal: https://tibo.dog/assets/changelog-panel-1BOztY_Z.js — SHA-256 `c9c8c79f5ac56314ec3683f2ea768647035a7c125ba799feab1816f37997a709`.
+- Current archive manifest: https://tibodog-game-detector.pcstyle.workers.dev/archive/main-1D5GzGWB.js/manifest.json — SHA-256 `a5eb07f516d534f20a8bdfbb9fcf0d32019c01202e991b8c8827f35eb3b28f57`; archived at `2026-12-13T17:32:19.557Z`.
+- Full live journal captured `2026-12-13T17:43:16.487Z`, HTML SHA-256 `ecc3f0eb50d1ea61649bd6db4f44c3a82870326301e874e9819575b6c49a5877`.
+
+Original publication times of the graduated notes (UTC):
+
+- short-order-whites (x3oOY-): 2026-11-25 21:34 → 2026-12-12/f5c054a
+- mantra-monk (6nKkPr): 2026-12-04 21:22 → 2026-12-12/f5c054a
+- grim-jester (YT4Lky): 2026-12-05 06:21 → 2026-12-12/f5c054a
+- siege-warden (IXzgLz): 2026-12-05 11:42 → 2026-12-12/f5c054a
+- gear-art-stand-in (-uAg9E): 2026-12-06 00:08 → 2026-12-08/8a2e712
+- daily-dialog-new-day (X3j58R): 2026-12-06 00:57 → 2026-12-08/8a2e712
+- evolved-weapon-base-offers (tdZV9I): 2026-12-06 01:16 → 2026-12-08/8a2e712
+- gear-backs-up-by-itself (NN6X7i): 2026-12-06 01:29 → 2026-12-08/8a2e712
+- late-icons (w-ADPG): 2026-12-06 01:56 → 2026-12-08/8a2e712
+- summon-shot-look (SyqVNy): 2026-12-06 02:04 → 2026-12-08/8a2e712
+- gear-number-format (fiVeoC): 2026-12-06 02:04 → 2026-12-08/8a2e712
+- boss-trophies (XteudL): 2026-12-06 02:08 → 2026-12-12/f5c054a
+- rtl-gear-line-sides (p95-3A): 2026-12-06 02:12 → 2026-12-08/8a2e712
+- urdu-boss-names-naskh (QawkLm): 2026-12-06 02:12 → 2026-12-08/8a2e712
+- given-up-weapon-leftovers (o-W8c_): 2026-12-06 02:31 → 2026-12-08/8a2e712
+- banner-lost-as-one-runs-out (TU3TTP): 2026-12-06 02:35 → 2026-12-08/8a2e712
+- gear-card-sound (242xR-): 2026-12-06 02:36 → 2026-12-08/8a2e712
+- gear-set-names (z6CC53): 2026-12-06 02:36 → 2026-12-08/8a2e712
+- hausa-weapon-wording (XS6cvY): 2026-12-06 02:52 → 2026-12-08/8a2e712
+- gear-row-labels (7GMjym): 2026-12-06 03:04 → 2026-12-08/8a2e712
+- consent-start-screen-fit (7JdgbP): 2026-12-06 03:13 → 2026-12-08/8a2e712
+- map-pins-side-by-side (lo-8bB): 2026-12-06 03:25 → 2026-12-08/8a2e712
+- gear-peek-wheel (NNJ-C1): 2026-12-06 04:06 → 2026-12-08/8a2e712
+- hindi-marathi-vietnamese-boss-names-whole (kyG0ra): 2026-12-06 04:42 → 2026-12-08/8a2e712
+- encyclopedia-pad-shelves (gBn0Yw): 2026-12-06 05:08 → 2026-12-08/8a2e712
+- boss-banners-survive-the-cap (e5XtnL): 2026-12-06 05:18 → 2026-12-08/8a2e712
+- xp-tip-small-screens (XuTfrX): 2026-12-06 05:24 → 2026-12-08/8a2e712
+- urdu-hud-bars-fit-text (rwDYL3): 2026-12-06 05:42 → 2026-12-08/8a2e712
+- whats-new-pad-scroll (o0T3F5): 2026-12-06 05:43 → 2026-12-08/8a2e712
+- rtl-number-sign-sides (TURgBQ): 2026-12-06 05:45 → 2026-12-08/8a2e712
+- vi-dotted-i (YGBvL8): 2026-12-06 05:51 → 2026-12-08/8a2e712
+- union-transmute-base-offers (wJxHYZ): 2026-12-06 06:07 → 2026-12-08/8a2e712
+- gear-row-vowel-signs (hF8q_8): 2026-12-06 06:36 → 2026-12-08/8a2e712
+- seedlings-bite-still-pests (_oXnAE): 2026-12-06 06:45 → 2026-12-08/8a2e712
+- urdu-whats-new-spacing (CUIoae): 2026-12-06 07:10 → 2026-12-08/8a2e712
+- burst-ring-glints-fade (pWW1Sf): 2026-12-06 07:11 → 2026-12-08/8a2e712
+- gear-touch-hold (X-kjIj): 2026-12-06 07:37 → 2026-12-08/8a2e712
+- rush-hour-card (_jOJCb): 2026-12-06 07:52 → 2026-12-08/8a2e712
+- card-text-overlap (mnR0nx): 2026-12-06 08:00 → 2026-12-08/8a2e712
+- dog-swap-text-fit (rAchk7): 2026-12-06 09:01 → 2026-12-08/8a2e712
+- rush-hour-brigade-card (daQ6LX): 2026-12-06 10:02 → 2026-12-08/8a2e712
+- gear-name-accent-room (j7Tc48): 2026-12-06 10:15 → 2026-12-08/8a2e712
+- held-restart-loading-line (qF4wnP): 2026-12-06 10:15 → 2026-12-08/8a2e712
+- tooltip-tap-closes (jxyVCJ): 2026-12-06 10:21 → 2026-12-08/8a2e712
+- card-tips-past-sound (kDtMj9): 2026-12-06 10:21 → 2026-12-08/8a2e712
+- gear-screen-buttons-pinned (FM2cOi): 2026-12-06 12:11 → 2026-12-08/8a2e712
+- gear-reveal-keep-on-top (8vjP-1): 2026-12-06 12:27 → 2026-12-08/8a2e712
+- dog-swap-titles-lines (6HltUO): 2026-12-06 13:08 → 2026-12-08/8a2e712
+- rune-text-on-unions (oDSTG4): 2026-12-06 13:09 → 2026-12-08/8a2e712
+- bengali-urdu-summons-words (c46I-W): 2026-12-06 13:12 → 2026-12-08/8a2e712
+- card-tips-hold-still (Ktmkss): 2026-12-06 14:05 → 2026-12-08/8a2e712
+- urdu-kennel-level-beside-name (aHRAku): 2026-12-06 15:06 → 2026-12-08/8a2e712
+- hindi-telugu-summons-words (pPCol9): 2026-12-06 15:38 → 2026-12-08/8a2e712
+- tooltip-rune-first (01oM52): 2026-12-06 15:50 → 2026-12-08/8a2e712
+- urdu-tooltip-trim (zmu5mX): 2026-12-06 15:50 → 2026-12-08/8a2e712
+- gravecaller-set (r7Eyd5): 2026-12-06 15:54 → 2026-12-08/8a2e712
+- ember-ronin (pT1mKU): 2026-12-06 15:54 → 2026-12-08/8a2e712
+- wyrm-hoarder (VG2sUi): 2026-12-06 15:54 → 2026-12-08/8a2e712
+- prism-magus (i2OkD8): 2026-12-06 15:54 → 2026-12-08/8a2e712
+- dawn-valkyrie (pv711B): 2026-12-06 15:54 → 2026-12-08/8a2e712
+- gear-buttons-in-the-post (geFmbj): 2026-12-06 16:55 → 2026-12-08/8a2e712
+- urdu-lesson-room (PhbLK2): 2026-12-08 02:31 → 2026-12-08/8a2e712
+- gear-power-line-stays-above-buttons (MKVUSD): 2026-12-11 02:07 → 2026-12-12/f5c054a
+- gear-screens-fit-every-language (TxcWzF): 2026-12-11 04:15 → 2026-12-12/f5c054a
+- safe-start-steps-back-up (fDQC1l): 2026-12-11 04:49 → 2026-12-12/f5c054a
+- crimson-matador (FmxlSO): 2026-12-11 07:57 → 2026-12-12/f5c054a
+- raven-archer (IwmJr4): 2026-12-11 07:57 → 2026-12-12/f5c054a
+- inquisitor (nq_IEg): 2026-12-11 07:57 → 2026-12-12/f5c054a
+- galvanist (LdD8cw): 2026-12-11 07:57 → 2026-12-12/f5c054a
+- crystal-geomancer (Gy_KcF): 2026-12-11 07:57 → 2026-12-12/f5c054a
+- spud-kebab (-11v4u): 2026-12-11 08:04 → 2026-12-12/f5c054a
+- steam-parcel (a1vnhk): 2026-12-11 08:04 → 2026-12-12/f5c054a
+- free-breaks-keep-forge-price (nXWz13): 2026-12-11 08:11 → 2026-12-12/f5c054a
+- dig-waits-for-every-boss (Axniss): 2026-12-11 08:51 → 2026-12-12/f5c054a
+- daily-runs-leave-analytics (2TpF2e): 2026-12-11 09:07 → 2026-12-12/f5c054a
+- shockwave-rings-hold-steady (rel8jn): 2026-12-11 09:55 → 2026-12-12/f5c054a
+- medley-with-gear-sets (ueU0-A): 2026-12-11 10:21 → 2026-12-12/f5c054a
+- gear-text-every-language (jD7Hci): 2026-12-11 11:14 → 2026-12-12/f5c054a
+- urdu-level-up-cards (SO-H-f): 2026-12-11 11:14 → 2026-12-12/f5c054a
+- small-explosions-hold-steady (fnfOZR): 2026-12-11 11:27 → 2026-12-12/f5c054a
+- intro-fades-through-black (S160Dm): 2026-12-11 12:35 → 2026-12-12/f5c054a
+- kindling-spud (3L7cX7): 2026-12-11 12:45 → 2026-12-12/f5c054a
+- scraps (IroHXS): 2026-12-11 12:45 → 2026-12-12/f5c054a
+- rift-waits-for-every-boss (DwzUGv): 2026-12-11 12:46 → 2026-12-12/f5c054a
+- reduced-motion-white-frames (JvM8y6): 2026-12-11 14:25 → 2026-12-12/f5c054a
+- fry-cart-leave-in-view (-DC3fB): 2026-12-11 14:58 → 2026-12-12/f5c054a
+- urdu-dog-swap-text (Kv7Jz6): 2026-12-11 17:01 → 2026-12-12/f5c054a
+- urdu-hint-phone-text (89fixU): 2026-12-11 17:01 → 2026-12-12/f5c054a
+- urdu-panel-titles (crPiHq): 2026-12-11 17:01 → 2026-12-12/f5c054a
+- boss-impact-picture-once (wuVD1V): 2026-12-11 17:01 → 2026-12-12/f5c054a
+- card-tag-colors (k0YtUX): 2026-12-11 17:24 → 2026-12-12/f5c054a
+- tooltips-clear-of-buttons (w_2fMT): 2026-12-11 17:24 → 2026-12-12/f5c054a
+- chronomancer (XD5S_D): 2026-12-11 18:04 → 2026-12-12/f5c054a
+- plague-doctor (jKF_hx): 2026-12-11 18:04 → 2026-12-12/f5c054a
+- burrow-hydra-damage (DvzxTp): 2026-12-11 18:21 → 2026-12-12/f5c054a
+- boss-landing-shake (v3wbZm): 2026-12-11 18:43 → 2026-12-12/f5c054a
+- softer-whirlpools (q3uCek): 2026-12-11 19:41 → 2026-12-12/f5c054a
+- daily-weather-name (jqF-cO): 2026-12-11 20:03 → 2026-12-12/f5c054a
+- held-tooltips-stay-open (M6hEOz): 2026-12-11 20:04 → 2026-12-12/f5c054a
+- ring-sparkles-hold-steady (51gToG): 2026-12-11 20:06 → 2026-12-12/f5c054a
+- start-recovers-dropped-connection (iii2Br): 2026-12-11 20:09 → 2026-12-12/f5c054a
+- raven-archer-storm-sage-set-text (MJI-J0): 2026-12-11 20:16 → 2026-12-12/f5c054a
+- level-ups-stay-dark (6VZFk5): 2026-12-11 20:24 → 2026-12-12/f5c054a
+- card-foil-first-draw (OF-Icl): 2026-12-11 20:29 → 2026-12-12/f5c054a
+- gear-name-first-letter (YFuUyf): 2026-12-11 20:48 → 2026-12-12/f5c054a
+- steam-ring-gap (hOhG9x): 2026-12-11 21:02 → 2026-12-12/f5c054a
+- softer-shared-whirlpools (QBy--w): 2026-12-11 21:56 → 2026-12-12/f5c054a
+- names-whole-letters (tJ1egc): 2026-12-11 22:08 → 2026-12-12/f5c054a
+- daily-weather-icons (hXGPFd): 2026-12-11 22:24 → 2026-12-12/f5c054a
+- nightmare-1-tip-full-sets (cMqAhM): 2026-12-11 22:30 → 2026-12-12/f5c054a
+- steam-edge-line (zJbzoz): 2026-12-11 22:37 → 2026-12-12/f5c054a
+- boss-attack-shakes-once (mvZYjR): 2026-12-11 22:49 → 2026-12-12/f5c054a
+- flashing-lights-line (E4Cnw5): 2026-12-11 22:54 → 2026-12-12/f5c054a
+- calmer-magnet-pull (fpNlS5): 2026-12-11 23:52 → 2026-12-12/f5c054a
+- nightmare-arrows-small-screens (1IyERp): 2026-12-11 23:53 → 2026-12-12/f5c054a
+- calmer-impact-frame (Vij_JR): 2026-12-12 00:04 → 2026-12-12/f5c054a
+- resting-mouse-tips (f9o-YM): 2026-12-12 00:11 → 2026-12-12/f5c054a
+- mash-waves-crack-the-ground (Iu2mR9): 2026-12-12 00:15 → 2026-12-12/f5c054a
+- calm-busy-fights (FOPCOl): 2026-12-12 00:26 → 2026-12-12/f5c054a
+- reset-ring-ends-at-clearing (J3pOzQ): 2026-12-12 01:26 → 2026-12-12/f5c054a
+- prism-magus-calm (a8k74S): 2026-12-12 01:51 → 2026-12-12/f5c054a
+- start-pick-first-letter (rivIEN): 2026-12-12 02:27 → 2026-12-12/f5c054a
+- mantra-monk-softer (ehFvf1): 2026-12-12 02:34 → 2026-12-12/f5c054a
+- dig-pacts (Cskmdj): 2026-12-12 02:37 → 2026-12-12/f5c054a
+- whirlpools-stay-drawn (_bWZ1T): 2026-12-12 02:38 → 2026-12-12/f5c054a
+- ring-reach (9_OLhw): 2026-12-12 02:48 → 2026-12-12/f5c054a
+- calmer-dawn-valkyrie (R8s5an): 2026-12-12 02:52 → 2026-12-12/f5c054a
+- calmer-sand-chronomancer (LmgfQC): 2026-12-12 02:54 → 2026-12-12/f5c054a
+- urdu-gear-rows-clear (ljZOZ7): 2026-12-12 03:23 → 2026-12-12/f5c054a
+- raven-archer-calm (19yogD): 2026-12-12 03:54 → 2026-12-12/f5c054a
+- boss-name-letter-clip (-4WwI9): 2026-12-12 04:40 → 2026-12-12/f5c054a
+- yoyo-reach (3uhy5E): 2026-12-12 04:44 → 2026-12-12/f5c054a
+- flashes-off-softer-effects (iTcvsQ): 2026-12-12 05:30 → 2026-12-12/f5c054a
+- calmer-wyrm-hoarder (PR6twr): 2026-12-12 05:51 → 2026-12-12/f5c054a
+- gravecaller-wraiths-dimmer (ccwn_u): 2026-12-12 11:54 → 2026-12-12/f5c054a
+- urdu-set-name-room (OY_sIo): 2026-12-12 11:54 → 2026-12-12/f5c054a
+- long-boss-names-whole (reSntU): 2026-12-12 12:00 → 2026-12-12/f5c054a
+- flashing-lights-button (FupvuN): 2026-12-12 12:25 → 2026-12-12/f5c054a
+- big-hit-shakes-less (Pggobx): 2026-12-12 13:40 → 2026-12-12/f5c054a
+- late-art-daily (EndZ5t): 2026-12-12 17:12 → 2026-12-12/f5c054a
+- calmer-weapon-effects (JU_LYA): 2026-12-12 17:43 → 2026-12-12/f5c054a
+
+Reproducible evidence: shadow `2026-12-13T17-43-09-388Z-1d36856e`, worker session `e165f870-03fb-4521-8677-0f23831d3965`.

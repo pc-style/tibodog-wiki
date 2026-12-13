@@ -3013,5 +3013,16 @@
   "updated": "2026-12-13T02:03:27Z",
   "changes": "Dig reward cards now carry pacts that pay Spoils, bosses drop trophies that fire a boss weapon, and ten new gear sets arrive. Burrow Root Hydra damage was cut, multi-boss Dig and Rift calls need every boss beaten, plus 84 new journal notes.",
   "evidence": "Readiness: detector crawls 35 files/min, 372 new files (~11 min) vs fixed 3-min window; recovery now sized from build file count (regression tests). Official data adds trophy names and item/dog where hints and text-only IDs; validator accepts them with compiled-English equality (tests). Journal: 84 notes added, 57 kept in the next group, shadow full/panel browser passed (.cache/shadow/2026-12-13T01-27-40-008Z-c02c2493). Source review of 234 sim/100 boot hunks: 120 refactors, 87 presentation/accessibility, rest pacts, trophies, multi-boss Dig/Rift, Spud Forge paid count, 10 set rules (23 total), Medley with sets from day 20812, Root Hydra forms 0.85/0.85/0.88/0.9 with 18:45 clock cap and 0.5 s hit merge, heads x3, Short-Order Whites turret echo, Spud Kebab/Grand Kebab, Kindling Spud, Steam Parcel, Scraps (content part). Reset/Copper Tot wording only; clear box unchanged. 74 quotes re-cited. New systems read from source, not played. Daily set rotations from days 20812/20830 not documented. Session ca414ca0."
+ },
+ {
+  "seen": "2026-12-13",
+  "main": "main-1D5GzGWB.js",
+  "boot": "boot-1Blzy3nL.js",
+  "sim": "sim-1PymRtCB.js",
+  "commit": "5b84a318905f",
+  "status": "reviewed",
+  "updated": "2026-12-13T17:54:26Z",
+  "changes": "Weapons that fit an active gear set now get x1.15 weight on level-up cards, and graphics that stop while the game loads now reload on lighter settings. Eight new journal notes; 141 older notes get their dates.",
+  "evidence": "Journal: 8 notes added to next; all 141 old next notes graduate unchanged (57 to 2026-12-08/8a2e712, 84 to 2026-12-12/f5c054a), publication times kept in journal-audit; shadow full/panel browser passed (.cache/shadow/2026-12-13T17-43-09-388Z-1d36856e, 555 records). Source: 3 sim hunks add qm(): outside Story, weapon offers x setWeaponLean 1.15 when a worn set (2+ pieces) shares the weapon tag, a dash weapon meets a dash-changing set (Mech Pilot, Sand Chronomancer), or Convergence lacks that class; applied after unseen lean, also to the content weapon swap. Boot: stopped() raises the saved graphics step and no-webgl2-screen reloads after 250 ms before play; objective bar lifts over lower panels/banners; analytics playAt and update reload refactors. Art/layout notes drawing only. 26 quotes re-cited (minifier renames, unique context). Read from source, not played. Session e165f870."
  }
 ]
