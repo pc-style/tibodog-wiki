@@ -144,7 +144,9 @@ Original old/new hit-resolver controls used three seeds, the content part on/off
 
 **Dig pacts (build 275).** With the new `pacts` part, on by default in Open World, each Dig reward comes as up to three cards. Each card pairs a free limit break with a random pact that is not yet at its stack limit. A pact is a drawback for the rest of the run that pays **Spoils**. **Leave** goes to the plain free limit break with no pact. Afterwards, if Tibo has at least 4 Spoils, he can spend 4 per extra limit break, as many times as he can afford. Taking a pact removes the **Wager** offer from a crossroads already waiting, or from the next one if none is queued. Without the part, the reward stays the single free Spud Forge choice. <small>[sim-1BDFE-ir.js: ``yd={cards:3,breakSpoils:4,minBossSec:30,pacts:[``]</small> <small>[sim-1BDFE-ir.js: ``if(t.action.type!==`pick`)return{...r,step:{kind:`free`}}``]</small> <small>[sim-1BDFE-ir.js: ``n.spoils-=yd.breakSpoils,n.spent+=yd.breakSpoils,n.bought++``]</small> <small>[sim-1BDFE-ir.js: ``let i=r.offers.filter(e=>e.kind!==`wager`)``]</small> <small>[titan.hot-1UwuA9d1.js: ``return r(e)?k.deal:k.deal.filter(e=>e!==`wager`)``]</small> <small>[sim-1BDFE-ir.js: ``r=t.parts.has(`pacts`)?function(e){return{rng:new lt(`dig-pacts:${e.seed}`)``]</small> <small>[update2-ui-chunk-1CofRUOy.js: ``message:[`Pacts last the run. `,[`price`],` Spoils buy a limit break. Leave gives one with no pact.`]``]</small>
 
-| Card wording | Drawback per stack, Easy/Normal · Hard · Nightmare | Spoils | Max stacks |
+Drawbacks are listed as Easy/Normal · Hard · Nightmare.
+
+| Card wording | Drawback per stack | Spoils | Max stacks |
 | --- | --- | --- | --- |
 | “Beat Dig bosses in N s, not M” | deadline −5 s · −15 s · −15 s (never below 30 s) | 3 now | 2 |
 | “Dig bosses have N% more HP” | ×1.1 · ×1.15 · ×1.2 | 2 now | 99 |
