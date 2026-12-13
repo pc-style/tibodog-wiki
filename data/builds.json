@@ -3002,5 +3002,16 @@
   "updated": "2026-12-09T01:12:06Z",
   "changes": "Five new gear sets: Gravecaller (skull wraiths), Ember Ronin (Flame Cut), Wyrm Hoarder (damage from carried gold), Prism Magus (three-class bursts) and Dawn Valkyrie (elite-kill wards). Rune cards now word some runes per weapon, and about 45 journal fixes.",
   "evidence": "Official data adds rune fitted/fallback text; the validator now accepts exactly those two fields (regression test). Journal: 57 next notes (45 new, 12 kept), shadow full/panel browser passed. Source: new set rules in generated chunks, old eight rules unchanged but moved; Daily set rotation from day 20799 includes the new sets. Fit test replica matches journal: fallback only on Fry Brigade, Root Current, Spud Artillery, Grease Fire. Original-engine probes (wiki/s1/s2): Hoard x1.06 per 1,000 gold to x2.2 cap; one wraith per 60 kills; Flame Cut from two pieces; Convergence 3x recorded hits; ward bursts 8x40 floor. Logic review of 105 sim/36 boot hunks found no undocumented gameplay change; Trading Post/Transmute base offers, gear backup and banner queue prose updated; 45 quotes re-cited."
+ },
+ {
+  "seen": "2026-12-13",
+  "main": "main-1BASNlUb.js",
+  "boot": "boot-1CJXbzA2.js",
+  "sim": "sim-1BDFE-ir.js",
+  "commit": "f5c054ae3507",
+  "status": "reviewed",
+  "updated": "2026-12-13T02:03:27Z",
+  "changes": "Dig reward cards now carry pacts that pay Spoils, bosses drop trophies that fire a boss weapon, and ten new gear sets arrive. Burrow Root Hydra damage was cut, multi-boss Dig and Rift calls need every boss beaten, plus 84 new journal notes.",
+  "evidence": "Readiness: detector crawls 35 files/min, 372 new files (~11 min) vs fixed 3-min window; recovery now sized from build file count (regression tests). Official data adds trophy names and item/dog where hints and text-only IDs; validator accepts them with compiled-English equality (tests). Journal: 84 notes added, 57 kept in the next group, shadow full/panel browser passed (.cache/shadow/2026-12-13T01-27-40-008Z-c02c2493). Source review of 234 sim/100 boot hunks: 120 refactors, 87 presentation/accessibility, rest pacts, trophies, multi-boss Dig/Rift, Spud Forge paid count, 10 set rules (23 total), Medley with sets from day 20812, Root Hydra forms 0.85/0.85/0.88/0.9 with 18:45 clock cap and 0.5 s hit merge, heads x3, Short-Order Whites turret echo, Spud Kebab/Grand Kebab, Kindling Spud, Steam Parcel, Scraps (content part). Reset/Copper Tot wording only; clear box unchanged. 74 quotes re-cited. New systems read from source, not played. Daily set rotations from days 20812/20830 not documented. Session ca414ca0."
  }
 ]

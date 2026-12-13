@@ -587,6 +587,18 @@
  "content.dog.saluki.name": [
   "Gale"
  ],
+ "content.dog.scraps.breed": [
+  "Mutt"
+ ],
+ "content.dog.scraps.desc": [
+  "Learns a trick from most strays Tibo meets, keeps the last two and uses them at about 70% power."
+ ],
+ "content.dog.scraps.name": [
+  "Scraps"
+ ],
+ "content.dog.scraps.where": [
+  "A stray on the map."
+ ],
  "content.dog.shiba.breed": [
   "Shiba"
  ],
@@ -941,6 +953,15 @@
  "content.gear.burlap-hood.name": [
   "Burlap Hood"
  ],
+ "content.gear.chronomancer-chest.name": [
+  "Astrolabe Wraps"
+ ],
+ "content.gear.chronomancer-hat.name": [
+  "Hourglass Cap"
+ ],
+ "content.gear.chronomancer-legs.name": [
+  "Sandfall Skirt"
+ ],
  "content.gear.colander-helm.name": [
   "Colander Helm"
  ],
@@ -950,11 +971,29 @@
  "content.gear.comet-treads.name": [
   "Comet Treads"
  ],
+ "content.gear.crimson-matador-boots.name": [
+  "Dancing Slippers"
+ ],
+ "content.gear.crimson-matador-chest.name": [
+  "Suit of Lights"
+ ],
+ "content.gear.crimson-matador-hat.name": [
+  "Black Montera"
+ ],
  "content.gear.crown-of-plenty.desc": [
   "Shot weapons fire one more projectile."
  ],
  "content.gear.crown-of-plenty.name": [
   "Crown of Plenty"
+ ],
+ "content.gear.crystal-geomancer-boots.name": [
+  "Rimerock Treads"
+ ],
+ "content.gear.crystal-geomancer-chest.name": [
+  "Geode Mantle"
+ ],
+ "content.gear.crystal-geomancer-legs.name": [
+  "Facetstone Greaves"
  ],
  "content.gear.dawn-valkyrie-boots.name": [
   "Dawn Greaves"
@@ -1022,6 +1061,15 @@
  "content.gear.fryers-apron.name": [
   "Fryer's Apron"
  ],
+ "content.gear.galvanist-chest.name": [
+  "Torus Collar Coat"
+ ],
+ "content.gear.galvanist-hat.name": [
+  "Coil-Temple Cap"
+ ],
+ "content.gear.galvanist-legs.name": [
+  "Scorched Apron"
+ ],
  "content.gear.garden-clogs.name": [
   "Garden Clogs"
  ],
@@ -1034,6 +1082,15 @@
  "content.gear.gravecaller-hat.name": [
   "Gravecaller's Cowl"
  ],
+ "content.gear.grim-jester-chest.name": [
+  "Motley Ruff"
+ ],
+ "content.gear.grim-jester-hat.name": [
+  "Fool's Coxcomb"
+ ],
+ "content.gear.grim-jester-legs.name": [
+  "Pied Hose"
+ ],
  "content.gear.harvest-vest.name": [
   "Harvest Vest"
  ],
@@ -1045,6 +1102,15 @@
  ],
  "content.gear.hoarfrost-mantle.where": [
   "On the Loadout, in the chest slot."
+ ],
+ "content.gear.inquisitor-boots.name": [
+  "Pewter Sabatons"
+ ],
+ "content.gear.inquisitor-chest.name": [
+  "Judgment Stoles"
+ ],
+ "content.gear.inquisitor-hat.name": [
+  "Judge's Mitre"
  ],
  "content.gear.iron-skillet-chest.name": [
   "Skillet Cuirass"
@@ -1081,6 +1147,15 @@
  ],
  "content.gear.leftover-lederhosen.name": [
   "Leftover Lederhosen"
+ ],
+ "content.gear.mantra-monk-boots.name": [
+  "Mountain Sandals"
+ ],
+ "content.gear.mantra-monk-hat.name": [
+  "Pilgrim's Cone"
+ ],
+ "content.gear.mantra-monk-legs.name": [
+  "Saffron Wrap"
  ],
  "content.gear.mash-ram-helm.desc": [
   "Each dash ends in a mash burst. Each pest it hits takes ",
@@ -1141,6 +1216,15 @@
  "content.gear.peel-leggings.name": [
   "Peel Leggings"
  ],
+ "content.gear.plague-doctor-chest.name": [
+  "Vial Capelet"
+ ],
+ "content.gear.plague-doctor-hat.name": [
+  "Beaked Brim"
+ ],
+ "content.gear.plague-doctor-legs.name": [
+  "Mudhem Coat"
+ ],
  "content.gear.prism-magus-boots.name": [
   "Prism Slippers"
  ],
@@ -1150,8 +1234,35 @@
  "content.gear.prism-magus-hat.name": [
   "Prism Halo"
  ],
+ "content.gear.raven-archer-boots.name": [
+  "Talon Boots"
+ ],
+ "content.gear.raven-archer-chest.name": [
+  "Raven Mantle"
+ ],
+ "content.gear.raven-archer-legs.name": [
+  "Featherfan Leggings"
+ ],
  "content.gear.sack-tunic.name": [
   "Sack Tunic"
+ ],
+ "content.gear.short-order-whites.desc": [
+  "Your 4 nearest Fry Cook Sentry turrets fire a copy of each shot from most of your shot weapons at the pest nearest them, for 50% damage."
+ ],
+ "content.gear.short-order-whites.name": [
+  "Short-Order Whites"
+ ],
+ "content.gear.short-order-whites.where": [
+  "In gear drops from Open World runs and Dailies, in the chest slot."
+ ],
+ "content.gear.siege-warden-boots.name": [
+  "Gatehouse Sabatons"
+ ],
+ "content.gear.siege-warden-hat.name": [
+  "Parapet Helm"
+ ],
+ "content.gear.siege-warden-legs.name": [
+  "Bulwark Tassets"
  ],
  "content.gear.space-farmer-boots.name": [
   "Space Boots"
@@ -1198,6 +1309,15 @@
  "content.gearSet.buccaneer.name": [
   "Buccaneer"
  ],
+ "content.gearSet.chronomancer.name": [
+  "Sand Chronomancer"
+ ],
+ "content.gearSet.crimson-matador.name": [
+  "Crimson Matador"
+ ],
+ "content.gearSet.crystal-geomancer.name": [
+  "Crystal Geomancer"
+ ],
  "content.gearSet.dawn-valkyrie.name": [
   "Dawn Valkyrie"
  ],
@@ -1207,11 +1327,23 @@
  "content.gearSet.fry-cook.name": [
   "Fry Cook"
  ],
+ "content.gearSet.galvanist.name": [
+  "Galvanist"
+ ],
  "content.gearSet.gravecaller.name": [
   "Gravecaller"
  ],
+ "content.gearSet.grim-jester.name": [
+  "Grim Jester"
+ ],
+ "content.gearSet.inquisitor.name": [
+  "Inquisitor"
+ ],
  "content.gearSet.iron-skillet.name": [
   "Iron Skillet"
+ ],
+ "content.gearSet.mantra-monk.name": [
+  "Mantra Monk"
  ],
  "content.gearSet.mech-pilot.name": [
   "Mech Pilot"
@@ -1219,8 +1351,17 @@
  "content.gearSet.pack-ranger.name": [
   "Pack Ranger"
  ],
+ "content.gearSet.plague-doctor.name": [
+  "Plague Doctor"
+ ],
  "content.gearSet.prism-magus.name": [
   "Prism Magus"
+ ],
+ "content.gearSet.raven-archer.name": [
+  "Raven Archer"
+ ],
+ "content.gearSet.siege-warden.name": [
+  "Siege Warden"
  ],
  "content.gearSet.space-farmer.name": [
   "Space Farmer"
@@ -1286,7 +1427,7 @@
   "Copper Spoon"
  ],
  "content.item.copper-tot.desc": [
-  "Picking up gold has a 25% chance to hit a random pest on screen for heavy damage."
+  "Picking up gold has a 25% chance to hit a random pest near you for heavy damage."
  ],
  "content.item.copper-tot.name": [
   "Copper Tot"
@@ -1386,6 +1527,15 @@
  ],
  "content.item.kaboom-spud.name": [
   "Kaboom Spud"
+ ],
+ "content.item.kindling-spud.desc": [
+  "+2% fire rate for each burning pest near Tibo (not bosses), up to +30%."
+ ],
+ "content.item.kindling-spud.name": [
+  "Kindling Spud"
+ ],
+ "content.item.kindling-spud.where": [
+  "A Potato Crate."
  ],
  "content.item.lightning-spud.desc": [
   "6% of hits call down lightning on the enemies around them."
@@ -1566,6 +1716,15 @@
  ],
  "content.item.static-tot.name": [
   "Static Tot"
+ ],
+ "content.item.steam-parcel.desc": [
+  "10% of crits seal a pest in steam for 2 s. It holds every hit, then bursts for the held damage +20% on pests nearby. Up to 3 parcels."
+ ],
+ "content.item.steam-parcel.name": [
+  "Steam Parcel"
+ ],
+ "content.item.steam-parcel.where": [
+  "A Potato Crate."
  ],
  "content.item.storm-tot.desc": [
   "15% of hits arc lightning to 6 more enemies, with a thunderclap at each one."
@@ -2320,6 +2479,20 @@
  "content.rune.tot-toss-tot-sniper.name": [
   "Tot Sniper"
  ],
+ "content.setRule.blight-vials.desc": [
+  "Blight Vials: every 10 s a fallen pest leaves a vial; walk over it to hurl a plague cloud onto the thickest crowd"
+ ],
+ "content.setRule.brand.desc": [
+  "Brand: every shot that hits a pest brands it, and each brand makes it take ",
+  [
+   "share"
+  ],
+  "% more damage, up to ",
+  [
+   "total"
+  ],
+  "%"
+ ],
  "content.setRule.convergence.desc": [
   "Convergence: a pest hit by ",
   [
@@ -2428,6 +2601,15 @@
    "twoCap"
   ]
  ],
+ "content.setRule.juggle.desc": [
+  "Juggle: every 25th orbit hit tosses a blade out in a wide loop that cuts its way back"
+ ],
+ "content.setRule.mantra.desc": [
+  "Mantra: prayer beads circle you, one more for each orbit weapon, joined by threads of light that cut every pest they cross"
+ ],
+ "content.setRule.ole.desc": [
+  "Olé: when a bullet or a charge just misses you, your melee weapons swing again at once, bigger"
+ ],
  "content.setRule.overdrive.desc": [
   "Overdrive: dash through pests or bullets to refund the charge and build heat. At ",
   [
@@ -2450,6 +2632,13 @@
   ],
   "% of the recharge"
  ],
+ "content.setRule.parting-shot.desc": [
+  "Parting Shot: shots fired while you run away from their target deal +",
+  [
+   "gain"
+  ],
+  "% damage"
+ ],
  "content.setRule.ricochet.desc": [
   "Ricochet: each pierce, plus ",
   [
@@ -2464,6 +2653,13 @@
    "gain"
   ],
   "% damage per jump."
+ ],
+ "content.setRule.shatter-harvest.desc": [
+  "Shatter Harvest: every ",
+  [
+   "period"
+  ],
+  " s the XP gems on the ground erupt in crystal shards, and stay there for you to take"
  ],
  "content.setRule.ships-bell.desc": [
   "Ship's Bell: every ",
@@ -2492,14 +2688,25 @@
   [
    "max"
   ],
-  ". Each storm volley spends one to fork every strike to a second pest for triple damage. With no sparks, storm weapons recharge ",
+  ". Each storm volley spends one to fork every strike to a second pest for ",
+  [
+   "fork"
+  ],
+  "% damage. With no sparks, storm weapons recharge ",
   [
    "slow"
   ],
   "% slower"
  ],
+ "content.setRule.stopped-hour.desc": [
+  "Stopped Hour: after you dash, your shots hang in the air for a moment, then all fly on at +",
+  [
+   "gain"
+  ],
+  "% damage"
+ ],
  "content.setRule.the-hunt.desc": [
-  "The Hunt: summons and dogs hunt the toughest pest in view for ",
+  "The Hunt: summons and dogs hunt the toughest pest near you for ",
   [
    "quarry"
   ],
@@ -2519,6 +2726,12 @@
    "elite"
   ],
   "% more damage to elites and bosses"
+ ],
+ "content.setRule.thunderhead.desc": [
+  "Thunderhead: your storm hits charge a cloud above you, and when full it pours lightning across the view"
+ ],
+ "content.setRule.wrecking-wall.desc": [
+  "Wrecking Wall: your melee hits send pests flying, and every crash hurts both pests"
  ],
  "content.shrine.area.label": [
   "Area"
@@ -2556,6 +2769,45 @@
  "content.shrine.moveSpeed.label": [
   "Move speed"
  ],
+ "content.trophy.amusing.name": [
+  "Belly Flop"
+ ],
+ "content.trophy.beetle-queen.name": [
+  "Brood Toss"
+ ],
+ "content.trophy.compost-titan.name": [
+  "Sprout Swarm"
+ ],
+ "content.trophy.deep-freezer.name": [
+  "Cold Shoulder"
+ ],
+ "content.trophy.fryer-king.name": [
+  "Oil Rain"
+ ],
+ "content.trophy.grater-golem.name": [
+  "Shred Shot"
+ ],
+ "content.trophy.great-wireworm.name": [
+  "Burrow Blast"
+ ],
+ "content.trophy.harvester.name": [
+  "Harvest Reel"
+ ],
+ "content.trophy.ketchup-kraken.name": [
+  "Tentacle Slam"
+ ],
+ "content.trophy.late-blight.name": [
+  "Spore Swirl"
+ ],
+ "content.trophy.sir-strawman.name": [
+  "Straw Fan"
+ ],
+ "content.trophy.the-mandoline.name": [
+  "Slice Storm"
+ ],
+ "content.trophy.the-masher.name": [
+  "Stomp"
+ ],
  "content.varietyPlace.chili-bottle.desc": [
   "Pick it up to breathe fire where Tibo faces for 10 s. The fire grows with his damage and area."
  ],
@@ -2581,7 +2833,7 @@
   "Lighthouse"
  ],
  "content.varietyPlace.mash-bomb.desc": [
-  "Break it to flatten every pest on screen. Elites and bosses lose a fifth of their max HP."
+  "Break it to flatten every pest around you. Elites and bosses lose a fifth of their max HP."
  ],
  "content.varietyPlace.mash-bomb.name": [
   "Mash Bomb"
@@ -2749,7 +3001,7 @@
   "Eternal Sprouts"
  ],
  "content.weapon.factory-reset.desc": [
-  "A full reset. Clears the screen, keeps the drops, heals Tibo."
+  "A full reset. Clears every enemy around you, keeps the drops, heals Tibo."
  ],
  "content.weapon.factory-reset.name": [
   "Factory Reset"
@@ -2846,6 +3098,15 @@
  ],
  "content.weapon.grab-bag.name": [
   "Grab Bag"
+ ],
+ "content.weapon.grand-kebab.desc": [
+  "Skewers link up to 12 pests. 35% of every other weapon's hit on one echoes to the rest, and a crit echoes as a crit."
+ ],
+ "content.weapon.grand-kebab.name": [
+  "Grand Kebab"
+ ],
+ "content.weapon.grand-kebab.where": [
+  "A boss chest, from a full Spud Kebab and Sour Cream."
  ],
  "content.weapon.gratin-arc.desc": [
   "A cheesy arc that chains far and crits often."
@@ -3196,7 +3457,7 @@
   "Railfry"
  ],
  "content.weapon.reset-button.desc": [
-  "We reset the limits. Clears every enemy on screen. Bosses only flinch."
+  "We reset the limits. Clears every enemy around you. Bosses only flinch."
  ],
  "content.weapon.reset-button.name": [
   "Reset Button"
@@ -3374,6 +3635,15 @@
  ],
  "content.weapon.spud-grid.name": [
   "Spud Grid"
+ ],
+ "content.weapon.spud-kebab.desc": [
+  "Tibo flings a fan of skewers that links up to 8 pests for 4 s. When another weapon hits a linked pest, 35% of the hit echoes to the other linked pests."
+ ],
+ "content.weapon.spud-kebab.name": [
+  "Spud Kebab"
+ ],
+ "content.weapon.spud-kebab.where": [
+  "A level-up card."
  ],
  "content.weapon.spud-lob.desc": [
   "Lobs heavy potatoes high. They crash down through crowds."
