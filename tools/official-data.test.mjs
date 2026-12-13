@@ -393,6 +393,57 @@ test('gear hints export only as source-matched localization without promoting ge
   }
 });
 
+test('item and dog hints and text-only IDs stay source-bound without catalog promotion', async () => {
+  for (const [type, kind] of [['item', 'items'], ['dog', 'dogs']]) {
+    const f = fixture();
+    const extra = { name: 'Kindling Spud', desc: 'Up to +{max}%.', where: 'A Potato Crate.' };
+    f.rewrite('text/en.json', (doc) => { doc.texts[type]['text-only'] = extra; return doc; });
+    f.rewrite('text/fr.json', (doc) => { doc.texts[type] = { 'text-only': { where: 'Une caisse.' } }; return doc; });
+    for (const [field, value] of Object.entries(extra)) f.dumped.content[`content.${type}.text-only.${field}`] = field === 'desc' ? ['Up to +', ['max'], '%.'] : [value];
+    const official = await fetchOfficialData(COMMIT, f);
+    assert.deepEqual(applyOfficialData(f.dumped, official), f.dumped);
+    assert.deepEqual(localizedTextExport(official, f.dumped).text.en[type]['text-only'], extra);
+    assert.equal(official.catalogs[kind].entries['text-only'], undefined);
+    const dumped = structuredClone(f.dumped);
+    dumped.content[`content.${type}.text-only.where`] = ['Wrong'];
+    assert.throws(() => applyOfficialData(dumped, official), /English mismatch/);
+    for (const mutate of [(doc) => { delete doc.texts[type].sample; }, (doc) => { doc.texts[type].sample.where = 45; }]) {
+      const g = fixture();
+      g.rewrite('text/en.json', (doc) => { mutate(doc); return doc; });
+      await assert.rejects(fetchOfficialData(COMMIT, g), /official data:/);
+    }
+  }
+});
+
+test('boss trophy names export only as source-matched localization without catalog promotion', async () => {
+  const f = fixture();
+  f.rewrite('text/en.json', (doc) => { doc.texts.trophy = { 'fryer-king': { name: 'Oil Rain' } }; return doc; });
+  f.rewrite('text/fr.json', (doc) => { doc.texts.trophy = { 'fryer-king': { name: "Pluie d'huile" } }; return doc; });
+  f.dumped.content['content.trophy.fryer-king.name'] = ['Oil Rain'];
+  const official = await fetchOfficialData(COMMIT, f);
+  assert.deepEqual(applyOfficialData(f.dumped, official), f.dumped);
+  const exported = localizedTextExport(official, f.dumped);
+  assert.deepEqual(exported.text.en.trophy['fryer-king'], { name: 'Oil Rain' });
+  assert.deepEqual(exported.text.fr.trophy['fryer-king'], { name: "Pluie d'huile" });
+  assert.deepEqual(Object.keys(official.catalogs).sort(), Object.keys(TYPES).sort());
+  for (const value of [undefined, ['Wrong']]) {
+    const dumped = structuredClone(f.dumped);
+    if (value === undefined) delete dumped.content['content.trophy.fryer-king.name'];
+    else dumped.content['content.trophy.fryer-king.name'] = value;
+    assert.throws(() => applyOfficialData(dumped, official), /unmapped English|English mismatch/);
+  }
+  for (const [path, trophy] of [
+    ['text/en.json', { 'fryer-king': { name: 'Oil Rain', desc: 'Unknown field' } }],
+    ['text/en.json', { 'fryer-king': { name: 45 } }],
+    ['text/fr.json', { unknown: { name: 'Unknown English ID' } }],
+  ]) {
+    const g = fixture();
+    g.rewrite('text/en.json', (doc) => { doc.texts.trophy = { 'fryer-king': { name: 'Oil Rain' } }; return doc; });
+    g.rewrite(path, (doc) => { doc.texts.trophy = trophy; return doc; });
+    await assert.rejects(fetchOfficialData(COMMIT, g), /official data:/);
+  }
+});
+
 test('required catalog or locale HTTP403 fails rather than falling back', async () => {
   for (const path of ['weapons.json', 'text/fr.json']) {
     const f = fixture(); f.forbidden = path;

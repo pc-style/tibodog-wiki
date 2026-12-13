@@ -21,8 +21,10 @@ const TEXT_FIELDS = {
   poi: ['name', 'desc'], botHelp: ['name', 'desc'], rarity: ['name'],
   shrine: ['label'], dailyWeather: ['name', 'desc'], gear: ['name', 'desc', 'where'],
   gearSet: ['name'], varietyPlace: ['name', 'desc', 'where'], setRule: ['label', 'desc'],
-  rune: ['name', 'desc'], affix: ['name', 'desc', 'where'],
+  rune: ['name', 'desc'], affix: ['name', 'desc', 'where'], trophy: ['name'],
 };
+// Localization for these types may carry a `where` hint and may precede catalog registration.
+const SOURCE_BOUND = ['weapon', 'enemy', 'item', 'dog'];
 const fail = (message) => { throw new Error(`official data: ${message}`); };
 const object = (v) => v !== null && typeof v === 'object' && !Array.isArray(v);
 const requireObject = (v, label) => { if (!object(v)) fail(`${label}: expected object`); };
@@ -126,7 +128,7 @@ function validateData(catalogs, text, locales) {
         // Acquisition hints belong to localization, never the playable catalog.
         // Rune cards may carry per-weapon wording: the game shows `fitted` when the
         // rune's effects fit the weapon's behavior, `fallback` otherwise, else `desc`.
-        const optional = type === 'weapon' || type === 'enemy' ? ['where'] : type === 'rune' ? ['fitted', 'fallback'] : [];
+        const optional = SOURCE_BOUND.includes(type) ? ['where'] : type === 'rune' ? ['fitted', 'fallback'] : [];
         keys(fields, [...TEXT_FIELDS[type], ...optional], `text/${tag}/${type}/${id}`);
         if (!Object.keys(fields).length || Object.values(fields).some((v) => typeof v !== 'string')) fail(`text/${tag}/${type}/${id}: invalid fields`);
         if (tag === 'en' && type === 'rune' && TEXT_FIELDS.rune.some((field) => typeof fields[field] !== 'string')) fail(`text/en/rune/${id}: missing name or desc`);
@@ -139,9 +141,9 @@ function validateData(catalogs, text, locales) {
   for (const [kind, [type]] of Object.entries(TYPES)) {
     const entries = catalogs[kind].entries;
     const english = text.en.texts[type] ?? {};
-    // Weapon and enemy localization may precede registration. Missing registered
-    // English still fails; extra strings must pass compiled-source equality on apply/export.
-    if (type === 'weapon' || type === 'enemy' ? Object.keys(entries).some((id) => !Object.hasOwn(english, id))
+    // Missing registered English still fails; extra strings must pass
+    // compiled-source equality on apply/export.
+    if (SOURCE_BOUND.includes(type) ? Object.keys(entries).some((id) => !Object.hasOwn(english, id))
       : !isDeepStrictEqual(Object.keys(entries).sort(), Object.keys(english).sort())) fail(`${kind}: English IDs differ`);
     for (const [id, entry] of Object.entries(entries)) {
       const fields = text.en.texts[type][id];
