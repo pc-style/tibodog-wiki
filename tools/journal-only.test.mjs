@@ -93,11 +93,12 @@ test('local CLI prepares unchanged-note graduation without approval or publishin
     // Exercise the owning import CLI, with only browser/network/build boundaries
     // isolated. General extraction must not run for the accepted graduation.
     for (const scenario of ['accepted', 'gate-failed', 'dirty-source', 'browser-failed', 'api-failed',
-      'archive-recovered', 'archive-gate-failed', 'archive-timeout', 'archive-deadline', 'archive-superseded', 'archive-late-superseded', 'archive-unparseable', 'archive-http-error',
+      'archive-recovered', 'archive-large', 'archive-gate-failed', 'archive-timeout', 'archive-deadline', 'archive-superseded', 'archive-late-superseded', 'archive-unparseable', 'archive-http-error',
       'archive-corrupt', 'archive-browser-failed', 'archive-api-failed', 'archive-old-missing', 'text-changed']) {
       const checkout = join(f.root, scenario);
       execFileSync('git', ['clone', '--quiet', '--local', target, checkout]);
-      mkdirSync(join(checkout, 'tools'));
+      mkdirSync(join(checkout, 'tools/detector'), { recursive: true });
+      copyFileSync(new URL('./detector/worker.mjs', import.meta.url), join(checkout, 'tools/detector/worker.mjs'));
       symlinkSync(new URL('../node_modules', import.meta.url), join(checkout, 'node_modules'), 'dir');
       // Real automatic worktrees link the host cache. The repository's ignore
       // contract must cover that symlink without hiding unrelated authored work.
@@ -119,7 +120,7 @@ test('local CLI prepares unchanged-note graduation without approval or publishin
         console.log('shadow evidence: '+out);process.exit(failed?1:0);
       ` : `console.log('shadow evidence: ${join(f.root, 'evidence')}');process.exit(${scenario === 'browser-failed' ? 1 : 0});`;
       writeFileSync(join(checkout, 'tools/shadow-update.mjs'), `if(process.argv[1]?.endsWith('/shadow-update.mjs')){${observation}}\n` + shadow);
-      writeFileSync(join(checkout, 'tools/fetch-build.mjs'), `export const ASSET=/[A-Za-z0-9_.-]+-[A-Za-z0-9_-]{8}\\.(?:js|css|png)/g;export const ARCHIVE='https://archive.invalid/';export async function mirror(site,main){return {main:main??'main-newbuild.js',chunks:{boot:'boot-fixture1.js',sim:'sim-fixture1.js','i18n-en-content':'i18n-en-content-fixture1.js','death-flow':'main-newbuild.js'},dir:main?${JSON.stringify(join(f.beforeRoot, 'assets'))}:${JSON.stringify(join(f.afterRoot, 'assets'))}}}`);
+      writeFileSync(join(checkout, 'tools/fetch-build.mjs'), `export const ASSET=/[A-Za-z0-9_.-]+-[A-Za-z0-9_-]{8}\\.(?:js|css|png)/g;export const ARCHIVE='https://archive.invalid/';export async function mirror(site,main){return {files:Array.from({length:${scenario === 'archive-large' ? 400 : 1}},(_,i)=>'file-'+i),main:main??'main-newbuild.js',chunks:{boot:'boot-fixture1.js',sim:'sim-fixture1.js','i18n-en-content':'i18n-en-content-fixture1.js','death-flow':'main-newbuild.js'},dir:main?${JSON.stringify(join(f.beforeRoot, 'assets'))}:${JSON.stringify(join(f.afterRoot, 'assets'))}}}`);
       writeFileSync(join(checkout, 'tools/dump-build.mjs'), 'console.error("semantic-review-fallback");process.exit(31)');
       writeFileSync(join(checkout, 'build.mjs'), 'console.log("build passed")');
       const gateFailed = ['gate-failed', 'archive-gate-failed'].includes(scenario);
@@ -130,14 +131,17 @@ test('local CLI prepares unchanged-note graduation without approval or publishin
       if (recovery) writeFileSync(requestFile, requestSource + `
         const fs=await import('node:fs'),original=globalThis.fetch,timer=globalThis.setTimeout;
         const {performance}=await import('node:perf_hooks'),clock=performance.now.bind(performance);
+        // Realistic clocks advance by each wait and 300 ms per request, as in production.
+        const realistic=${JSON.stringify(['archive-timeout', 'archive-large'].includes(scenario))};
         let offset=0;
-        if(${JSON.stringify(scenario === 'archive-deadline')})performance.now=()=>clock()+offset;
-        globalThis.setTimeout=(fn,delay,...args)=>timer(()=>{if(${JSON.stringify(scenario === 'archive-deadline')})offset+=180001;fn(...args);},delay===15000?0:delay);
+        if(${JSON.stringify(scenario === 'archive-deadline')}||realistic)performance.now=()=>clock()+offset;
+        globalThis.setTimeout=(fn,delay,...args)=>timer(()=>{if(${JSON.stringify(scenario === 'archive-deadline')})offset+=3600000;else if(realistic)offset+=delay;fn(...args);},delay===15000||(realistic&&delay<=15000)?0:delay);
         let polls=0;
         globalThis.fetch=async(url)=>{
+          if(realistic&&(String(url)==='https://tibo.dog/'||String(url).startsWith('https://archive.invalid/')))offset+=300;
           if(${JSON.stringify(scenario === 'archive-unparseable')}&&String(url)==='https://tibo.dog/')return new Response('Unknown entry shape');
           if(String(url)==='https://tibo.dog/')return new Response('<script src="/assets/'+(${JSON.stringify(scenario === 'archive-superseded')}||(${JSON.stringify(scenario === 'archive-late-superseded')}&&fs.readdirSync(${JSON.stringify(attempts)}).length>1)?'main-later222.js':'main-newbuild.js')+'"></script>');
-          if(String(url)==='https://archive.invalid/main-newbuild.js/manifest.json')return new Response('',{status:${JSON.stringify(scenario === 'archive-http-error')}?503:(${JSON.stringify(scenario === 'archive-timeout')}||polls++===0)?404:200});
+          if(String(url)==='https://archive.invalid/main-newbuild.js/manifest.json')return new Response('',{status:${JSON.stringify(scenario === 'archive-http-error')}?503:(${JSON.stringify(scenario === 'archive-timeout')}||polls++<${scenario === 'archive-large' ? 30 : 1})?404:200});
           if(${JSON.stringify(scenario === 'archive-api-failed')}&&String(url).includes('/data/v1/'))return new Response('',{status:403});
           return original(url);
         };`);
@@ -147,7 +151,7 @@ test('local CLI prepares unchanged-note graduation without approval or publishin
       if (scenario === 'dirty-source') writeFileSync(join(checkout, 'draft.md'), 'Untracked authored work must block preparation.');
       const imported = spawnSync(process.execPath, ['tools/update.mjs', '--apply', '--auto'], { cwd: checkout, encoding: 'utf8', env: { ...process.env, NODE_OPTIONS: `--import=${requestFile}`, TIBO_MEASUREMENTS_DIR: join(f.root, `measure-${scenario}`) } });
       const history = JSON.parse(readFileSync(join(checkout, 'data/builds.json')));
-      if (scenario === 'accepted' || gateFailed || scenario === 'archive-recovered') {
+      if (scenario === 'accepted' || gateFailed || ['archive-recovered', 'archive-large'].includes(scenario)) {
         assert.equal(imported.status, 0, imported.stderr);
         assert.match(imported.stdout, new RegExp(`status: ${gateFailed ? 'needs-review' : 'journal-only'}\\n$`));
         assert.deepEqual(history.slice(0, -1), f.history);
@@ -166,19 +170,22 @@ test('local CLI prepares unchanged-note graduation without approval or publishin
         assert.doesNotMatch(imported.stdout, /status: journal-only/);
       }
       const measured = JSON.parse(readFileSync(join(f.root, `measure-${scenario}`, 'report.json'))).records.find((r) => r.lane === 'import');
-      assert.equal(measured.status, ['accepted', 'archive-recovered'].includes(scenario) ? 'journal-only' : gateFailed || scenario === 'dirty-source' ? 'needs-review' : 'failed');
-      if (['accepted', 'archive-recovered'].includes(scenario)) assert.equal(measured.journalFastPath.status, 'journal-only');
+      assert.equal(measured.status, ['accepted', 'archive-recovered', 'archive-large'].includes(scenario) ? 'journal-only' : gateFailed || scenario === 'dirty-source' ? 'needs-review' : 'failed');
+      if (['accepted', 'archive-recovered', 'archive-large'].includes(scenario)) assert.equal(measured.journalFastPath.status, 'journal-only');
       if (recovery) {
-        assert.equal(measured.journalAttempts.length, ['archive-recovered', 'archive-gate-failed', 'archive-corrupt', 'archive-browser-failed', 'archive-api-failed', 'archive-late-superseded'].includes(scenario) ? 2 : 1);
+        assert.equal(measured.journalAttempts.length, ['archive-recovered', 'archive-large', 'archive-gate-failed', 'archive-corrupt', 'archive-browser-failed', 'archive-api-failed', 'archive-late-superseded'].includes(scenario) ? 2 : 1);
         const first = JSON.parse(readFileSync(join(attempts, '0/receipt.json')));
         assert.equal(first.status, 'failed', 'Recovery must not overwrite the original failure');
         if (scenario === 'archive-old-missing') assert.equal(measured.archiveRecovery, undefined);
         else {
           const observed = measured.archiveRecovery;
           assert.equal(observed.target, 'main-newbuild.js');
-          assert.equal(observed.status, ['archive-recovered', 'archive-gate-failed', 'archive-api-failed'].includes(scenario) ? 'complete'
+          assert.equal(observed.status, ['archive-recovered', 'archive-large', 'archive-gate-failed', 'archive-api-failed'].includes(scenario) ? 'complete'
             : scenario === 'archive-timeout' ? 'exhausted' : scenario.includes('superseded') || scenario === 'archive-unparseable' ? 'superseded' : 'failed');
+          // Waits plus request time exceed 12 x 15 s; an unready archive is still exhausted, not expired.
           if (scenario === 'archive-timeout') assert.equal(observed.observations.filter((o) => o.surface === 'manifest').length, 12);
+          // 400 files need 12 detector checks; the window must outlast them instead of a fixed 3 minutes.
+          if (scenario === 'archive-large') assert.deepEqual([observed.polls, observed.observations.filter((o) => o.surface === 'manifest').length], [56, 31]);
           if (scenario === 'archive-deadline') assert.equal(observed.observations.filter((o) => o.surface === 'manifest').length, 0);
         }
       }

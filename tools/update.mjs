@@ -21,6 +21,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { performance } from 'node:perf_hooks';
 import { mirror, ARCHIVE } from './fetch-build.mjs';
+import { ARCHIVE_FETCHES } from './detector/worker.mjs';
 import { compareChangelog, extractChangelog } from './dump-changelog.mjs';
 import { sameBuild } from './same-build.mjs';
 import { numericUpdate } from './numeric-update.mjs';
@@ -94,10 +95,18 @@ if (apply) {
   if (!shadow.ok && receipt?.binding.oldMain === build.main && receipt.binding.newMain === live.main &&
       failed?.name === 'provenance:new' && failed.failure?.code === 'ARCHIVE_NOT_READY' &&
       failed.failure.main === live.main && failed.failure.httpStatus === 404) {
-    const recovery = measurement.receipt.archiveRecovery = { target: live.main, status: 'pending', observations: [] };
-    const deadline = performance.now() + 180000;
+    // The detector copies at most ARCHIVE_FETCHES files per one-minute cron check,
+    // so the release's own size bounds its crawl. Poll every 15 s for that many
+    // checks plus two (index and cron jitter). The deadline allows 5 s of requests
+    // per poll: a still-crawling archive ends exhausted, a stalled request expires.
+    const polls = Math.max(12, 4 * (Math.ceil(live.files.length / ARCHIVE_FETCHES) + 2));
+    const recovery = measurement.receipt.archiveRecovery = { target: live.main, status: 'pending', polls, observations: [] };
+    const deadline = performance.now() + polls * 20000;
+    let ready = false;
     const get = async (url, stage) => measurement.async(stage, async () => {
-      const remaining = deadline - performance.now();
+      // Once the manifest exists, the proof's duration is not archive waiting;
+      // later supersession checks keep only their own request timeout.
+      const remaining = ready ? 20000 : deadline - performance.now();
       if (remaining <= 0) throw new Error(`Archive readiness deadline expired: ${live.main}`);
       return fetch(url, { headers: { 'cache-control': 'no-cache' }, signal: AbortSignal.timeout(Math.max(1, Math.floor(Math.min(20000, remaining)))) });
     });
@@ -117,7 +126,7 @@ if (apply) {
     try {
       await measurement.async('archive-recovery', async () => {
         await fresh();
-        for (let attempt = 0; attempt < 12 && performance.now() < deadline; attempt++) {
+        for (let attempt = 0; attempt < polls && performance.now() < deadline; attempt++) {
           await measurement.async('archive-recovery:wait', () => new Promise((resolve) => setTimeout(resolve, Math.min(15000, Math.max(0, deadline - performance.now())))));
           await fresh();
           const response = await get(new URL(`${live.main}/manifest.json`, ARCHIVE), 'archive-recovery:manifest');
@@ -128,6 +137,7 @@ if (apply) {
           if (!response.ok) throw new Error(`Archive recovery manifest HTTP ${response.status}`);
           // HTTP availability is not provenance. Rerun the entire proof into a
           // new evidence directory, including all digests/full/panel checks.
+          ready = true;
           await fresh();
           ({ shadow, evidence } = observe());
           if (!shadow.ok) throw new Error(`Archive recovery proof failed; evidence preserved: ${evidence ?? 'unavailable'}`);

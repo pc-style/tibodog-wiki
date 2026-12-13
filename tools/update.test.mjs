@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { mkdtempSync, mkdirSync, copyFileSync, writeFileSync, readFileSync, rmSync, symlinkSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+import { join, dirname } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { extractChangelog, compareChangelog } from './dump-changelog.mjs';
@@ -227,7 +227,10 @@ for (const scenario of [
       copyFileSync(new URL('./update.mjs', import.meta.url), join(root, 'tools', 'update.mjs'));
       copyFileSync(new URL('./dump-changelog.mjs', import.meta.url), join(root, 'tools', 'dump-changelog.mjs'));
       copyFileSync(new URL('./same-build.mjs', import.meta.url), join(root, 'tools', 'same-build.mjs'));
-      for (const file of ['numeric-update.mjs', 'official-data.mjs', 'update-measurements.mjs']) copyFileSync(new URL(file, import.meta.url), join(root, 'tools', file));
+      for (const file of ['numeric-update.mjs', 'official-data.mjs', 'update-measurements.mjs', 'detector/worker.mjs']) {
+        mkdirSync(dirname(join(root, 'tools', file)), { recursive: true });
+        copyFileSync(new URL(file, import.meta.url), join(root, 'tools', file));
+      }
       symlinkSync(new URL('../node_modules', import.meta.url), join(root, 'node_modules'), 'dir');
       writeFileSync(join(cache, 'assets', 'main-current1.js'), '/* original game entry */');
       writeFileSync(join(cache, 'assets', 'changelog-panel-fixture1.js'), journalSource);
