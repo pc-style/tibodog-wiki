@@ -3024,5 +3024,16 @@
   "updated": "2026-12-13T17:54:26Z",
   "changes": "Weapons that fit an active gear set now get x1.15 weight on level-up cards, and graphics that stop while the game loads now reload on lighter settings. Eight new journal notes; 141 older notes get their dates.",
   "evidence": "Journal: 8 notes added to next; all 141 old next notes graduate unchanged (57 to 2026-12-08/8a2e712, 84 to 2026-12-12/f5c054a), publication times kept in journal-audit; shadow full/panel browser passed (.cache/shadow/2026-12-13T17-43-09-388Z-1d36856e, 555 records). Source: 3 sim hunks add qm(): outside Story, weapon offers x setWeaponLean 1.15 when a worn set (2+ pieces) shares the weapon tag, a dash weapon meets a dash-changing set (Mech Pilot, Sand Chronomancer), or Convergence lacks that class; applied after unseen lean, also to the content weapon swap. Boot: stopped() raises the saved graphics step and no-webgl2-screen reloads after 250 ms before play; objective bar lifts over lower panels/banners; analytics playAt and update reload refactors. Art/layout notes drawing only. 26 quotes re-cited (minifier renames, unique context). Read from source, not played. Session e165f870."
+ },
+ {
+  "seen": "2026-12-14",
+  "main": "main-1D6IwS6S.js",
+  "boot": "boot-11fP5doJ.js",
+  "sim": "sim-1CkfI5DK.js",
+  "commit": "19cdffcecdcb",
+  "status": "reviewed",
+  "updated": "2026-12-14T08:56:40Z",
+  "changes": "Three new legendaries drop in Open World and Dailies: Churner's Clogs (butter hot spot, ×1.65 weapon damage), Skim-Oil Boots (dashing through pests trims cooldowns) and Blue-Ribbon Breeches (summons merge into one giant). Four new journal notes; eight get dates.",
+  "evidence": "Source: sim adds churners-clogs/skim-oil-boots/blue-ribbon-breeches in drop pool 2 (Short-Order Whites pool 1) with hotSpot (10 s/7 s, r32, 50-90 units, weapon damage x1.65), skimCooldown (0.4 s per pest per dash, 4 s cap, longest-cooldown weapon, Reset Button 15 s floor kept and fire-guarded) and giantSummons (n extra copies: damage x(1+n), rate x(1+0.25 min(n,7)), +n pierce, area x min(2,1+0.25n), amount 1; one live turret per weapon; sprout squads store timed copies; Mortar burst excludes giant growth). Legendary state exists only with one of these worn and content on, so summons are unchanged otherwise. Render gains ringless flag (calm-burst-rings); hitbox outline table moved to new hitbox chunk unchanged. Journal: 4 notes added to next, 8 graduate unchanged to 2026-12-13/5b84a31 (times in journal-audit); live full/panel 559 records matched (shadow 2026-12-14T08-42-12-124Z-53ef7601). 20 quotes re-cited (renames by unique context; turret/sprout quotes to new code). Read from source, not played. Session a944a6c7."
  }
 ]

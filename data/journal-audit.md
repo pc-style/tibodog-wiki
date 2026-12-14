@@ -1790,3 +1790,31 @@ Original publication times of the graduated notes (UTC):
 - calmer-weapon-effects (JU_LYA): 2026-12-12 17:43 → 2026-12-12/f5c054a
 
 Reproducible evidence: shadow `2026-12-13T17-43-09-388Z-1d36856e`, worker session `e165f870-03fb-4521-8677-0f23831d3965`.
+
+## Build 277: four new notes, and eight next notes get dates
+
+`main-1D5GzGWB.js` → `main-1D6IwS6S.js` (game commit `19cdffcecdcb`) adds four notes to the current undated **next** group: `three-legendaries` (WnSZ8y, item, published `2026-11-25T21:20`), `evolution-crest-icon` (cfgg6l, fix, `2026-12-12T15:26`), `calm-potato-landings` (rVVNMq, art, `2026-12-13T07:12`) and `calm-burst-rings` (NFVWqi, art, `2026-12-13T15:28`). The `three-legendaries` publication time predates its pieces: none of Churner's Clogs, Skim-Oil Boots or Blue-Ribbon Breeches is in any build 276 asset, and all three first appear in build 277.
+
+The eight notes that were in **next** move, with unchanged id, kind and wording, into a new dated group **2026-12-13 / 5b84a31**. No note was removed or reworded. The official group date is not when a mechanic first appeared; source introduction stays in the earlier build entries.
+
+Matching source changes: `sim` adds the three legendary pieces in drop pool 2 and their powers (`hotSpot`, `skimCooldown`, `giantSummons`) behind `three-legendaries`. The render state gains a per-effect `ringless` flag for `calm-burst-rings`. The other notes change presentation only.
+
+The importer collected the live full journal and every expanded panel date in display order: 559 notes, 27 dates, 191 codes, with full-page and panel records matching.
+
+- Old journal: https://tibo.dog/assets/changelog-panel-1BOztY_Z.js — SHA-256 `c9c8c79f5ac56314ec3683f2ea768647035a7c125ba799feab1816f37997a709`.
+- Current journal: https://tibo.dog/assets/changelog-panel-1AE2_4w-.js — SHA-256 `06bd759c4c5e1a4c4299150d653ec3cd032283eef7e8b641e3dd0568147c53d5`.
+- Current archive manifest: https://tibodog-game-detector.pcstyle.workers.dev/archive/main-1D6IwS6S.js/manifest.json — SHA-256 `7f5944b71b261da4c73224130905400d7a3a8f7206415e77d337ccec103b6e62`; archived at `2026-12-14T08:33:19.898Z`.
+- Full live journal captured `2026-12-14T08:42:18.774Z`, HTML SHA-256 `5b857d360a0d74c587002fe56afbac008dc96dfea066708d06cf4c716224e44f`.
+
+Original publication times of the graduated notes (UTC):
+
+- stand-mixer-softer-slam (Dy0xlv): 2026-12-12 10:43 → 2026-12-13/5b84a31
+- reach-marks (2YYQtZ): 2026-12-12 18:56 → 2026-12-13/5b84a31
+- calm-potato-drops (j1fIrV): 2026-12-12 22:15 → 2026-12-13/5b84a31
+- objective-bar-clear-of-tibo (QDRvhe): 2026-12-12 22:48 → 2026-12-13/5b84a31
+- set-weapons-show-up-more (67jmgG): 2026-12-12 23:28 → 2026-12-13/5b84a31
+- shots-over-chest-light (YzQgzA): 2026-12-13 01:03 → 2026-12-13/5b84a31
+- story-end-fits-the-frame (9XkbJU): 2026-12-13 01:44 → 2026-12-13/5b84a31
+- graphics-stop-restarts-lighter (OO01Wk): 2026-12-13 09:41 → 2026-12-13/5b84a31
+
+Reproducible evidence: shadow `2026-12-14T08-42-12-124Z-53ef7601`, worker session `a944a6c7-cd01-4326-b53e-0ec852ee88a8`, event `89c0197f-f788-43be-98d4-d473a0ceb993`.

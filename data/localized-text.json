@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "game": {
-  "version": "5b84a31",
-  "commit": "5b84a318905f72f6699a84b17116814dfe181fdf"
+  "version": "19cdffc",
+  "commit": "19cdffcecdcbad01f828a0d04a6ff964cb28b3a2"
  },
- "simVersion": "6e790525b1fff6b3",
+ "simVersion": "14e4574312aeb958",
  "locales": [
   {
    "tag": "en",
@@ -2518,6 +2518,16 @@
     "wyrm-hoarder-legs": {
      "name": "Wyrm Tassets"
     },
+    "blue-ribbon-breeches": {
+     "name": "Blue-Ribbon Breeches",
+     "desc": "Each summon weapon merges its extra copies into a giant. For every copy it replaces, the giant hits as hard as that copy, attacks 25% faster (up to 7 copies), pierces one more pest and grows 25%, up to twice its size. A new golem, decoy or husk can arrive while the last one still stands.",
+     "where": "In gear drops from Open World runs and Dailies, in the legs slot."
+    },
+    "churners-clogs": {
+     "name": "Churner's Clogs",
+     "desc": "After a kill, a hot spot of churned butter blooms near Tibo every 10 seconds and lasts 7 seconds. While he stands in it, his weapons deal 65% more damage.",
+     "where": "In gear drops from Open World runs and Dailies, in the boots slot."
+    },
     "hoarfrost-mantle": {
      "name": "Hoarfrost Mantle",
      "desc": "Each Flash Freeze hit rimes its target and nearby pests while the frost lasts. Rimed foes take 25% more damage from every weapon.",
@@ -2527,6 +2537,11 @@
      "name": "Short-Order Whites",
      "desc": "Your 4 nearest Fry Cook Sentry turrets fire a copy of each shot from most of your shot weapons at the pest nearest them, for 50% damage.",
      "where": "In gear drops from Open World runs and Dailies, in the chest slot."
+    },
+    "skim-oil-boots": {
+     "name": "Skim-Oil Boots",
+     "desc": "Each pest Tibo dashes through takes 0.4 seconds off the weapon with the longest cooldown left, up to 4 seconds a dash. Reset Button still waits at least 15 seconds between uses.",
+     "where": "In gear drops from Open World runs and Dailies, in the boots slot."
     }
    },
    "gearSet": {
@@ -5115,6 +5130,16 @@
     "wyrm-hoarder-legs": {
      "name": "龙鳞腿甲"
     },
+    "blue-ribbon-breeches": {
+     "name": "蓝绶带马裤",
+     "desc": "每种召唤武器都会把多余的份数合并成一个巨人。每顶替一份，巨人就叠加那一份的打击威力，攻击速度提高25%（最多7份），多穿透一只害虫，体型增大25%，最大为原来的两倍。即使上一个还没倒下，也能出现新的魔像、诱饵或空壳。",
+     "where": "开放世界和每日掉落的装备中，裤子栏位。"
+    },
+    "churners-clogs": {
+     "name": "搅黄油木屐",
+     "desc": "击杀后，每10秒会在Tibo附近绽出一片现搅黄油热区，持续7秒。他站在其中时，武器伤害提高65%。",
+     "where": "开放世界和每日掉落的装备中，鞋子栏位。"
+    },
     "hoarfrost-mantle": {
      "name": "霜华斗篷",
      "desc": "急冻每次命中，都会在寒气持续时让目标和附近害虫结霜。结霜的敌人受到所有武器的伤害增加25%。",
@@ -5124,6 +5149,11 @@
      "name": "快餐厨师白袍",
      "desc": "离你最近的4座薯条哨塔会复制你大多数射击武器的每次射击，射向离各自最近的害虫，造成50%伤害。",
      "where": "开放世界和每日掉落的装备中，上衣栏位。"
+    },
+    "skim-oil-boots": {
+     "name": "滑油靴",
+     "desc": "Tibo冲刺穿过的每只害虫，都会让剩余冷却最长的武器减少0.4秒冷却，每次冲刺最多4秒。Reset按钮两次使用之间仍至少间隔15秒。",
+     "where": "开放世界和每日掉落的装备中，鞋子栏位。"
     }
    },
    "gearSet": {
@@ -7712,6 +7742,16 @@
     "wyrm-hoarder-legs": {
      "name": "龍鱗腿甲"
     },
+    "blue-ribbon-breeches": {
+     "name": "藍綬帶馬褲",
+     "desc": "每種召喚武器都會把多餘的份數合併成一個巨人。每取代一份，巨人就疊加那一份的打擊威力，攻擊速度提高25%（最多7份），多穿透一隻害蟲，體型增大25%，最大為原本的兩倍。就算上一個還沒倒下，也能出現新的巨像、誘餌或空殼。",
+     "where": "開放世界和每日掉落的裝備中，褲子欄位。"
+    },
+    "churners-clogs": {
+     "name": "攪奶油木屐",
+     "desc": "擊殺後，每10秒會在Tibo附近綻出一片現攪奶油熱區，持續7秒。他站在其中時，武器傷害提高65%。",
+     "where": "開放世界和每日掉落的裝備中，鞋子欄位。"
+    },
     "hoarfrost-mantle": {
      "name": "霜華斗篷",
      "desc": "急凍每次命中，都會在寒氣持續時讓目標和附近害蟲結霜。結霜的敵人受到所有武器的傷害增加25%。",
@@ -7721,6 +7761,11 @@
      "name": "快餐廚師白袍",
      "desc": "離你最近的4座薯條哨塔會複製你大多數射擊武器的每次射擊，射向離各自最近的害蟲，造成50%傷害。",
      "where": "開放世界和每日掉落的裝備中，上衣欄位。"
+    },
+    "skim-oil-boots": {
+     "name": "滑油靴",
+     "desc": "Tibo衝刺穿過的每隻害蟲，都會讓剩餘冷卻最長的武器減少0.4秒冷卻，每次衝刺最多4秒。Reset按鈕兩次使用之間仍至少間隔15秒。",
+     "where": "開放世界和每日掉落的裝備中，鞋子欄位。"
     }
    },
    "gearSet": {
@@ -10309,6 +10354,16 @@
     "wyrm-hoarder-legs": {
      "name": "竜の草摺"
     },
+    "blue-ribbon-breeches": {
+     "name": "青リボンの半ズボン",
+     "desc": "召喚武器はそれぞれ、余分なコピーを1体の巨人にまとめる。巨人は置き換えたコピー1つごとに、そのコピーの打撃の威力が上乗せされ、攻撃速度が25%上がり（7コピーまで）、貫通する害虫が1体増え、体が25%大きくなる（最大2倍）。前のものがまだ立っていても、新しいゴーレム、おとり、抜け殻は出現できる。",
+     "where": "オープンワールドとデイリーの装備ドロップで、脚の枠。"
+    },
+    "churners-clogs": {
+     "name": "バター職人の木靴",
+     "desc": "倒したあと、10秒ごとにTiboの近くに練りバターのホットスポットが咲き、7秒残る。Tiboがその中に立っている間、武器のダメージが65%上がる。",
+     "where": "オープンワールドとデイリーの装備ドロップで、足の枠。"
+    },
     "hoarfrost-mantle": {
      "name": "霜の外套",
      "desc": "瞬間冷凍が当たるたび、冷気が続く間、標的と周りの害虫に霜が降りる。霜の降りた敵は、全武器から受けるダメージが25%増える。",
@@ -10318,6 +10373,11 @@
      "name": "早出しコックコート",
      "desc": "近い順に4基のフライ番兵が、ほとんどの射撃武器の弾を毎回コピーし、それぞれの一番近い害虫に撃つ。ダメージは50%。",
      "where": "オープンワールドとデイリーの装備ドロップで、胴の枠。"
+    },
+    "skim-oil-boots": {
+     "name": "滑り油のブーツ",
+     "desc": "Tiboがダッシュで通り抜けた害虫1匹ごとに、残りクールダウンが最も長い武器のクールダウンを0.4秒縮める。1回のダッシュで最大4秒。Reset Buttonは使用の間に最低15秒は待つ。",
+     "where": "オープンワールドとデイリーの装備ドロップで、足の枠。"
     }
    },
    "gearSet": {
@@ -12906,6 +12966,16 @@
     "wyrm-hoarder-legs": {
      "name": "용의 허벅지 갑옷"
     },
+    "blue-ribbon-breeches": {
+     "name": "파란 리본 반바지",
+     "desc": "소환 무기마다 추가 복사본을 거인 하나로 합칩니다. 거인은 대신하는 복사본마다 그 복사본의 타격 위력을 그대로 더하고, 공격 속도가 25% 빨라지며(복사본 7개까지), 해충을 하나 더 관통하고, 크기가 25% 커집니다(최대 2배). 이전 것이 아직 서 있어도 새 골렘, 미끼, 허물이 나타날 수 있습니다.",
+     "where": "오픈 월드와 일일에서 떨어지는 장비로, 하의 슬롯입니다."
+    },
+    "churners-clogs": {
+     "name": "버터 장인의 나막신",
+     "desc": "처치 후 10초마다 Tibo 근처에 휘저은 버터 핫스팟이 피어나 7초 동안 유지됩니다. Tibo가 그 안에 서 있는 동안 무기가 피해를 65% 더 줍니다.",
+     "where": "오픈 월드와 일일에서 떨어지는 장비로, 신발 슬롯입니다."
+    },
     "hoarfrost-mantle": {
      "name": "서리 망토",
      "desc": "순간 냉동이 적중할 때마다 냉기가 남아 있는 동안 대상과 주변 해충에 서리가 내립니다. 서리 내린 적은 모든 무기에게서 25% 더 많은 피해를 받습니다.",
@@ -12915,6 +12985,11 @@
      "name": "즉석 요리사 조리복",
      "desc": "가장 가까운 튀김 보초 4개가 사격 무기 대부분의 모든 사격을 복사해 자신에게 가장 가까운 해충에게 50% 피해로 쏩니다.",
      "where": "오픈 월드와 일일에서 떨어지는 장비로, 상의 슬롯입니다."
+    },
+    "skim-oil-boots": {
+     "name": "미끄럼 기름 장화",
+     "desc": "Tibo가 대시로 지나간 해충 하나마다 남은 쿨다운이 가장 긴 무기에서 0.4초를 줄입니다. 대시 한 번에 최대 4초입니다. Reset Button은 여전히 사용 사이에 최소 15초를 기다립니다.",
+     "where": "오픈 월드와 일일에서 떨어지는 장비로, 신발 슬롯입니다."
     }
    },
    "gearSet": {
@@ -15503,6 +15578,16 @@
     "wyrm-hoarder-legs": {
      "name": "Escarcelas de sierpe"
     },
+    "blue-ribbon-breeches": {
+     "name": "Bombachos de cinta azul",
+     "desc": "Cada arma de invocación fusiona sus copias extra en un gigante. Por cada copia que reemplaza, el gigante suma la fuerza de esa copia, ataca un 25% más rápido (hasta 7 copias), atraviesa una plaga más y crece un 25%, hasta el doble de su tamaño. Puede llegar un nuevo gólem, señuelo o cáscara mientras el anterior sigue en pie.",
+     "where": "En el equipamiento que cae en Mundo abierto y en el Diario, en la ranura de piernas."
+    },
+    "churners-clogs": {
+     "name": "Zuecos del mantequero",
+     "desc": "Tras una baja, cada 10 segundos brota cerca de Tibo un punto caliente de mantequilla batida que dura 7 segundos. Mientras está dentro, sus armas hacen un 65 % más de daño.",
+     "where": "En el equipamiento que cae en Mundo abierto y en el Diario, en la ranura de botas."
+    },
     "hoarfrost-mantle": {
      "name": "Manto de escarcha",
      "desc": "Cada golpe de Congelado exprés cubre de escarcha a su objetivo y a las plagas cercanas mientras dura el frío. Los enemigos escarchados reciben un 25 % más de daño de todas las armas.",
@@ -15512,6 +15597,11 @@
      "name": "Chaquetilla de plancha",
      "desc": "Tus 4 Centinelas freidores más cercanos disparan una copia de cada disparo de la mayoría de tus armas de disparo a la plaga más cercana a ellos, con un 50 % del daño.",
      "where": "En el equipamiento que cae en Mundo abierto y en el Diario, en la ranura de pecho."
+    },
+    "skim-oil-boots": {
+     "name": "Botas de aceite resbaladizo",
+     "desc": "Cada plaga que Tibo atraviesa con un impulso quita 0,4 segundos al arma con más recarga pendiente, hasta 4 segundos por impulso. Reset Button sigue esperando al menos 15 segundos entre usos.",
+     "where": "En el equipamiento que cae en Mundo abierto y en el Diario, en la ranura de botas."
     }
    },
    "gearSet": {
@@ -18100,6 +18190,16 @@
     "wyrm-hoarder-legs": {
      "name": "वायर्म के जाँघ-कवच"
     },
+    "blue-ribbon-breeches": {
+     "name": "नीले फ़ीते वाली ब्रीचेज़",
+     "desc": "हर मददगार वाला हथियार अपनी अतिरिक्त कॉपियों को मिलाकर एक महाकाय बनाता है। महाकाय जितनी कॉपियों की जगह लेता है, उनमें से हर एक के लिए उसमें उस कॉपी के वार जितनी ताकत जुड़ती है, वह 25% तेज़ हमला करता है (7 कॉपियों तक), एक और कीट को भेदता है और 25% बड़ा होता है, अपने आकार के दोगुने तक। पिछले वाले के खड़े रहते भी नया गोलेम, चारा या खोल आ सकता है।",
+     "where": "ओपन वर्ल्ड और डेली में गिरने वाले गियर में, टाँगों वाले स्लॉट में।"
+    },
+    "churners-clogs": {
+     "name": "मक्खन मथने वाले की खड़ाऊँ",
+     "desc": "किसी किल के बाद, हर 10 सेकंड में Tibo के पास मथे हुए मक्खन की एक गर्म जगह खिलती है और 7 सेकंड टिकती है। जब तक वह उसमें खड़ा रहता है, उसके हथियार 65% ज़्यादा डैमेज करते हैं।",
+     "where": "ओपन वर्ल्ड और डेली में गिरने वाले गियर में, जूतों वाले स्लॉट में।"
+    },
     "hoarfrost-mantle": {
      "name": "पाले का लबादा",
      "desc": "फटाफट फ्रीज़ का हर वार, जब तक ठंड रहती है, अपने निशाने और पास के कीटों पर पाला जमा देता है। पाले से ढके दुश्मनों को हर हथियार से 25% ज़्यादा डैमेज होता है।",
@@ -18109,6 +18209,11 @@
      "name": "फटाफट रसोइये की सफ़ेद वर्दी",
      "desc": "आपके सबसे पास के 4 फ्राई संतरी आपके ज़्यादातर शॉट हथियारों के हर शॉट की एक नकल अपने सबसे पास के कीट पर 50% डैमेज के साथ दागते हैं।",
      "where": "ओपन वर्ल्ड और डेली में गिरने वाले गियर में, सीने वाले स्लॉट में।"
+    },
+    "skim-oil-boots": {
+     "name": "फिसलन तेल के जूते",
+     "desc": "Tibo जिस कीट के बीच से डैश करता है, हर कीट सबसे ज़्यादा बचे कूलडाउन वाले हथियार से 0.4 सेकंड घटाता है, एक डैश में 4 सेकंड तक। Reset Button फिर भी दो इस्तेमालों के बीच कम से कम 15 सेकंड रुकता है।",
+     "where": "ओपन वर्ल्ड और डेली में गिरने वाले गियर में, जूतों वाले स्लॉट में।"
     }
    },
    "gearSet": {
@@ -20697,6 +20802,16 @@
     "wyrm-hoarder-legs": {
      "name": "Wyrmschurz"
     },
+    "blue-ribbon-breeches": {
+     "name": "Preisband-Kniebundhose",
+     "desc": "Jede Beschwörungswaffe verschmilzt ihre zusätzlichen Exemplare zu einem Riesen. Für jedes ersetzte Exemplar erhält der Riese dessen Schlagkraft, greift 25 % schneller an (bis zu 7 Exemplare), durchschlägt einen Schädling mehr und wächst um 25 %, bis zur doppelten Größe. Ein neuer Golem oder Köder oder eine neue Hülle kann erscheinen, auch wenn der Vorgänger noch steht.",
+     "where": "In Ausrüstungsdrops aus Offene-Welt-Runden und Dailys, im Beine-Platz."
+    },
+    "churners-clogs": {
+     "name": "Butterfass-Klompen",
+     "desc": "Nach einem Kill erblüht alle 10 Sekunden ein heißer Fleck aus geschlagener Butter nahe Tibo und hält 7 Sekunden. Solange er darin steht, machen seine Waffen 65 % mehr Schaden.",
+     "where": "In Ausrüstungsdrops aus Offene-Welt-Runden und Dailys, im Stiefel-Platz."
+    },
     "hoarfrost-mantle": {
      "name": "Raureifmantel",
      "desc": "Jeder Treffer von Schockfrost überzieht sein Ziel und Schädlinge in der Nähe mit Raureif, solange der Frost anhält. Bereifte Gegner nehmen von jeder Waffe 25 % mehr Schaden.",
@@ -20706,6 +20821,11 @@
      "name": "Imbiss-Kochjacke",
      "desc": "Deine 4 nächsten Frittentürme kopieren jeden Schuss der meisten deiner Schusswaffen und feuern ihn mit 50 % Schaden auf den jeweils nächsten Schädling.",
      "where": "In Ausrüstungsdrops aus Offene-Welt-Runden und Dailys, im Brust-Platz."
+    },
+    "skim-oil-boots": {
+     "name": "Gleitölstiefel",
+     "desc": "Jeder Schädling, durch den Tibo spurtet, zieht 0,4 Sekunden von der Waffe mit der längsten verbleibenden Abklingzeit ab, bis zu 4 Sekunden pro Spurt. Der Reset-Knopf wartet weiterhin mindestens 15 Sekunden zwischen zwei Einsätzen.",
+     "where": "In Ausrüstungsdrops aus Offene-Welt-Runden und Dailys, im Stiefel-Platz."
     }
    },
    "gearSet": {
@@ -23294,6 +23414,16 @@
     "wyrm-hoarder-legs": {
      "name": "Tassettes de wyrm"
     },
+    "blue-ribbon-breeches": {
+     "name": "Culotte au ruban bleu",
+     "desc": "Chaque arme d’invocation fusionne ses copies en trop en un géant. Pour chaque copie qu’il remplace, le géant ajoute la force de frappe de celle-ci à la sienne, attaque 25 % plus vite (jusqu’à 7 copies), transperce un nuisible de plus et grandit de 25 %, jusqu’au double de sa taille. Un nouveau golem ou leurre, ou une nouvelle enveloppe, peut arriver alors que le précédent tient encore.",
+     "where": "Dans l’équipement qui tombe en Monde ouvert et en Quotidien, à l’emplacement des jambes."
+    },
+    "churners-clogs": {
+     "name": "Sabots du baratteur",
+     "desc": "Après une élimination, un point chaud de beurre baratté éclot près de Tibo toutes les 10 secondes et dure 7 secondes. Tant qu’il s’y tient, ses armes infligent 65 % de dégâts en plus.",
+     "where": "Dans l’équipement qui tombe en Monde ouvert et en Quotidien, à l’emplacement des bottes."
+    },
     "hoarfrost-mantle": {
      "name": "Manteau de givre",
      "desc": "Chaque coup de Surgélation couvre de givre sa cible et les nuisibles proches tant que le froid dure. Les ennemis givrés subissent 25 % de dégâts en plus de toutes les armes.",
@@ -23303,6 +23433,11 @@
      "name": "Veste de cuistot express",
      "desc": "Tes 4 Sentinelles à frites les plus proches tirent une copie de chaque tir de la plupart de tes armes de tir sur le nuisible le plus proche d’elles, à 50 % des dégâts.",
      "where": "Dans l’équipement qui tombe en Monde ouvert et en Quotidien, à l’emplacement du torse."
+    },
+    "skim-oil-boots": {
+     "name": "Bottes d’huile glissante",
+     "desc": "Chaque nuisible que Tibo traverse d’une ruée retire 0,4 seconde à l’arme qui a le plus de recharge restante, jusqu’à 4 secondes par ruée. Reset Button attend toujours au moins 15 secondes entre deux utilisations.",
+     "where": "Dans l’équipement qui tombe en Monde ouvert et en Quotidien, à l’emplacement des bottes."
     }
    },
    "gearSet": {
@@ -25891,6 +26026,16 @@
     "wyrm-hoarder-legs": {
      "name": "Escarcelas do wyrm"
     },
+    "blue-ribbon-breeches": {
+     "name": "Calções da fita azul",
+     "desc": "Cada arma de invocação funde as cópias extras em um gigante. Para cada cópia que substitui, o gigante ganha a força de golpe dela, ataca 25% mais rápido (até 7 cópias), atravessa mais uma praga e cresce 25%, até o dobro do tamanho. Pode chegar um novo golem, isca ou casca enquanto o anterior ainda está de pé.",
+     "where": "No equipamento que cai no Mundo aberto e no Diário, no espaço das pernas."
+    },
+    "churners-clogs": {
+     "name": "Tamancos do batedor de manteiga",
+     "desc": "Depois de um abate, a cada 10 segundos brota perto de Tibo um ponto quente de manteiga batida que dura 7 segundos. Enquanto ele está dentro, suas armas causam 65% mais dano.",
+     "where": "No equipamento que cai no Mundo aberto e no Diário, no espaço das botas."
+    },
     "hoarfrost-mantle": {
      "name": "Manto de geada",
      "desc": "Cada golpe do Congelamento relâmpago cobre de geada o alvo e as pragas próximas enquanto o frio dura. Inimigos com geada levam 25% a mais de dano de todas as armas.",
@@ -25900,6 +26045,11 @@
      "name": "Dólmã de chapeiro",
      "desc": "Suas 4 Sentinelas chapeiras mais próximas disparam uma cópia de cada tiro da maioria das suas armas de tiro na praga mais próxima delas, com 50% do dano.",
      "where": "No equipamento que cai no Mundo aberto e no Diário, no espaço do peito."
+    },
+    "skim-oil-boots": {
+     "name": "Botas de óleo escorregadio",
+     "desc": "Cada praga que Tibo atravessa com um impulso tira 0,4 segundo da arma com a maior recarga restante, até 4 segundos por impulso. O Botão Reset ainda espera pelo menos 15 segundos entre usos.",
+     "where": "No equipamento que cai no Mundo aberto e no Diário, no espaço das botas."
     }
    },
    "gearSet": {
@@ -28488,6 +28638,16 @@
     "wyrm-hoarder-legs": {
      "name": "Ejder Uyluk Zırhı"
     },
+    "blue-ribbon-breeches": {
+     "name": "Mavi Kurdele Pantolonu",
+     "desc": "Her çağırma silahı fazla kopyalarını tek bir devde birleştirir. Dev, yerini aldığı her kopya için o kopyanın vuruş gücünü kazanır, %25 daha hızlı saldırır (7 kopyaya kadar), bir haşere daha deler ve %25 büyür; boyu en fazla iki katına çıkar. Önceki hâlâ ayaktayken yeni bir golem, yem veya kılıf gelebilir.",
+     "where": "Açık dünyada ve Günlük oyunda düşen teçhizatta, bacak yuvasında."
+    },
+    "churners-clogs": {
+     "name": "Yayıkçı Takunyası",
+     "desc": "Bir öldürmenin ardından Tibo'nun yakınında her 10 saniyede bir, yayık tereyağından sıcak bir nokta açılır ve 7 saniye kalır. Tibo içinde durdukça silahları %65 daha fazla hasar verir.",
+     "where": "Açık dünyada ve Günlük oyunda düşen teçhizatta, bot yuvasında."
+    },
     "hoarfrost-mantle": {
      "name": "Kırağı Pelerini",
      "desc": "Her Şok Dondurma vuruşu, soğuk sürdükçe hedefini ve yakındaki haşereleri kırağıyla kaplar. Kırağılı düşmanlar her silahtan %25 daha fazla hasar alır.",
@@ -28497,6 +28657,11 @@
      "name": "Ayaküstü Aşçı Ceketi",
      "desc": "Sana en yakın 4 Aşçı Nöbetçi, atış silahlarının çoğunun her atışının bir kopyasını kendilerine en yakın haşereye %50 hasarla ateşler.",
      "where": "Açık dünyada ve Günlük oyunda düşen teçhizatta, gövde yuvasında."
+    },
+    "skim-oil-boots": {
+     "name": "Kaygan Yağ Çizmeleri",
+     "desc": "Tibo'nun atılarak içinden geçtiği her haşere, bekleme süresi en çok kalan silahtan 0,4 saniye düşer, atılma başına en çok 4 saniye. Reset Düğmesi yine de iki kullanım arasında en az 15 saniye bekler.",
+     "where": "Açık dünyada ve Günlük oyunda düşen teçhizatta, bot yuvasında."
     }
    },
    "gearSet": {
@@ -31085,6 +31250,16 @@
     "wyrm-hoarder-legs": {
      "name": "Pelindung Paha Wyrm"
     },
+    "blue-ribbon-breeches": {
+     "name": "Celana Pita Biru",
+     "desc": "Setiap senjata panggil menggabungkan salinan tambahannya menjadi satu raksasa. Untuk setiap salinan yang digantikannya, raksasa itu mendapat tambahan kekuatan pukulan salinan tersebut, menyerang 25% lebih cepat (hingga 7 salinan), menembus satu hama lagi, dan membesar 25%, sampai dua kali ukurannya. Golem, umpan, atau kulit baru bisa datang selagi yang sebelumnya masih berdiri.",
+     "where": "Di perlengkapan yang jatuh di Dunia terbuka dan Harian, di slot celana."
+    },
+    "churners-clogs": {
+     "name": "Bakiak Pengaduk Mentega",
+     "desc": "Setelah membunuh, titik panas mentega kocok mekar di dekat Tibo setiap 10 detik dan bertahan 7 detik. Selama ia berdiri di dalamnya, senjatanya memberi damage 65% lebih besar.",
+     "where": "Di perlengkapan yang jatuh di Dunia terbuka dan Harian, di slot sepatu."
+    },
     "hoarfrost-mantle": {
      "name": "Jubah Embun Beku",
      "desc": "Setiap serangan Beku Kilat menyelimuti sasarannya dan hama di dekatnya dengan embun beku selama dinginnya bertahan. Musuh berembun beku menerima 25% damage lebih banyak dari setiap senjata.",
@@ -31094,6 +31269,11 @@
      "name": "Seragam Koki Kilat",
      "desc": "4 Menara Koki Kentang terdekatmu menembakkan salinan setiap tembakan dari sebagian besar senjata tembakmu ke hama terdekat dari mereka, dengan 50% damage.",
      "where": "Di perlengkapan yang jatuh di Dunia terbuka dan Harian, di slot baju."
+    },
+    "skim-oil-boots": {
+     "name": "Sepatu Minyak Licin",
+     "desc": "Setiap hama yang Tibo lewati saat melesat memotong 0,4 detik dari senjata dengan cooldown tersisa terlama, hingga 4 detik per lesat. Tombol Reset tetap menunggu setidaknya 15 detik di antara pemakaian.",
+     "where": "Di perlengkapan yang jatuh di Dunia terbuka dan Harian, di slot sepatu."
     }
    },
    "gearSet": {
@@ -33682,6 +33862,16 @@
     "wyrm-hoarder-legs": {
      "name": "Набедренники змея"
     },
+    "blue-ribbon-breeches": {
+     "name": "Бриджи с синей лентой",
+     "desc": "Каждое оружие призыва объединяет свои лишние копии в великана. За каждую копию, которую он заменяет, великан получает силу её удара, атакует на 25% быстрее (до 7 копий), пробивает на одного вредителя больше и вырастает на 25%, вплоть до двойного размера. Новый голем, приманка или оболочка могут появиться, даже пока предыдущие ещё стоят.",
+     "where": "В снаряжении, которое выпадает в Открытом мире и в Вызове дня, в слоте ног."
+    },
+    "churners-clogs": {
+     "name": "Сабо маслобоя",
+     "desc": "После убийства каждые 10 секунд рядом с Tibo расцветает горячее пятно взбитого масла и держится 7 секунд. Пока он стоит в нём, его оружие наносит на 65% больше урона.",
+     "where": "В снаряжении, которое выпадает в Открытом мире и в Вызове дня, в слоте обуви."
+    },
     "hoarfrost-mantle": {
      "name": "Мантия инея",
      "desc": "Каждый удар Шоковой заморозки покрывает инеем цель и ближайших вредителей, пока держится холод. Покрытые инеем враги получают на 25% больше урона от любого оружия.",
@@ -33691,6 +33881,11 @@
      "name": "Китель повара на раздаче",
      "desc": "4 ближайших к тебе Повара-часовых выпускают копию каждого выстрела большей части твоего стрелкового оружия по ближайшему к ним вредителю, с 50% урона.",
      "where": "В снаряжении, которое выпадает в Открытом мире и в Вызове дня, в слоте торса."
+    },
+    "skim-oil-boots": {
+     "name": "Сапоги скользкого масла",
+     "desc": "Каждый вредитель, сквозь которого Tibo проходит рывком, снимает 0,4 секунды с оружия, у которого осталось больше всего перезарядки, до 4 секунд за рывок. Кнопка Reset по-прежнему ждёт не меньше 15 секунд между использованиями.",
+     "where": "В снаряжении, которое выпадает в Открытом мире и в Вызове дня, в слоте обуви."
     }
    },
    "gearSet": {
@@ -36279,6 +36474,16 @@
     "wyrm-hoarder-legs": {
      "name": "Pelindung Paha Wyrm"
     },
+    "blue-ribbon-breeches": {
+     "name": "Seluar Reben Biru",
+     "desc": "Setiap senjata seru menggabungkan salinan lebihannya menjadi satu gergasi. Bagi setiap salinan yang digantikannya, gergasi itu mendapat tambahan kekuatan pukulan salinan tersebut, menyerang 25% lebih laju (sehingga 7 salinan), menembusi satu lagi perosak dan membesar 25%, sehingga dua kali ganda saiznya. Golem, umpan atau kulit baharu boleh muncul sementara yang sebelumnya masih berdiri.",
+     "where": "Dalam peralatan yang jatuh di Dunia Terbuka dan Harian, di slot seluar."
+    },
+    "churners-clogs": {
+     "name": "Terompah Pengocak Mentega",
+     "desc": "Selepas membunuh, satu tompok panas mentega kocak mekar berhampiran Tibo setiap 10 saat dan kekal 7 saat. Selagi dia berdiri di dalamnya, senjatanya membuat kerosakan 65% lebih banyak.",
+     "where": "Dalam peralatan yang jatuh di Dunia Terbuka dan Harian, di slot kasut."
+    },
     "hoarfrost-mantle": {
      "name": "Jubah Fros",
      "desc": "Setiap pukulan Beku Kilat menyelubungi sasarannya dan perosak berdekatan dengan fros selagi sejuknya kekal. Musuh berfros menerima 25% lebih kerosakan daripada setiap senjata.",
@@ -36288,6 +36493,11 @@
      "name": "Baju Putih Tukang Masak Segera",
      "desc": "4 Pengawal Goreng terdekat menembak salinan setiap tembakan daripada kebanyakan senjata tembakan ke arah perosak terdekat dengan mereka, dengan 50% kerosakan.",
      "where": "Dalam peralatan yang jatuh di Dunia Terbuka dan Harian, di slot baju."
+    },
+    "skim-oil-boots": {
+     "name": "Kasut Minyak Licin",
+     "desc": "Setiap perosak yang ditembusi pecutan Tibo memotong 0.4 saat daripada senjata dengan baki masa tunggu paling lama, sehingga 4 saat setiap pecutan. Butang Reset tetap menunggu sekurang-kurangnya 15 saat antara dua penggunaan.",
+     "where": "Dalam peralatan yang jatuh di Dunia Terbuka dan Harian, di slot kasut."
     }
    },
    "gearSet": {
@@ -38876,6 +39086,16 @@
     "wyrm-hoarder-legs": {
      "name": "Saplot-Hita ng Wyrm"
     },
+    "blue-ribbon-breeches": {
+     "name": "Salawal ng Asul na Laso",
+     "desc": "Pinagsasanib ng bawat armas na summon ang mga sobra nitong kopya sa isang higante. Sa bawat kopyang pinapalitan nito, nadaragdag sa higante ang lakas ng tama ng kopyang iyon, bumibilis ang atake nito nang 25% (hanggang 7 kopya), tumatagos ito sa isa pang peste at lumalaki nang 25%, hanggang doble ng laki nito. Maaaring dumating ang bagong golem, pain o balat habang nakatayo pa ang nauna.",
+     "where": "Sa hulog na gear sa Open World at Daily, sa slot ng binti."
+    },
+    "churners-clogs": {
+     "name": "Bakya ng Mantikilyero",
+     "desc": "Pagkatapos pumatay, may sumisibol na mainit na puwesto ng binating mantikilya malapit kay Tibo bawat 10 segundo at tumatagal ito nang 7 segundo. Habang nakatayo siya rito, 65% na mas malakas ang damage ng mga armas niya.",
+     "where": "Sa hulog na gear sa Open World at Daily, sa slot ng bota."
+    },
     "hoarfrost-mantle": {
      "name": "Balabal ng Hamog na Yelo",
      "desc": "Bawat tama ng Flash Freeze ay nagbabalot ng hamog na yelo sa target at kalapit na peste habang may lamig. Ang may hamog na yelo ay may 25% dagdag na damage sa bawat armas.",
@@ -38885,6 +39105,11 @@
      "name": "Puting Damit ng Mabilisang Kusinero",
      "desc": "Ang 4 na pinakamalapit mong Bantay na Kusinero ay nagpapaputok ng kopya ng bawat tira ng karamihan sa iyong mga armas na pantira sa pesteng pinakamalapit sa kanila, na may 50% na damage.",
      "where": "Sa hulog na gear sa Open World at Daily, sa slot ng dibdib."
+    },
+    "skim-oil-boots": {
+     "name": "Botang Madulas sa Mantika",
+     "desc": "Bawat pesteng dinaanan ni Tibo sa dash ay nagbabawas ng 0.4 segundo sa armas na may pinakamahabang natitirang cooldown, hanggang 4 segundo bawat dash. Naghihintay pa rin ang Reset Button nang hindi bababa sa 15 segundo sa pagitan ng mga gamit.",
+     "where": "Sa hulog na gear sa Open World at Daily, sa slot ng bota."
     }
    },
    "gearSet": {
@@ -41473,6 +41698,16 @@
     "wyrm-hoarder-legs": {
      "name": "वायर्मचे मांडी-कवच"
     },
+    "blue-ribbon-breeches": {
+     "name": "निळ्या फितीची विजार",
+     "desc": "प्रत्येक मदतनीस शस्त्र आपल्या जास्तीच्या कॉप्या एकत्र करून एक महाकाय बनवते. महाकाय ज्या प्रत्येक कॉपीची जागा घेतो, तिच्यासाठी त्याच्या घावात त्या कॉपीच्या घावाएवढा जोर वाढतो, तो 25% जलद हल्ला करतो (7 कॉप्यांपर्यंत), आणखी एक किडा भेदतो आणि 25% मोठा होतो, आपल्या आकाराच्या दुप्पट होईपर्यंत. आधीचे अजून उभे असतानाही नवा राक्षस, बुजगावणे किंवा कवच येऊ शकते.",
+     "where": "खुले जग आणि डेलीमध्ये मिळणाऱ्या गिअरमध्ये, पायांच्या स्लॉटमध्ये."
+    },
+    "churners-clogs": {
+     "name": "लोणी घुसळणाऱ्याच्या खडावा",
+     "desc": "किल झाल्यानंतर, दर 10 सेकंदांनी Tibo जवळ घुसळलेल्या लोण्याची एक गरम जागा फुलते आणि 7 सेकंद टिकते. तो तिच्यात उभा असेपर्यंत त्याची शस्त्रे 65% जास्त डॅमेज करतात.",
+     "where": "खुले जग आणि डेलीमध्ये मिळणाऱ्या गिअरमध्ये, बुटांच्या स्लॉटमध्ये."
+    },
     "hoarfrost-mantle": {
      "name": "हिमकणांचा झगा",
      "desc": "झटपट गोठणचा प्रत्येक प्रहार, थंडी टिकेपर्यंत, लक्ष्य आणि जवळच्या किड्यांवर हिमकण चढवतो. हिमकणांनी झाकलेल्या शत्रूंना प्रत्येक शस्त्राकडून 25% अधिक डॅमेज होतो.",
@@ -41482,6 +41717,11 @@
      "name": "झटपट आचाऱ्याचा पांढरा अंगरखा",
      "desc": "सर्वात जवळचे 4 फ्राय-कुक पहारेकरी बहुतेक शॉट शस्त्रांच्या प्रत्येक शॉटची एक प्रत त्यांच्या सर्वात जवळच्या किड्यावर 50% डॅमेजने झाडतात.",
      "where": "खुले जग आणि डेलीमध्ये मिळणाऱ्या गिअरमध्ये, छातीच्या स्लॉटमध्ये."
+    },
+    "skim-oil-boots": {
+     "name": "निसरड्या तेलाचे बूट",
+     "desc": "Tibo ज्या किड्यातून डॅश करतो, तो प्रत्येक किडा सर्वात जास्त कूलडाऊन उरलेल्या शस्त्रातून 0.4 सेकंद कमी करतो, एका डॅशमध्ये 4 सेकंदांपर्यंत. Reset Button तरीही दोन वापरांमध्ये किमान 15 सेकंद थांबते.",
+     "where": "खुले जग आणि डेलीमध्ये मिळणाऱ्या गिअरमध्ये, बुटांच्या स्लॉटमध्ये."
     }
    },
    "gearSet": {
@@ -44070,6 +44310,16 @@
     "wyrm-hoarder-legs": {
      "name": "Giáp Đùi Rồng"
     },
+    "blue-ribbon-breeches": {
+     "name": "Quần Ruy Băng Xanh",
+     "desc": "Mỗi vũ khí triệu hồi gộp các bản sao thừa thành một gã khổng lồ. Với mỗi bản sao mà nó thay thế, gã khổng lồ được cộng thêm lực đánh của bản sao đó, tấn công nhanh hơn 25% (tối đa 7 bản sao), xuyên thêm một con sâu bọ và to thêm 25%, tối đa gấp đôi kích thước. Golem, mồi nhử hoặc vỏ khoai mới vẫn có thể xuất hiện khi cái trước còn đứng.",
+     "where": "Trong trang bị rơi ở Thế giới mở và Hằng ngày, ở ô quần."
+    },
+    "churners-clogs": {
+     "name": "Guốc Người Đánh Bơ",
+     "desc": "Sau một lần hạ gục, cứ 10 giây một vùng bơ đánh nóng hổi lại nở ra gần Tibo và kéo dài 7 giây. Khi Tibo đứng trong đó, vũ khí gây thêm 65% sát thương.",
+     "where": "Trong trang bị rơi ở Thế giới mở và Hằng ngày, ở ô giày."
+    },
     "hoarfrost-mantle": {
      "name": "Áo Choàng Sương Giá",
      "desc": "Mỗi đòn Đông Chớp Nhoáng phủ sương giá lên mục tiêu và sâu bọ quanh đó khi cái lạnh còn kéo dài. Kẻ địch bị phủ sương giá chịu thêm 25% sát thương từ mọi vũ khí.",
@@ -44079,6 +44329,11 @@
      "name": "Áo Trắng Bếp Nhanh",
      "desc": "4 Tháp Đầu Bếp gần bạn nhất bắn một bản sao của mỗi phát bắn từ hầu hết vũ khí bắn của bạn vào con sâu bọ gần chúng nhất, với 50% sát thương.",
      "where": "Trong trang bị rơi ở Thế giới mở và Hằng ngày, ở ô áo."
+    },
+    "skim-oil-boots": {
+     "name": "Giày Dầu Trơn",
+     "desc": "Mỗi con sâu bọ Tibo lướt xuyên qua giảm 0,4 giây hồi chiêu của vũ khí còn hồi chiêu lâu nhất, tối đa 4 giây mỗi lần lướt. Nút Reset vẫn chờ ít nhất 15 giây giữa hai lần dùng.",
+     "where": "Trong trang bị rơi ở Thế giới mở và Hằng ngày, ở ô giày."
     }
    },
    "gearSet": {
@@ -46667,6 +46922,16 @@
     "wyrm-hoarder-legs": {
      "name": "విర్మ్ తొడ కవచం"
     },
+    "blue-ribbon-breeches": {
+     "name": "నీలి రిబ్బన్ లాగు",
+     "desc": "ప్రతి సమన్ ఆయుధం తన అదనపు కాపీలను ఒక మహాకాయంగా కలుపుతుంది. అది స్థానం తీసుకునే ప్రతి కాపీకి, మహాకాయానికి ఆ కాపీ దెబ్బంత బలం చేరుతుంది, అది 25% వేగంగా దాడి చేస్తుంది (7 కాపీల వరకు), ఇంకో పురుగును పియర్స్ చేస్తుంది, 25% పెరుగుతుంది, దాని పరిమాణానికి రెట్టింపు వరకు. ముందుది ఇంకా నిలబడి ఉండగానే కొత్త గోలెమ్, ఎర లేదా తొక్క బొమ్మ రావచ్చు.",
+     "where": "ఓపెన్ వరల్డ్, డెయిలీలో దొరికే సామానులో, కాళ్ల స్లాట్ లో."
+    },
+    "churners-clogs": {
+     "name": "వెన్న చిలికేవాడి చెక్క చెప్పులు",
+     "desc": "ఒకటిని చంపిన తర్వాత ప్రతి 10 సెకన్లకు Tibo దగ్గర చిలికిన వెన్నతో ఒక వేడి చోటు విరబూసి 7 సెకన్లు ఉంటుంది. అతను అందులో నిల్చున్నంత సేపు అతని ఆయుధాలు 65% ఎక్కువ డ్యామేజ్ చేస్తాయి.",
+     "where": "ఓపెన్ వరల్డ్, డెయిలీలో దొరికే సామానులో, బూట్ల స్లాట్ లో."
+    },
     "hoarfrost-mantle": {
      "name": "హిమపు అంగీ",
      "desc": "మెరుపు గడ్డకట్టు ప్రతి దెబ్బ, చలి ఉన్నంతసేపు, లక్ష్యాన్నీ దగ్గరి పురుగులనూ హిమంతో కప్పుతుంది. హిమం కప్పిన శత్రువులు ప్రతి ఆయుధం నుండి 25% ఎక్కువ డ్యామేజ్ పొందుతాయి.",
@@ -46676,6 +46941,11 @@
      "name": "చురుకు వంటవాడి తెల్ల దుస్తులు",
      "desc": "మీకు అత్యంత దగ్గరున్న 4 వంటవాడి కాపలా టర్రెట్లు, మీ ఎక్కువ శాతం షాట్ ఆయుధాల ప్రతి షాట్ కి ఒక నకలును తమకు అత్యంత దగ్గరున్న పురుగుపై 50% డ్యామేజ్ తో కాలుస్తాయి.",
      "where": "ఓపెన్ వరల్డ్, డెయిలీలో దొరికే సామానులో, ఛాతీ స్లాట్ లో."
+    },
+    "skim-oil-boots": {
+     "name": "జారుడు నూనె బూట్లు",
+     "desc": "Tibo డాష్ చేసి దాటే ప్రతి పురుగు, అత్యధిక కూల్డౌన్ మిగిలిన ఆయుధం నుంచి 0.4 సెకన్లు తగ్గిస్తుంది, ఒక్కో డాష్ కి 4 సెకన్ల వరకు. Reset బటన్ మాత్రం వాడకాల మధ్య కనీసం 15 సెకన్లు ఆగుతుంది.",
+     "where": "ఓపెన్ వరల్డ్, డెయిలీలో దొరికే సామానులో, బూట్ల స్లాట్ లో."
     }
    },
    "gearSet": {
@@ -49264,6 +49534,16 @@
     "wyrm-hoarder-legs": {
      "name": "விர்ம் கால்கவசம்"
     },
+    "blue-ribbon-breeches": {
+     "name": "நீல ரிப்பன் கால்சட்டை",
+     "desc": "ஒவ்வொரு அழைப்பு ஆயுதமும் தன் கூடுதல் பிரதிகளை ஒரு ராட்சத உருவமாக இணைக்கிறது. அது இடத்தைப் பிடிக்கும் ஒவ்வொரு பிரதிக்கும், ராட்சத உருவத்துக்கு அந்தப் பிரதியின் அடி வலிமை சேரும், அது 25% வேகமாகத் தாக்கும் (7 பிரதிகள் வரை), இன்னும் ஒரு பூச்சியைத் துளைக்கும், 25% பெரிதாகும், அதன் அளவின் இருமடங்கு வரை. முந்தையது இன்னும் நிற்கும்போதே புதிய அரக்கன், ஏமாற்று உருளை அல்லது தோல் உருவம் வரலாம்.",
+     "where": "திறந்த உலகம், டெய்லி ஆகியவற்றில் கிடைக்கும் கியரில், கால்கள் இடத்தில்."
+    },
+    "churners-clogs": {
+     "name": "வெண்ணெய் கடைபவரின் மரச்செருப்பு",
+     "desc": "ஒன்றைக் கொன்ற பிறகு ஒவ்வொரு 10 வினாடிக்கும் Tibo அருகே கடைந்த வெண்ணெயின் ஒரு சூடான இடம் மலர்ந்து 7 வினாடி நீடிக்கும். அவன் அதில் நிற்கும் வரை அவனது ஆயுதங்கள் 65% கூடுதல் டேமேஜ் செய்யும்.",
+     "where": "திறந்த உலகம், டெய்லி ஆகியவற்றில் கிடைக்கும் கியரில், பூட்ஸ் இடத்தில்."
+    },
     "hoarfrost-mantle": {
      "name": "உறைபனி மேலங்கி",
      "desc": "மின்னல் உறைவின் இலக்கையும் அருகிலுள்ள பூச்சிகளையும் குளிர் உள்ளவரை உறைபனி மூடும். அவை எல்லா ஆயுதங்களாலும் 25% கூடுதல் டேமேஜ் பெறும்.",
@@ -49273,6 +49553,11 @@
      "name": "விரைவுச் சமையல்காரரின் வெள்ளை உடை",
      "desc": "உங்களுக்கு மிக அருகிலுள்ள 4 சமையல் காவலன் கோபுரங்கள், உங்கள் பெரும்பாலான ஷாட் ஆயுதங்களின் ஒவ்வொரு ஷாட்டின் நகலையும் தமக்கு மிக அருகிலுள்ள பூச்சி மீது 50% டேமேஜில் சுடும்.",
      "where": "திறந்த உலகம், டெய்லி ஆகியவற்றில் கிடைக்கும் கியரில், மார்பு இடத்தில்."
+    },
+    "skim-oil-boots": {
+     "name": "வழுக்கும் எண்ணெய் பூட்ஸ்",
+     "desc": "Tibo டேஷ் செய்து கடக்கும் ஒவ்வொரு பூச்சியும், மிக அதிக கூல்டவுன் மீதமுள்ள ஆயுதத்திலிருந்து 0.4 வினாடி குறைக்கும், ஒரு டேஷுக்கு 4 வினாடி வரை. Reset பட்டன் இன்னும் இரண்டு பயன்பாடுகளுக்கு இடையே குறைந்தது 15 வினாடி காத்திருக்கும்.",
+     "where": "திறந்த உலகம், டெய்லி ஆகியவற்றில் கிடைக்கும் கியரில், பூட்ஸ் இடத்தில்."
     }
    },
    "gearSet": {
@@ -51861,6 +52146,16 @@
     "wyrm-hoarder-legs": {
      "name": "ওয়ার্মের ঊরুবর্ম"
     },
+    "blue-ribbon-breeches": {
+     "name": "নীল ফিতের ব্রিচেস",
+     "desc": "প্রতিটা সামন অস্ত্র তার বাড়তি কপিগুলো মিলিয়ে একটা দৈত্য বানায়। দৈত্যটা যে ক’টা কপির জায়গা নেয়, তার প্রতিটার জন্য সে সেই কপির আঘাতের জোর পায়, 25% দ্রুত আক্রমণ করে (সর্বোচ্চ 7টা কপি), আরও একটা পোকা ভেদ করে আর 25% বড় হয়, দ্বিগুণ আকার পর্যন্ত। আগেরটা টিকে থাকতেই নতুন গোলেম, টোপ বা খোলস আসতে পারে।",
+     "where": "ওপেন ওয়ার্ল্ড আর ডেইলিতে পড়া গিয়ারে, পায়ের স্লটে।"
+    },
+    "churners-clogs": {
+     "name": "মাখন-মন্থনের খড়ম",
+     "desc": "একটা কিলের পর প্রতি 10 সেকেন্ডে Tibo-র কাছে মন্থন করা মাখনের একটা গরম জায়গা ফুটে ওঠে আর 7 সেকেন্ড থাকে। সে তার মধ্যে দাঁড়িয়ে থাকলে তার অস্ত্র 65% বেশি ড্যামেজ করে।",
+     "where": "ওপেন ওয়ার্ল্ড আর ডেইলিতে পড়া গিয়ারে, বুটের স্লটে।"
+    },
     "hoarfrost-mantle": {
      "name": "হিমকণার আলখাল্লা",
      "desc": "ঝটপট বরফের প্রতিটা আঘাত, যতক্ষণ ঠান্ডা থাকে, লক্ষ্য আর আশপাশের পোকাদের হিমকণায় ঢেকে দেয়। হিমকণায় ঢাকা শত্রুরা প্রতিটা অস্ত্র থেকে 25% বেশি ড্যামেজ পায়।",
@@ -51870,6 +52165,11 @@
      "name": "ঝটপট রাঁধুনির সাদা জামা",
      "desc": "আপনার সবচেয়ে কাছের 4টা ফ্রাই-কুক প্রহরী আপনার বেশিরভাগ শট অস্ত্রের প্রতিটা গুলির একটা নকল নিজের সবচেয়ে কাছের পোকার দিকে ছোড়ে, 50% ড্যামেজে।",
      "where": "ওপেন ওয়ার্ল্ড আর ডেইলিতে পড়া গিয়ারে, বুকের স্লটে।"
+    },
+    "skim-oil-boots": {
+     "name": "পিছল তেলের বুট",
+     "desc": "Tibo যে পোকার মধ্য দিয়ে ড্যাশ করে, প্রতিটা সবচেয়ে বেশি কুলডাউন বাকি থাকা অস্ত্র থেকে 0.4 সেকেন্ড কমায়, এক ড্যাশে 4 সেকেন্ড পর্যন্ত। Reset বোতাম তবুও দুবার ব্যবহারের মাঝে অন্তত 15 সেকেন্ড অপেক্ষা করে।",
+     "where": "ওপেন ওয়ার্ল্ড আর ডেইলিতে পড়া গিয়ারে, বুটের স্লটে।"
     }
    },
    "gearSet": {
@@ -54458,6 +54758,16 @@
     "wyrm-hoarder-legs": {
      "name": "เกราะต้นขามังกร"
     },
+    "blue-ribbon-breeches": {
+     "name": "กางเกงริบบิ้นฟ้า",
+     "desc": "อาวุธอัญเชิญแต่ละชนิดจะรวมชิ้นที่ซ้ำเข้าเป็นยักษ์ตัวเดียว สำหรับทุกชิ้นที่ยักษ์มาแทนที่ ยักษ์จะได้พลังโจมตีของชิ้นนั้นเพิ่ม โจมตีเร็วขึ้น 25% (สูงสุด 7 ชิ้น) ทะลุศัตรูพืชเพิ่มอีก 1 ตัว และตัวใหญ่ขึ้น 25% ได้ถึง 2 เท่าของขนาดเดิม โกเลม ตัวล่อ หรือเปลือกมันตัวใหม่มาได้ แม้ตัวก่อนยังยืนอยู่",
+     "where": "ในอุปกรณ์ที่ดรอปในโลกเปิดและรายวัน ช่องกางเกง"
+    },
+    "churners-clogs": {
+     "name": "รองเท้าไม้คนปั่นเนย",
+     "desc": "หลังกำจัดศัตรู จุดร้อนของเนยปั่นจะผุดขึ้นใกล้ Tibo ทุก 10 วินาทีและอยู่ 7 วินาที ระหว่างที่เขายืนอยู่ในนั้น อาวุธของเขาทำดาเมจเพิ่มขึ้น 65%",
+     "where": "ในอุปกรณ์ที่ดรอปในโลกเปิดและรายวัน ช่องรองเท้า"
+    },
     "hoarfrost-mantle": {
      "name": "เสื้อคลุมน้ำค้างแข็ง",
      "desc": "ทุกครั้งที่แช่แข็งฉับพลันโดนเป้า จะเคลือบน้ำค้างแข็งให้เป้าและศัตรูพืชรอบๆ ตราบที่ความเย็นยังอยู่ ศัตรูที่ถูกเคลือบน้ำค้างแข็งจะรับดาเมจจากอาวุธทุกชิ้นเพิ่ม 25%",
@@ -54467,6 +54777,11 @@
      "name": "ชุดขาวพ่อครัวทันใจ",
      "desc": "ป้อมพ่อครัวมันทอด 4 ป้อมที่ใกล้คุณที่สุดจะยิงสำเนาของกระสุนทุกนัดจากอาวุธยิงส่วนใหญ่ของคุณใส่ศัตรูพืชที่ใกล้ป้อมที่สุด ด้วยดาเมจ 50%",
      "where": "ในอุปกรณ์ที่ดรอปในโลกเปิดและรายวัน ช่องเสื้อ"
+    },
+    "skim-oil-boots": {
+     "name": "รองเท้าบูตน้ำมันลื่น",
+     "desc": "ศัตรูพืชทุกตัวที่ Tibo แดชผ่านจะลดคูลดาวน์ 0.4 วินาทีจากอาวุธที่เหลือคูลดาวน์นานที่สุด สูงสุด 4 วินาทีต่อการแดช ปุ่ม Reset ยังรออย่างน้อย 15 วินาทีระหว่างการใช้แต่ละครั้ง",
+     "where": "ในอุปกรณ์ที่ดรอปในโลกเปิดและรายวัน ช่องรองเท้า"
     }
    },
    "gearSet": {
@@ -57055,6 +57370,16 @@
     "wyrm-hoarder-legs": {
      "name": "Garkuwar Cinyar Dodo"
     },
+    "blue-ribbon-breeches": {
+     "name": "Wandon Ƙyalle Mai Shuɗi",
+     "desc": "Kowane makamin kira yana haɗe ƙarin kwafinsa zuwa ƙato ɗaya. Ga kowane kwafin da ya maye gurbinsa, ƙaton yana ƙara ƙarfin bugun wancan kwafin, yana kai hari da sauri da 25% (har zuwa kwafi 7), yana huda ƙarin ƙwaro ɗaya kuma yana ƙara girma da 25%, har zuwa ninki biyu na girmansa. Sabon Ƙaton Dankali, Dankalin Yaudara ko ɓawon Tibo zai iya zuwa ko da na baya yana nan tsaye.",
+     "where": "A cikin kayan sawa da ke fitowa a Duniya a Buɗe da Na Yau, a gurbin ƙafafu."
+    },
+    "churners-clogs": {
+     "name": "Takalman Mai Kaɗa Man Shanu",
+     "desc": "Bayan an kashe ɗaya, wurin zafi na man shanu da aka kaɗa yana fitowa kusa da Tibo duk bayan daƙiƙa 10, yana daɗewa daƙiƙa 7. Muddin yana tsaye a ciki, makamansa suna yin lahani ƙari da 65%.",
+     "where": "A cikin kayan sawa da ke fitowa a Duniya a Buɗe da Na Yau, a gurbin takalma."
+    },
     "hoarfrost-mantle": {
      "name": "Mayafin Ƙanƙara",
      "desc": "Kowane bugun Daskarewa Nan Take yana lulluɓe abin da ya buga da ƙwarin da ke kusa da ƙanƙara muddin sanyin yana nan. Maƙiyan da ƙanƙara ta lulluɓe suna shan ƙarin lahani 25% daga kowane makami.",
@@ -57064,6 +57389,11 @@
      "name": "Farar Rigar Mai Dafa Abinci Da Sauri",
      "desc": "Masu Gadin Soya 4 mafi kusa da kai suna harba kwafin kowane harbi na yawancin makaman harbinka zuwa ga ƙwaron da ya fi kusa da su, da lahani 50%.",
      "where": "A cikin kayan sawa da ke fitowa a Duniya a Buɗe da Na Yau, a gurbin ƙirji."
+    },
+    "skim-oil-boots": {
+     "name": "Takalman Mai Mai Santsi",
+     "desc": "Kowane ƙwaro da Tibo ya zabura ta cikinsa yana rage daƙiƙa 0.4 daga makamin da ya fi tsawon hutu da ya rage, har zuwa daƙiƙa 4 a kowace zabura. Maɓallin Reset har yanzu yana jira aƙalla daƙiƙa 15 tsakanin amfani biyu.",
+     "where": "A cikin kayan sawa da ke fitowa a Duniya a Buɗe da Na Yau, a gurbin takalma."
     }
    },
    "gearSet": {
@@ -59652,6 +59982,16 @@
     "wyrm-hoarder-legs": {
      "name": "Wyrm Thigh Guard"
     },
+    "blue-ribbon-breeches": {
+     "name": "Blue-Ribbon Breeches",
+     "desc": "Every summon weapon dey join im extra copies make dem be one giant. For every copy wey e replace, di giant dey add dat copy hit power, dey attack 25% faster (reach 7 copies), dey chook one more pest and dey grow 25%, reach two times im size. New golem, wayo or shell fit come while di last one still dey stand.",
+     "where": "E dey inside gear drops from Open World and Daily games, for di trouser slot."
+    },
+    "churners-clogs": {
+     "name": "Butter Churner Clogs",
+     "desc": "After Tibo kill one pest, one hot spot of churned butter dey open near am every 10 seconds and e dey stay 7 seconds. As long as e stand inside, im weapons dey do 65% more damage.",
+     "where": "E dey inside gear drops from Open World and Daily games, for di shoe slot."
+    },
     "hoarfrost-mantle": {
      "name": "Hoarfrost Mantle",
      "desc": "Every Quick Freeze hit dey cover im target and pests wey near with frost as long as the cold still dey. Enemies wey frost cover dey take 25% more damage from every weapon.",
@@ -59661,6 +60001,11 @@
      "name": "Short-Order Whites",
      "desc": "Your 4 Fry Cook Sentry turrets wey near you pass dey fire copy of every shot from most of your shot weapons for the pest wey near dem pass, with 50% damage.",
      "where": "For gear wey dey drop for Open World and Daily, for the body slot."
+    },
+    "skim-oil-boots": {
+     "name": "Skim-Oil Boots",
+     "desc": "Every pest wey Tibo rush pass through dey cut 0.4 seconds from di weapon wey get di longest wait time wey remain, reach 4 seconds for one rush. Reset Button still dey wait at least 15 seconds between one use and anoda.",
+     "where": "E dey inside gear drops from Open World and Daily games, for di shoe slot."
     }
    },
    "gearSet": {
@@ -62249,6 +62594,16 @@
     "wyrm-hoarder-legs": {
      "name": "صفائح التنين"
     },
+    "blue-ribbon-breeches": {
+     "name": "سروال الشريط الأزرق",
+     "desc": "كل سلاح استدعاء يدمج نسخه الإضافية في عملاق. مقابل كل نسخة يحلّ محلها، تزداد ضربة العملاق بقدر قوة تلك النسخة، ويهاجم أسرع بنسبة 25%‎ (حتى 7 نسخ)، ويخترق آفة إضافية، ويكبر بنسبة 25%‎ حتى يبلغ ضعف حجمه. يمكن أن يظهر غولم أو طُعم أو قشرة من جديد بينما السابق لا يزال قائمًا.",
+     "where": "في العتاد الذي يسقط من جولات العالم المفتوح واليومي، في خانة الساقين."
+    },
+    "churners-clogs": {
+     "name": "قبقاب خضّاض الزبدة",
+     "desc": "بعد قتل آفة، تتفتح قرب Tibo كل 10 ثوانٍ بقعة ساخنة من الزبدة الممخوضة وتدوم 7 ثوانٍ. وما دام واقفًا فيها، يزيد ضرر أسلحته بنسبة ‎65%‎.",
+     "where": "في العتاد الذي يسقط من جولات العالم المفتوح واليومي، في خانة الحذاء."
+    },
     "hoarfrost-mantle": {
      "name": "عباءة الصقيع",
      "desc": "كل ضربة من التجميد الخاطف تكسو هدفها والآفات القريبة بالصقيع ما دام البرد باقيًا. الأعداء المكسوّون بالصقيع يتلقون ضررًا أكبر بنسبة ‎25%‎ من كل سلاح.",
@@ -62258,6 +62613,11 @@
      "name": "سترة طاهي الوجبات السريعة",
      "desc": "تطلق أقرب 4 من أبراج طاهي القلي إليك نسخة من كل طلقة لمعظم أسلحة الرماية لديك على أقرب آفة إليها، بضرر 50%‎.",
      "where": "في العتاد الذي يسقط من جولات العالم المفتوح واليومي، في خانة الصدر."
+    },
+    "skim-oil-boots": {
+     "name": "حذاء الزيت الزلق",
+     "desc": "كل آفة يندفع Tibo عبرها تُنقص 0.4 ثانية من السلاح صاحب أطول تهدئة متبقية، حتى 4 ثوانٍ في كل اندفاع. يبقى زر Reset ينتظر 15 ثانية على الأقل بين استخدامين.",
+     "where": "في العتاد الذي يسقط من جولات العالم المفتوح واليومي، في خانة الحذاء."
     }
    },
    "gearSet": {
@@ -64846,6 +65206,16 @@
     "wyrm-hoarder-legs": {
      "name": "ران‌بند اژدها"
     },
+    "blue-ribbon-breeches": {
+     "name": "شلوار روبان آبی",
+     "desc": "هر سلاح احضاری نسخه‌های اضافه‌اش را در یک غول ادغام می‌کند. به ازای هر نسخه‌ای که غول جایش را می‌گیرد، ضربه‌اش به اندازه‌ی ضربه‌ی آن نسخه قوی‌تر می‌شود، 25%‎ سریع‌تر حمله می‌کند (تا 7 نسخه)، از یک آفت بیشتر رد می‌شود و 25%‎ بزرگ‌تر می‌شود، تا دو برابر اندازه‌اش. گولم، طعمه یا پوسته‌ی تازه می‌تواند وقتی قبلی هنوز سر جایش است از راه برسد.",
+     "where": "در تجهیزاتی که در جهان باز و روزانه می‌افتد، در خانه‌ی پا."
+    },
+    "churners-clogs": {
+     "name": "کفش چوبی کره‌زن",
+     "desc": "پس از کشتن یک آفت، هر 10 ثانیه لکه‌ی داغی از کره‌ی تازه‌زده نزدیک Tibo می‌شکفد و 7 ثانیه می‌ماند. تا وقتی در آن ایستاده است، سلاح‌هایش ‎65%‎ آسیب بیشتری می‌زنند.",
+     "where": "در تجهیزاتی که در جهان باز و روزانه می‌افتد، در خانه‌ی چکمه."
+    },
     "hoarfrost-mantle": {
      "name": "ردای برفک",
      "desc": "هر ضربه‌ی یخ‌زدگی آنی، تا وقتی سرما باقی است، هدفش و آفت‌های نزدیک را برفک‌زده می‌کند. دشمنان برفک‌زده از هر سلاحی ‎25%‎ آسیب بیشتر می‌گیرند.",
@@ -64855,6 +65225,11 @@
      "name": "روپوش آشپز فوری",
      "desc": "4 برجک سرخ‌کنی که از همه به شما نزدیک‌ترند، هر شلیک اغلب سلاح‌های شلیکی شما را با 50%‎ آسیب به‌سوی نزدیک‌ترین آفت خود تکرار می‌کنند.",
      "where": "در تجهیزاتی که در جهان باز و روزانه می‌افتد، در خانه‌ی سینه."
+    },
+    "skim-oil-boots": {
+     "name": "چکمه‌ی روغن لغزنده",
+     "desc": "هر آفتی که Tibo از میانش خیز بردارد، 0.4 ثانیه از سلاحی که طولانی‌ترین بازیابی مانده را دارد کم می‌کند، تا 4 ثانیه در هر خیز. دکمه‌ی Reset همچنان دست‌کم 15 ثانیه میان دو استفاده صبر می‌کند.",
+     "where": "در تجهیزاتی که در جهان باز و روزانه می‌افتد، در خانه‌ی چکمه."
     }
    },
    "gearSet": {
@@ -67443,6 +67818,16 @@
     "wyrm-hoarder-legs": {
      "name": "מגיני ירך של הדרקון"
     },
+    "blue-ribbon-breeches": {
+     "name": "מכנסי הסרט הכחול",
+     "desc": "כל נשק זימון ממזג את העותקים הנוספים שלו לענק אחד. על כל עותק שהוא מחליף, הענק מוסיף למכה שלו את העוצמה של אותו עותק, תוקף מהר יותר ב־‎25%‎ (עד 7 עותקים), חודר עוד מזיק אחד וגדל ב־‎25%‎, עד פי שניים מגודלו. גולם, פיתיון או קליפה חדשים יכולים להגיע בזמן שהקודם עדיין עומד.",
+     "where": "בציוד שנופל בעולם פתוח וביומי, בחריץ הרגליים."
+    },
+    "churners-clogs": {
+     "name": "קבקבי מחבצת",
+     "desc": "אחרי הריגה, כל 10 שניות צומחת ליד Tibo נקודה חמה של חמאה חבוצה ונשארת 7 שניות. כל עוד הוא עומד בה, הנשקים שלו גורמים ‎65%‎ יותר נזק.",
+     "where": "בציוד שנופל בעולם פתוח וביומי, בחריץ המגפיים."
+    },
     "hoarfrost-mantle": {
      "name": "גלימת כפור",
      "desc": "כל פגיעה של הקפאת בזק מכסה בכפור את המטרה שלה ואת המזיקים הקרובים כל עוד הקור נמשך. אויבים מכוסי כפור חוטפים ‎25%‎ יותר נזק מכל נשק.",
@@ -67452,6 +67837,11 @@
      "name": "מדי טבח מהיר",
      "desc": "4 צריחי הצ׳יפס הקרובים אליך יורים עותק של כל ירייה מרוב נשקי הירי שלך אל המזיק הקרוב אליהם, ב־‎50%‎ נזק.",
      "where": "בציוד שנופל בעולם פתוח וביומי, בחריץ החזה."
+    },
+    "skim-oil-boots": {
+     "name": "מגפי שמן חלקלק",
+     "desc": "כל מזיק ש־Tibo מזנק דרכו מוריד 0.4 שנייה מהנשק עם הטעינה הארוכה ביותר שנותרה, עד 4 שניות בכל זינוק. כפתור Reset עדיין ממתין לפחות 15 שניות בין שימושים.",
+     "where": "בציוד שנופל בעולם פתוח וביומי, בחריץ המגפיים."
     }
    },
    "gearSet": {
@@ -70040,6 +70430,16 @@
     "wyrm-hoarder-legs": {
      "name": "اژدہے کے ران پوش"
     },
+    "blue-ribbon-breeches": {
+     "name": "نیلے فیتے والی بریچز",
+     "desc": "ہر مددگار ہتھیار اپنی اضافی کاپیاں ملا کر ایک دیو قامت روپ بناتا ہے۔ یہ روپ جتنی کاپیوں کی جگہ لیتا ہے، ان میں سے ہر ایک کے بدلے اس کے وار میں اس کاپی جتنی طاقت جڑتی ہے، یہ 25%‎ تیز حملہ کرتا ہے (7 کاپیوں تک)، ایک اور کیڑے کے آر پار جاتا ہے اور 25%‎ بڑا ہوتا ہے، اپنے سائز سے دگنا ہونے تک۔ پچھلا ابھی کھڑا ہو تب بھی نیا بھرتا دیو، چکمہ یا خول آ سکتا ہے۔",
+     "where": "کھلی دنیا اور روزانہ میں گرنے والے سازوسامان میں، ٹانگوں کے خانے میں۔"
+    },
+    "churners-clogs": {
+     "name": "مکھن بلونے والے کی کھڑاؤں",
+     "desc": "کسی شکار کے بعد، ہر 10 سیکنڈ میں Tibo کے پاس بلوئے ہوئے مکھن کی ایک گرم جگہ کھلتی ہے اور 7 سیکنڈ رہتی ہے۔ جب تک وہ اس میں کھڑا رہتا ہے، اس کے ہتھیار ‎65%‎ زیادہ نقصان کرتے ہیں۔",
+     "where": "کھلی دنیا اور روزانہ میں گرنے والے سازوسامان میں، جوتوں کے خانے میں۔"
+    },
     "hoarfrost-mantle": {
      "name": "پالے کا چوغہ",
      "desc": "فوری جماؤ کا ہر وار، جب تک ٹھنڈ رہے، اپنے نشانے اور قریبی کیڑوں پر پالا جما دیتا ہے۔ پالے سے ڈھکے دشمنوں کو ہر ہتھیار سے ‎25%‎ زیادہ نقصان ہوتا ہے۔",
@@ -70049,6 +70449,11 @@
      "name": "جھٹ پٹ باورچی کی سفید وردی",
      "desc": "آپ کے سب سے قریب 4 فرائز پہرے دار آپ کے زیادہ تر گولی ہتھیاروں کی ہر گولی کی ایک نقل اپنے سب سے قریب کیڑے پر ‎50%‎ نقصان کے ساتھ چلاتے ہیں۔",
      "where": "کھلی دنیا اور روزانہ میں گرنے والے سازوسامان میں، سینے کے خانے میں۔"
+    },
+    "skim-oil-boots": {
+     "name": "پھسلن تیل کے جوتے",
+     "desc": "Tibo جس کیڑے کے بیچ سے ڈیش کرتا ہے، ہر کیڑا سب سے زیادہ وقفہ باقی رہنے والے ہتھیار سے 0.4 سیکنڈ کم کرتا ہے، ایک ڈیش میں 4 سیکنڈ تک۔ Reset بٹن پھر بھی دو استعمالوں کے بیچ کم از کم 15 سیکنڈ رکتا ہے۔",
+     "where": "کھلی دنیا اور روزانہ میں گرنے والے سازوسامان میں، جوتوں کے خانے میں۔"
     }
    },
    "gearSet": {
@@ -70321,143 +70726,143 @@
   "index": {
    "url": "https://tibo.dog/data/v1/index.json",
    "bytes": 18988,
-   "sha256": "8630be7a53c86449cbd5eb30579219eb2c8f9f359ecaaf424ded394cae288f40"
+   "sha256": "a7a37f0d8d97c2000b1b05f8561581c5ac1ae5a73efb0b2c8d7a2d363112bd7d"
   },
   "locales": {
    "en": {
     "url": "https://tibo.dog/data/v1/text/en.json",
-    "bytes": 69809,
-    "sha256": "c58d4a958bd441cc9a14fa398fda9bf59f459565c0fad4b4595c3eed3613edd4"
+    "bytes": 70830,
+    "sha256": "57ad82bfa7cad443964614a660d4d8b2475c3eddb8135978b3f1e1eb9e4d725a"
    },
    "zh-CN": {
     "url": "https://tibo.dog/data/v1/text/zh-CN.json",
-    "bytes": 68995,
-    "sha256": "37605e45a623da6ddb5d0a324d3f4c8b21860f6182c87486eceeae6dc85dc190"
+    "bytes": 69966,
+    "sha256": "965ef5150c73054fad914d8552c057f7f8b3e2af72b05e9766d6ded22708025e"
    },
    "zh-TW": {
     "url": "https://tibo.dog/data/v1/text/zh-TW.json",
-    "bytes": 69292,
-    "sha256": "9c3ee0e413886db00721ba500fc8eb055e8485742a88535f8001cd0ab584bd2d"
+    "bytes": 70263,
+    "sha256": "336413a778cde0c0c65ec7f092c550cc591583cb76c5fed6c0b12587548deed7"
    },
    "ja": {
     "url": "https://tibo.dog/data/v1/text/ja.json",
-    "bytes": 83947,
-    "sha256": "d20b8ca2a5a37228b20644cedc2b460fca651c7d386511fb2a9f7eb25165ed1c"
+    "bytes": 85256,
+    "sha256": "0e8c64b1bacfdb6a43c581efd92a48c604f9e959565a67e26e7e98fc22f10a47"
    },
    "ko": {
     "url": "https://tibo.dog/data/v1/text/ko.json",
-    "bytes": 84502,
-    "sha256": "28fad00388f803a9dc62ac7be0d4bd161440557cf27d2665090eb10c0d562326"
+    "bytes": 85764,
+    "sha256": "66562a79cad7116844ea99b76cc6eadf513213fd71d262bafef398e3a9c5698c"
    },
    "es": {
     "url": "https://tibo.dog/data/v1/text/es.json",
-    "bytes": 79101,
-    "sha256": "aab87839783a3e44375b03cd2e49013ad0c3bf0970a2e63f7ab217653640d416"
+    "bytes": 80275,
+    "sha256": "3d6c1e8da1f9dced0f1f9de10740d06d4eb00a0fb0dc9f5e41319d213accd8d1"
    },
    "hi": {
     "url": "https://tibo.dog/data/v1/text/hi.json",
-    "bytes": 145583,
-    "sha256": "df744eb6f46b65be861fc555b7677a9d4138d07ec26ca58b1f5b9638a2cb7862"
+    "bytes": 148153,
+    "sha256": "8e6f57c7b572eef10921f77c8aaad114954ef58702b6bc642045a42fc7a9b0ae"
    },
    "de": {
     "url": "https://tibo.dog/data/v1/text/de.json",
-    "bytes": 78098,
-    "sha256": "7165e04d758456be33fd2b04a02d87866c24775cecbe254234d07ef6921504a7"
+    "bytes": 79322,
+    "sha256": "9e9e12fbf4b3beaf5aa13c2139ce808ab88a9642ec4219699c354bb8e4140849"
    },
    "fr": {
     "url": "https://tibo.dog/data/v1/text/fr.json",
-    "bytes": 82051,
-    "sha256": "db935343a5b221428b52bf88b7edb74ae2a917f66aa5547f259c78bc2c9c91ad"
+    "bytes": 83379,
+    "sha256": "4ab347e0ae05a08493ac0013dd47c6fe344d55e6b3b1a9548bd51079cc87c125"
    },
    "pt": {
     "url": "https://tibo.dog/data/v1/text/pt.json",
-    "bytes": 77411,
-    "sha256": "65bebbc6768a78832e8d67e2c5fcb78b08b9f1632353ccb1451d81111b0aca5c"
+    "bytes": 78556,
+    "sha256": "8ee5d268c27465cd0089e0a02a51859dfb0150cef70f9726b17119059f06c7e2"
    },
    "tr": {
     "url": "https://tibo.dog/data/v1/text/tr.json",
-    "bytes": 80178,
-    "sha256": "770087a1788609dc5aeef72549d78cf5e0ec2cced5b90c8890c4aeca126cd16e"
+    "bytes": 81367,
+    "sha256": "fa6c569ed0a6058c83b966768c38a27b8f7390a897d9433df644d5f7e6f3a5ff"
    },
    "id": {
     "url": "https://tibo.dog/data/v1/text/id.json",
-    "bytes": 76812,
-    "sha256": "3af853775ec4b04433e5fe6ea46ba168be87dbda5cf7b1796aadd6ca0eca143f"
+    "bytes": 77995,
+    "sha256": "60fba78e0782e6e9d49ed9cad95e01f3ee95bb95da880fd9ff71404c4236605a"
    },
    "ru": {
     "url": "https://tibo.dog/data/v1/text/ru.json",
-    "bytes": 114832,
-    "sha256": "e28a181c8534a1a4473f9bd992c66fb0e5dd0c6698d45966afb89e0b930938cd"
+    "bytes": 116801,
+    "sha256": "76b509cf3f5957d724db0e2af9b8b3d20ada073f8cba517f3ad6bf94d05dec82"
    },
    "ms": {
     "url": "https://tibo.dog/data/v1/text/ms.json",
-    "bytes": 79452,
-    "sha256": "326b099d747a594ff9612842cd486ff12771fd7f6cd83ad8232bfa8ef3657a43"
+    "bytes": 80677,
+    "sha256": "5d51cac73268d9d4e2e091e6c3e60ab79e85612903e0ca32938ca0443fa7d1af"
    },
    "fil": {
     "url": "https://tibo.dog/data/v1/text/fil.json",
-    "bytes": 83682,
-    "sha256": "aa319be653bff61f860735d13b7181346fb5fc8395884d9da96b8a81f0a8a48d"
+    "bytes": 84932,
+    "sha256": "865f5d4c9ec627b6a3d795853b6a536182abcb03f27913d2ab995ae1769a8a43"
    },
    "mr": {
     "url": "https://tibo.dog/data/v1/text/mr.json",
-    "bytes": 150540,
-    "sha256": "83561d22d2f67e1accd8b022109895dbee2a5fb21d364f935a55f8533011a0db"
+    "bytes": 153191,
+    "sha256": "7790af06375c65dee6fc5283339c38f9e6e088f7c8c745f4e0a81a96abb20ab0"
    },
    "vi": {
     "url": "https://tibo.dog/data/v1/text/vi.json",
-    "bytes": 85009,
-    "sha256": "2cbffd0730bbf3eb76944a872968e9e54d24b595e245fa0957359aaa15bf185e"
+    "bytes": 86321,
+    "sha256": "451094c3b6c0d705662a2ec29d5d35d8d0adbc7007bfeb720237c650d4f0a3ee"
    },
    "te": {
     "url": "https://tibo.dog/data/v1/text/te.json",
-    "bytes": 158484,
-    "sha256": "f2dc5c7d4c67a8f2cd75f28abb68eefda814b41b7829e2f6d343081c919c93dc"
+    "bytes": 161042,
+    "sha256": "21ff4f4c153bc7caef6bea1294dd02037a393bebe05d982e372e0fe29b1306b1"
    },
    "ta": {
     "url": "https://tibo.dog/data/v1/text/ta.json",
-    "bytes": 172350,
-    "sha256": "3c2be900b3285e6d7f26303aafc246679e8f0543ad03f6351849bf815401527a"
+    "bytes": 175373,
+    "sha256": "c3991756a2378aed57164d323a4169b0ddd9dc8de21e266a20cc532406552f0f"
    },
    "bn": {
     "url": "https://tibo.dog/data/v1/text/bn.json",
-    "bytes": 147314,
-    "sha256": "e5ed6887a774ab5464533dcc34bb1d4fe435556a466f85bbd4d43d1309d66401"
+    "bytes": 149716,
+    "sha256": "75b6d4a6e62ee9591afa2d8b25843238305ea8d197f9301014db51ddfb262911"
    },
    "th": {
     "url": "https://tibo.dog/data/v1/text/th.json",
-    "bytes": 142170,
-    "sha256": "7a586d693037389d32aaa7133cf99d0518e2af3cdb8408e0e0aa5cd35a2db20b"
+    "bytes": 144533,
+    "sha256": "7b9cd0185aeddbdb26094ac1598da59ee637f6d28c293ff85b0c7d6778401aad"
    },
    "ha": {
     "url": "https://tibo.dog/data/v1/text/ha.json",
-    "bytes": 80051,
-    "sha256": "9320ab116a44eebdda6eec2db5eeb49e58ee7407c47aa526fc3ae0246a70561b"
+    "bytes": 81326,
+    "sha256": "91e6e616853dad2da8d7aa5082144731729f785e9f7b29d50fdcb2f51a28fbb1"
    },
    "pcm": {
     "url": "https://tibo.dog/data/v1/text/pcm.json",
-    "bytes": 73538,
-    "sha256": "f711c098414248421b14f2fec01c7656a1ce6aaa7f39ff3b9953b88400fd4045"
+    "bytes": 74679,
+    "sha256": "0df4556fbae1efa919734027de051ff53351bd1b2aea391a18827d5323c70755"
    },
    "ar": {
     "url": "https://tibo.dog/data/v1/text/ar.json",
-    "bytes": 96797,
-    "sha256": "34be3dd196320d52fe793919cef86411c2f6e981e221a9b30fb147aa51b72fd3"
+    "bytes": 98403,
+    "sha256": "2c1ccb10ebd72ad499e6b0119644f5ccd3bc4e1075c616071f387fb9f5c12852"
    },
    "fa": {
     "url": "https://tibo.dog/data/v1/text/fa.json",
-    "bytes": 112995,
-    "sha256": "13b995c125032a9207443a569cac1d6220e381f10bfc4c1176c8d75da0ce90c5"
+    "bytes": 114809,
+    "sha256": "e463e0bc0e3e4556bc43cee16da421e3edeb5dca75f9522d6610d41daae0ea29"
    },
    "he": {
     "url": "https://tibo.dog/data/v1/text/he.json",
-    "bytes": 95897,
-    "sha256": "b44bfb77d83d0ebb80a74a0c0eec3c062b6fbcf278f30a20247b5b0207190016"
+    "bytes": 97337,
+    "sha256": "9e7335760df693088ca943c754afc042bb7ae711ab8ddbac410b48de9053ea53"
    },
    "ur": {
     "url": "https://tibo.dog/data/v1/text/ur.json",
-    "bytes": 109132,
-    "sha256": "a6da6e4c42bc4a78da1a5a4b367adb474f521caaa1498f625bc387196cc1a809"
+    "bytes": 111030,
+    "sha256": "1b80a4cfb90496e8a4f2e526fea94701da8c56afb8699147d6417d1729fee50d"
    }
   }
  }

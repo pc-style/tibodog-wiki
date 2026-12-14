@@ -932,6 +932,15 @@
  "content.event.strike.name": [
   "Strike"
  ],
+ "content.gear.blue-ribbon-breeches.desc": [
+  "Each summon weapon merges its extra copies into a giant. For every copy it replaces, the giant hits as hard as that copy, attacks 25% faster (up to 7 copies), pierces one more pest and grows 25%, up to twice its size. A new golem, decoy or husk can arrive while the last one still stands."
+ ],
+ "content.gear.blue-ribbon-breeches.name": [
+  "Blue-Ribbon Breeches"
+ ],
+ "content.gear.blue-ribbon-breeches.where": [
+  "In gear drops from Open World runs and Dailies, in the legs slot."
+ ],
  "content.gear.bog-witch-chest.name": [
   "Witch's Robe"
  ],
@@ -961,6 +970,15 @@
  ],
  "content.gear.chronomancer-legs.name": [
   "Sandfall Skirt"
+ ],
+ "content.gear.churners-clogs.desc": [
+  "After a kill, a hot spot of churned butter blooms near Tibo every 10 seconds and lasts 7 seconds. While he stands in it, his weapons deal 65% more damage."
+ ],
+ "content.gear.churners-clogs.name": [
+  "Churner's Clogs"
+ ],
+ "content.gear.churners-clogs.where": [
+  "In gear drops from Open World runs and Dailies, in the boots slot."
  ],
  "content.gear.colander-helm.name": [
   "Colander Helm"
@@ -1263,6 +1281,15 @@
  ],
  "content.gear.siege-warden-legs.name": [
   "Bulwark Tassets"
+ ],
+ "content.gear.skim-oil-boots.desc": [
+  "Each pest Tibo dashes through takes 0.4 seconds off the weapon with the longest cooldown left, up to 4 seconds a dash. Reset Button still waits at least 15 seconds between uses."
+ ],
+ "content.gear.skim-oil-boots.name": [
+  "Skim-Oil Boots"
+ ],
+ "content.gear.skim-oil-boots.where": [
+  "In gear drops from Open World runs and Dailies, in the boots slot."
  ],
  "content.gear.space-farmer-boots.name": [
   "Space Boots"
