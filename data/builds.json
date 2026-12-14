@@ -3035,5 +3035,16 @@
   "updated": "2026-12-14T08:56:40Z",
   "changes": "Three new legendaries drop in Open World and Dailies: Churner's Clogs (butter hot spot, ×1.65 weapon damage), Skim-Oil Boots (dashing through pests trims cooldowns) and Blue-Ribbon Breeches (summons merge into one giant). Four new journal notes; eight get dates.",
   "evidence": "Source: sim adds churners-clogs/skim-oil-boots/blue-ribbon-breeches in drop pool 2 (Short-Order Whites pool 1) with hotSpot (10 s/7 s, r32, 50-90 units, weapon damage x1.65), skimCooldown (0.4 s per pest per dash, 4 s cap, longest-cooldown weapon, Reset Button 15 s floor kept and fire-guarded) and giantSummons (n extra copies: damage x(1+n), rate x(1+0.25 min(n,7)), +n pierce, area x min(2,1+0.25n), amount 1; one live turret per weapon; sprout squads store timed copies; Mortar burst excludes giant growth). Legendary state exists only with one of these worn and content on, so summons are unchanged otherwise. Render gains ringless flag (calm-burst-rings); hitbox outline table moved to new hitbox chunk unchanged. Journal: 4 notes added to next, 8 graduate unchanged to 2026-12-13/5b84a31 (times in journal-audit); live full/panel 559 records matched (shadow 2026-12-14T08-42-12-124Z-53ef7601). 20 quotes re-cited (renames by unique context; turret/sprout quotes to new code). Read from source, not played. Session a944a6c7."
+ },
+ {
+  "seen": "2026-12-14",
+  "main": "main-1CBq25Y4.js",
+  "boot": "boot-1BZJRi0v.js",
+  "sim": "sim-1DOa2s0-.js",
+  "commit": "e4b0e6b090c9",
+  "status": "reviewed",
+  "updated": "2026-12-14T18:51:34Z",
+  "changes": "Comet Scythe and Eclipse Scythe now draw a dim crescent under each blade, as wide as the area it hits. Drawing only; no gameplay change. One new journal note; four get dates.",
+  "evidence": "Source: sim and boot 0 hunks; registry, text, config and icons identical. draw.hot adds a crescent pass under each cometScythe blade, radius size x area (the sim collision radius l=n.size*r.area), skipped at zero effects opacity; scene adds crescentRadius 17.5/23.5 and reach clip lookups; fx atlas grows 704->768 px for comet reach and eclipse reach/moon-reach frames. Other changed chunks are import-graph hash changes (0 hunks) plus the journal. Journal: scythe-reach added to next (shown as e4b0e6b); 4 next notes graduate unchanged to 2026-12-14/19cdffc (times in journal-audit). Shadow full/panel 560 records matched (2026-12-14T18-43-54-874Z-bc67215e); live panel checked. 2572 quotes re-cited by the updater (renames). Read from source, not played. Session 75680817."
  }
 ]

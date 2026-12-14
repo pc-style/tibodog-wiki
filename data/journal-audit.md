@@ -1818,3 +1818,27 @@ Original publication times of the graduated notes (UTC):
 - graphics-stop-restarts-lighter (OO01Wk): 2026-12-13 09:41 → 2026-12-13/5b84a31
 
 Reproducible evidence: shadow `2026-12-14T08-42-12-124Z-53ef7601`, worker session `a944a6c7-cd01-4326-b53e-0ec852ee88a8`, event `89c0197f-f788-43be-98d4-d473a0ceb993`.
+
+## Build 278: one new note, and four next notes get dates
+
+`main-1D6IwS6S.js` → `main-1CBq25Y4.js` (game commit `e4b0e6b090c9`) adds one note to the current undated **next** group, which the panel shows as **December 14 / e4b0e6b** ("Your version"): `scythe-reach` (WkDEW3, fix, published `2026-12-12T19:09`). Its publication time predates its code: the crescent pass in `draw.hot` and the `reach`/`moon-reach` atlas frames are absent from every build 277 asset and first appear in build 278.
+
+The four notes that were in **next** move, with unchanged id, kind and wording, into a new dated group **2026-12-14 / 19cdffc**. No note was removed or reworded. The official group date is not when a mechanic first appeared; source introduction stays in the build 277 entry.
+
+Matching source changes: `draw.hot` draws a crescent under each Comet Scythe and Eclipse Scythe blade with radius `size × area`, the same radius the sim's blade collision uses; `scene` adds `crescentRadius` and the reach clip lookups, and the fx atlas grows from 704 to 768 px tall. `sim` and `boot` have no logic changes.
+
+The importer's shadow run collected the full journal and every expanded panel date in display order: 560 notes, 28 dates, 192 codes, with full-page and panel records matching. The live tibo.dog panel was also opened and shows `scythe-reach` under e4b0e6b and the four graduated notes under 19cdffc, five on December 14.
+
+- Old journal: https://tibo.dog/assets/changelog-panel-1AE2_4w-.js — SHA-256 `06bd759c4c5e1a4c4299150d653ec3cd032283eef7e8b641e3dd0568147c53d5`.
+- Current journal: https://tibo.dog/assets/changelog-panel-1BRWphu3.js — SHA-256 `29af6ba11e0f7e2ae058a40aa3fd83ecfd1c5e65c1f0b137ac5631355bbd194c`.
+- Current archive manifest: https://tibodog-game-detector.pcstyle.workers.dev/archive/main-1CBq25Y4.js/manifest.json — SHA-256 `17429508a7de5f9bec8f13cef73b00e638e3fcbb1baa049f7a6466fbb176f232`; archived at `2026-12-14T18:42:22.413Z`.
+- Full journal captured `2026-12-14T18:43:58.364Z`, HTML SHA-256 `88c208dd3b705873558a74f3709d1e2089f1c4cbc67df2bd44fa434f379b837d`.
+
+Original publication times of the graduated notes (UTC):
+
+- three-legendaries (WnSZ8y): 2026-11-25 21:20 → 2026-12-14/19cdffc
+- evolution-crest-icon (cfgg6l): 2026-12-12 15:26 → 2026-12-14/19cdffc
+- calm-potato-landings (rVVNMq): 2026-12-13 07:12 → 2026-12-14/19cdffc
+- calm-burst-rings (NFVWqi): 2026-12-13 15:28 → 2026-12-14/19cdffc
+
+Reproducible evidence: shadow `2026-12-14T18-43-54-874Z-bc67215e`, worker session `75680817-c69a-4019-baae-320f5e0b3cbc`.
