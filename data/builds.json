@@ -3046,5 +3046,16 @@
   "updated": "2026-12-14T18:51:34Z",
   "changes": "Comet Scythe and Eclipse Scythe now draw a dim crescent under each blade, as wide as the area it hits. Drawing only; no gameplay change. One new journal note; four get dates.",
   "evidence": "Source: sim and boot 0 hunks; registry, text, config and icons identical. draw.hot adds a crescent pass under each cometScythe blade, radius size x area (the sim collision radius l=n.size*r.area), skipped at zero effects opacity; scene adds crescentRadius 17.5/23.5 and reach clip lookups; fx atlas grows 704->768 px for comet reach and eclipse reach/moon-reach frames. Other changed chunks are import-graph hash changes (0 hunks) plus the journal. Journal: scythe-reach added to next (shown as e4b0e6b); 4 next notes graduate unchanged to 2026-12-14/19cdffc (times in journal-audit). Shadow full/panel 560 records matched (2026-12-14T18-43-54-874Z-bc67215e); live panel checked. 2572 quotes re-cited by the updater (renames). Read from source, not played. Session 75680817."
+ },
+ {
+  "seen": "2026-12-15",
+  "main": "main-1DCOZWO_.js",
+  "boot": "boot-1CzW1Nlh.js",
+  "sim": "sim-1BWrooEW.js",
+  "commit": "1feea1113c6d",
+  "status": "reviewed",
+  "updated": "2026-12-15T03:17:54Z",
+  "changes": "Comet Scythe and Eclipse Scythe blades now have a dark outline and draw over the crowd and other effects, so they are easier to see. Drawing only; no gameplay change. One new journal note; scythe-reach gets its date.",
+  "evidence": "Source: sim and boot 0 hunks; registry, text, config and icons identical. draw.hot draws each cometScythe blade (Comet and Eclipse) as near-black unlit copies shifted 1 px in 4 directions (2 px in 12 below 1.5 CSS px/unit), then the blade, and moves them to a new scene overActors layer (renderOrder 2.835, depthTest off, Tibo stencil mask). Other changed chunks are import-graph hash changes (0 hunks) plus the journal. Journal: scythe-outline added to next (shown as 1feea11); scythe-reach graduates unchanged to 2026-12-14/e4b0e6b. Shadow full/panel 561 records matched (2026-12-15T03-12-02-277Z-75f7d824); live panel identical. Read from source, not played. Session 53b89b86."
  }
 ]

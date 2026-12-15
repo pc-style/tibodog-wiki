@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "game": {
-  "version": "e4b0e6b",
-  "commit": "e4b0e6b090c9e5311d1f4f3ea8792e3184672b84"
+  "version": "1feea11",
+  "commit": "1feea1113c6de1c920cb39a29011bc3056ed9b0b"
  },
  "simVersion": "14e4574312aeb958",
  "locales": [
@@ -70726,7 +70726,7 @@
   "index": {
    "url": "https://tibo.dog/data/v1/index.json",
    "bytes": 18988,
-   "sha256": "3cae899a1c41a8025dfc3d2442f4ea78015f7e394a56344e0c0f9ab4a42da0a8"
+   "sha256": "a13d782fda77bb18f14024bc261c7f234d1d3dc0434350e1523716103d11b5c7"
   },
   "locales": {
    "en": {

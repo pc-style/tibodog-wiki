@@ -1842,3 +1842,24 @@ Original publication times of the graduated notes (UTC):
 - calm-burst-rings (NFVWqi): 2026-12-13 15:28 → 2026-12-14/19cdffc
 
 Reproducible evidence: shadow `2026-12-14T18-43-54-874Z-bc67215e`, worker session `75680817-c69a-4019-baae-320f5e0b3cbc`.
+
+## Build 279: one new note, and scythe-reach gets its version code
+
+`main-1CBq25Y4.js` → `main-1DCOZWO_.js` (game commit `1feea1113c6d`) adds one note to the undated **next** group: `scythe-outline` (2fjmAO, fix, published `2026-12-15T01:14`). The panel shows it as **1feea11** under **December 14**, the same day heading as the older codes. The outline pass in `draw.hot` and the `overActors` layer in `scene` are absent from every build 278 asset and first appear in this build.
+
+`scythe-reach` (WkDEW3) leaves **next** with unchanged id, kind and wording and becomes the dated group **2026-12-14 / e4b0e6b**, shown beside 19cdffc under December 14. No note was removed or reworded. Its original publication time was `2026-12-12T19:09`; its source introduction stays in the build 278 entry.
+
+Matching source changes: `draw.hot` draws near-black, unlit copies of each Comet Scythe and Eclipse Scythe blade shifted 1 sprite pixel in 4 directions (2 pixels in 12 directions below 1.5 CSS pixels per world unit), then the blade, and moves them to `overActors`. `scene` adds that layer at render order 2.835 with depth testing off and Tibo's stencil mask. `sim` and `boot` have no logic changes; registry, text, config and icons are identical.
+
+The importer's shadow run collected the full journal and every expanded panel date in display order: 561 notes, 28 dates, 193 codes, with full-page and panel records matching. The live tibo.dog panel (serving `main-1DCOZWO_.js`) was captured afterwards with every date expanded, and its 561 rows and 28 dates are identical to the archived panel capture.
+
+- Old journal: https://tibo.dog/assets/changelog-panel-1BRWphu3.js — SHA-256 `29af6ba11e0f7e2ae058a40aa3fd83ecfd1c5e65c1f0b137ac5631355bbd194c`.
+- Current journal: https://tibo.dog/assets/changelog-panel-1C0BiMNW.js — SHA-256 `960133bce3f73567ecf3e9e4641d96a9b089f1c2171bbbf606dec27ba631eba0`.
+- Current archive manifest: https://tibodog-game-detector.pcstyle.workers.dev/archive/main-1DCOZWO_.js/manifest.json — SHA-256 `8a40ff14d127e85a7c5d88badc53c2599b4f14135df77a67b206bcfbb0893908`; archived at `2026-12-15T03:04:21.877Z`.
+- Full journal captured `2026-12-15T03:12:09.238Z`, HTML SHA-256 `a200800ded0837422d9de55ed58a54168e507bf28dd0d156409411b1b8c34fb6`.
+
+Original publication time of the graduated note (UTC):
+
+- scythe-reach (WkDEW3): 2026-12-12 19:09 → 2026-12-14/e4b0e6b
+
+Reproducible evidence: shadow `2026-12-15T03-12-02-277Z-75f7d824`, worker session `53b89b86-f825-490f-a336-f7a13184e5b5`.
