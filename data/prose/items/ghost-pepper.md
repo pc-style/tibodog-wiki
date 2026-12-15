@@ -1,12 +1,12 @@
 ## Overview
 
-Ghost Pepper is a Rare item that extends Tibo's dash invulnerability. A dash lasts 9 ticks (0.15 s), and Tibo cannot be hit during it. Ghost Pepper keeps him untouchable for another 0.15 s after the dash ends, which doubles the safe window to 0.30 s. <small>[sim-1BWrooEW.js: `t.dashShield[n]=e.cfg.dash.ticks+function(e){return Math.round(60*e.loadout.stats.dashGraceSec)}(e)`]</small>
+Ghost Pepper is a Rare item that extends Tibo's dash invulnerability. A dash lasts 9 ticks (0.15 s), and Tibo cannot be hit during it. Ghost Pepper keeps him untouchable for another 0.15 s after the dash ends, which doubles the safe window to 0.30 s. <small>[sim-18gkVvl8.js: `t.dashShield[n]=e.cfg.dash.ticks+function(e){return Math.round(60*e.loadout.stats.dashGraceSec)}(e)`]</small>
 
 You can only hold one copy. After you pick it up, it leaves the item pool. It has weight 6 out of 131 among Rare items, about 0.46% of item rolls at luck 0 with the full pool eligible and no weapon-catalyst weight bonuses. It has no evolution.
 
 ## How it works
 
-The dash shield is checked before the dodge roll and has the same exception: neither one stops damage from biome terrain or hazard pools ([Stats](/stats#dodge)). <small>[sim-1BWrooEW.js: `e.over||!r&&lp(e))return!1`]</small> <small>[sim-1BWrooEW.js: `if(!r&&c.evasion>0&&e.rng.chance(c.evasion))`]</small>
+The dash shield is checked before the dodge roll and has the same exception: neither one stops damage from biome terrain or hazard pools ([Stats](/stats#dodge)). <small>[sim-18gkVvl8.js: `e.over||!r&&lp(e))return!1`]</small> <small>[sim-18gkVvl8.js: `if(!r&&c.evasion>0&&e.rng.chance(c.evasion))`]</small>
 
 ## Tips
 

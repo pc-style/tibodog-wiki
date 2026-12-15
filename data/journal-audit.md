@@ -1863,3 +1863,24 @@ Original publication time of the graduated note (UTC):
 - scythe-reach (WkDEW3): 2026-12-12 19:09 → 2026-12-14/e4b0e6b
 
 Reproducible evidence: shadow `2026-12-15T03-12-02-277Z-75f7d824`, worker session `53b89b86-f825-490f-a336-f7a13184e5b5`.
+
+## Build 280: one new note, and scythe-outline gets its version code
+
+`main-1DCOZWO_.js` → `main-13EmmHjY.js` (game commit `e8aec919759d`) adds one note to the undated **next** group: `golden-harvest-fewer-clouds` (RC2e4G, fix, about weapon `golden-harvest`, published `2026-12-15T12:18`). The panel shows it as **e8aec91** under **December 14**, the same day heading as the older codes. The `strikePuffEvery` look field in `start-rows` and the stepped explosion-cloud loop in `scene` are absent from every build 279 asset and first appear in this build.
+
+`scythe-outline` (2fjmAO) leaves **next** with unchanged id, kind and wording and becomes the dated group **2026-12-14 / 1feea11**, shown beside e4b0e6b and 19cdffc under December 14. No note was removed or reworded. Its original publication time was `2026-12-15T01:14`; its source introduction stays in the build 279 entry.
+
+Matching source changes: `start-rows` adds `strikePuffEvery:3` to the Golden Harvest look entry only. `scene` maps that field per weapon, stores it per strike zone, and draws only every third explosion cloud of those blasts; strikes without the field, including Potato Rain, still draw every cloud. `sim` and `boot` have no logic changes; registry, text, config and icons are identical.
+
+The importer's shadow run collected the full journal and every expanded panel date in display order: 562 notes, 28 dates, 194 codes, with full-page and panel records matching. The live tibo.dog panel (serving `main-13EmmHjY.js`) was captured at `2026-12-15T19:39:49Z` with every date expanded, and its 562 rows and 28 dates match `data/changelog.json` in display order.
+
+- Old journal: https://tibo.dog/assets/changelog-panel-1C0BiMNW.js — SHA-256 `960133bce3f73567ecf3e9e4641d96a9b089f1c2171bbbf606dec27ba631eba0`.
+- Current journal: https://tibo.dog/assets/changelog-panel-1D5XYc0q.js — SHA-256 `272eeb513e8b1434447277fb48164b040fab6ce1f09b91bb6579c936d4e7d6c8`.
+- Current archive manifest: https://tibodog-game-detector.pcstyle.workers.dev/archive/main-13EmmHjY.js/manifest.json — SHA-256 `63651795d2c220fb951782596d4eabdbac69751cd4732d02be8029f1dee8b5d7`; archived at `2026-12-15T19:32:21.394Z`.
+- Full journal captured `2026-12-15T19:35:24.033Z`, HTML SHA-256 `10e4b24d2aab954cb3f1dbfb54273e447787c580244be324694e77f432af064b`.
+
+Original publication time of the graduated note (UTC):
+
+- scythe-outline (2fjmAO): 2026-12-15 01:14 → 2026-12-14/1feea11
+
+Reproducible evidence: shadow `2026-12-15T19-35-16-892Z-31e6a15a`, worker session `5887499b-88a9-45fc-8c7b-935f4df644e4`.
