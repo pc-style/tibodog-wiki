@@ -3079,5 +3079,16 @@
   "updated": "2026-12-15T21:48:02Z",
   "changes": "A big Magnet pull now draws at most 80 coins and gems at once, and the rest fade out, so the screen flickers less. Drawing only; every pickup is still collected. One new journal note; the Golden Harvest note gets its date.",
   "evidence": "Source: sim and boot 0 hunks; registry, text, config and icons identical. Only scene changed besides journal chunks: pulled on-screen gems/coins beyond 20 full-effect plus 60 dimmed (previously all extras dimmed) get a new role that fades opacity to 0 over 0.2 s; simulation and collection untouched. Journal: thinner-magnet-pull added to next (shown as 29817d3); golden-harvest-fewer-clouds graduates unchanged to 2026-12-15/e8aec91. Shadow full/panel passed (2026-12-15T21-42-02-856Z-30365b63). Read from source, not played. Session 1fce80f4."
+ },
+ {
+  "seen": "2026-12-15",
+  "main": "main-1BAKTVn8.js",
+  "boot": "boot-1CB7zyvF.js",
+  "sim": "sim-1D1AWC1C.js",
+  "commit": "06041520f333",
+  "status": "reviewed",
+  "updated": "2026-12-15T23:49:56Z",
+  "changes": "Golden Harvest strikes now fade when the screen is crowded with them: past 40 waiting to land, new ones are drawn fainter, down to 25% at 120. Drawing only; damage is unchanged. One new journal note.",
+  "evidence": "Source: sim and boot 0 hunks; registry, text, config and icons identical. start-rows turns golden-harvest strikePuffEvery:3 into strike:{puffEvery:3,crowdedOpacity:.25}, the only crowdedOpacity. scene keeps a 1.5 s running count of live Golden Harvest strike zones (look -1) and gives each new zone, and the blast at its spot, opacity 1-0.75*clamp((count-40)/80); marks, blasts, clouds and smoke use it. Other changed chunks are import-graph hash changes plus journal translations. Journal: golden-harvest-crowd-fade added to next, no graduation. Measured (play.mjs, seeds s1-s3, 60 s, god): GH alone peaked at count 16; with Sprouting Eyes/GPU/Slow Cooker 5 peaked at 29, so solo runs did not fade. Moved shell and save-code-panel citations rewritten. Session b1b55039."
  }
 ]
