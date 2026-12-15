@@ -6,10 +6,10 @@ You get it from a level-up card. Every level only lowers the cooldown, from 90 s
 
 ## How it works
 
-- **What counts as around Tibo.** Pests and bosses are hit if they overlap the 320 × 320 play area centred on Tibo (`view.playWidth` and `playHeight` in the config). Pests further out are not affected, even when a wide screen shows them. Since build `main-1BASNlUb` the card says "around you" instead of "on screen", and the ring ends where the clearing stops. <small>[sim-18gkVvl8.js: `function Fp(e,t,n,r){return Math.abs(t-Np(e))<=e.field.width/2+r&&Math.abs(n-Pp(e))<=e.field.height/2+r}`]</small>
-- **Pests.** Every pest in range is killed outright, whatever its HP. Killed pests drop nothing except the chest an elite carries, so you lose the XP, gold, rerolls and banishes they would have dropped. <small>[sim-18gkVvl8.js: `t.has(r,M.NoDrops)?aO(e,r):(rO(e,r)`]</small>
-- **Bosses.** Each boss in range takes 5% of its max HP (`reset.bossHitFraction`). This hit cannot bring a boss below 1 HP. <small>[sim-18gkVvl8.js: `e.attack.damage=r.bossHitFraction*(n.bossHitMult??1)`]</small>
-- **Pickups.** Each pickup in the play area is erased unless it passes a save roll. The save chance is 15% plus half of Tibo's luck, up to 95%. Some special pickups are exempt. <small>[sim-18gkVvl8.js: `Math.min(.95,e.cfg.reset.dropSaveChance+.5*e.loadout.stats.luck)`]</small>
+- **What counts as around Tibo.** Pests and bosses are hit if they overlap the 320 × 320 play area centred on Tibo (`view.playWidth` and `playHeight` in the config). Pests further out are not affected, even when a wide screen shows them. Since build `main-1BASNlUb` the card says "around you" instead of "on screen", and the ring ends where the clearing stops. <small>[sim-1CwnFzf2.js: `function Fp(e,t,n,r){return Math.abs(t-Np(e))<=e.field.width/2+r&&Math.abs(n-Pp(e))<=e.field.height/2+r}`]</small>
+- **Pests.** Every pest in range is killed outright, whatever its HP. Killed pests drop nothing except the chest an elite carries, so you lose the XP, gold, rerolls and banishes they would have dropped. <small>[sim-1CwnFzf2.js: `t.has(r,M.NoDrops)?aO(e,r):(rO(e,r)`]</small>
+- **Bosses.** Each boss in range takes 5% of its max HP (`reset.bossHitFraction`). This hit cannot bring a boss below 1 HP. <small>[sim-1CwnFzf2.js: `e.attack.damage=r.bossHitFraction*(n.bossHitMult??1)`]</small>
+- **Pickups.** Each pickup in the play area is erased unless it passes a save roll. The save chance is 15% plus half of Tibo's luck, up to 95%. Some special pickups are exempt. <small>[sim-1CwnFzf2.js: `Math.min(.95,e.cfg.reset.dropSaveChance+.5*e.loadout.stats.luck)`]</small>
 - **Bullets.** All enemy bullets are removed.
 - **Timing.** It fires as soon as it is off cooldown while any pest or boss is alive. Gaining a level resets its cooldown to zero, so it fires straight away after each level-up. Cooldown reduction cannot take it below 15 s (`reset.minCooldownSec`), and amount bonuses do not affect it.
 

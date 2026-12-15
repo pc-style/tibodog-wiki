@@ -3068,5 +3068,16 @@
   "updated": "2026-12-15T19:41:14Z",
   "changes": "Golden Harvest blasts now show about a third as many explosion clouds, so the screen flashes less. Drawing only; damage, blast size and gold are unchanged. One new journal note; scythe-outline gets its date.",
   "evidence": "Source: sim and boot 0 hunks; registry, text, config and icons identical. start-rows adds strikePuffEvery:3 to the golden-harvest look entry only; scene reads it per strike zone and steps the explosion-cloud loop by it (1st, 4th, 7th...), so other strikes, including Potato Rain, keep every cloud. Other changed chunks are import-graph hash changes plus journal translations. Journal: golden-harvest-fewer-clouds added to next (shown as e8aec91); scythe-outline graduates unchanged to 2026-12-14/1feea11. Shadow full/panel 562 records matched (2026-12-15T19-35-16-892Z-31e6a15a); live panel identical. Read from source, not played. Session 5887499b."
+ },
+ {
+  "seen": "2026-12-15",
+  "main": "main-1DoCNuo5.js",
+  "boot": "boot-1hSGsK7s.js",
+  "sim": "sim-1CwnFzf2.js",
+  "commit": "29817d362deb",
+  "status": "reviewed",
+  "updated": "2026-12-15T21:48:02Z",
+  "changes": "A big Magnet pull now draws at most 80 coins and gems at once, and the rest fade out, so the screen flickers less. Drawing only; every pickup is still collected. One new journal note; the Golden Harvest note gets its date.",
+  "evidence": "Source: sim and boot 0 hunks; registry, text, config and icons identical. Only scene changed besides journal chunks: pulled on-screen gems/coins beyond 20 full-effect plus 60 dimmed (previously all extras dimmed) get a new role that fades opacity to 0 over 0.2 s; simulation and collection untouched. Journal: thinner-magnet-pull added to next (shown as 29817d3); golden-harvest-fewer-clouds graduates unchanged to 2026-12-15/e8aec91. Shadow full/panel passed (2026-12-15T21-42-02-856Z-30365b63). Read from source, not played. Session 1fce80f4."
  }
 ]
