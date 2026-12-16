@@ -22,6 +22,8 @@ const TEXT_FIELDS = {
   shrine: ['label'], dailyWeather: ['name', 'desc'], gear: ['name', 'desc', 'where'],
   gearSet: ['name'], varietyPlace: ['name', 'desc', 'where'], setRule: ['label', 'desc'],
   rune: ['name', 'desc'], affix: ['name', 'desc', 'where'], trophy: ['name'],
+  // Powers an affixed elite leaves behind, keyed by its affix ID; no playable catalog.
+  grudge: ['name', 'desc'],
 };
 // Localization for these types may carry a `where` hint and may precede catalog registration.
 const SOURCE_BOUND = ['weapon', 'enemy', 'item', 'dog'];

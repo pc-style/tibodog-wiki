@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "game": {
-  "version": "0604152",
-  "commit": "06041520f3334721f5b89744b80fee7395b10969"
+  "version": "c5581f5",
+  "commit": "c5581f56b4d82cd8cba7ccc8125e94db8c5e63be"
  },
- "simVersion": "14e4574312aeb958",
+ "simVersion": "2cd41591d45eeae1",
  "locales": [
   {
    "tag": "en",
@@ -2767,6 +2767,28 @@
      "where": "On elites from 0:45."
     }
    },
+   "grudge": {
+    "rimed": {
+     "name": "Chilling Grudge",
+     "desc": "Slowed enemies take more weapon damage."
+    },
+    "scorching": {
+     "name": "Scorching Grudge",
+     "desc": "Burning pests burst when they die."
+    },
+    "snaring": {
+     "name": "Snaring Grudge",
+     "desc": "Dashes root the pests where they end."
+    },
+    "tugging": {
+     "name": "Tugging Grudge",
+     "desc": "Elite kills pull in pests and gems."
+    },
+    "wrathful": {
+     "name": "Wrathful Grudge",
+     "desc": "Affixed elite kills wake all four for 20 s."
+    }
+   },
    "trophy": {
     "amusing": {
      "name": "Belly Flop"
@@ -5377,6 +5399,28 @@
      "name": "牵引",
      "desc": "每5秒把Tibo拉向自己。冲刺可以摆脱拉扯。",
      "where": "0:45起出现在精英身上。"
+    }
+   },
+   "grudge": {
+    "rimed": {
+     "name": "刺骨宿怨",
+     "desc": "武器对减速敌人伤害更高。"
+    },
+    "scorching": {
+     "name": "灼热宿怨",
+     "desc": "燃烧的害虫死亡时会爆开。"
+    },
+    "snaring": {
+     "name": "束缚宿怨",
+     "desc": "冲刺结束处定住害虫。"
+    },
+    "tugging": {
+     "name": "牵引宿怨",
+     "desc": "击杀精英会拉来害虫和宝石。"
+    },
+    "wrathful": {
+     "name": "暴怒宿怨",
+     "desc": "击杀带词缀的精英，四种全部生效20秒。"
     }
    },
    "trophy": {
@@ -7991,6 +8035,28 @@
      "where": "0:45起出現在菁英身上。"
     }
    },
+   "grudge": {
+    "rimed": {
+     "name": "刺骨宿怨",
+     "desc": "武器對減速敵人傷害更高。"
+    },
+    "scorching": {
+     "name": "灼熱宿怨",
+     "desc": "燃燒的害蟲死亡時會爆開。"
+    },
+    "snaring": {
+     "name": "束縛宿怨",
+     "desc": "衝刺結束處定住害蟲。"
+    },
+    "tugging": {
+     "name": "牽引宿怨",
+     "desc": "擊殺菁英會拉來害蟲和寶石。"
+    },
+    "wrathful": {
+     "name": "暴怒宿怨",
+     "desc": "擊殺帶詞綴的菁英，四種全部生效20秒。"
+    }
+   },
    "trophy": {
     "amusing": {
      "name": "肚皮砸"
@@ -10601,6 +10667,28 @@
      "name": "引き寄せ",
      "desc": "5秒ごとにTiboを引き寄せる。ダッシュで逃れられる。",
      "where": "0:45以降のエリートに付く。"
+    }
+   },
+   "grudge": {
+    "rimed": {
+     "name": "極寒の遺恨",
+     "desc": "鈍った敵への武器ダメージが増える。"
+    },
+    "scorching": {
+     "name": "灼熱の遺恨",
+     "desc": "燃える害虫は倒れると破裂する。"
+    },
+    "snaring": {
+     "name": "拘束の遺恨",
+     "desc": "ダッシュの終点で害虫を縛る。"
+    },
+    "tugging": {
+     "name": "引き寄せの遺恨",
+     "desc": "エリート撃破で害虫とジェムを引き寄せる。"
+    },
+    "wrathful": {
+     "name": "憤怒の遺恨",
+     "desc": "特性持ちのエリート撃破で20秒間4つとも目覚める。"
     }
    },
    "trophy": {
@@ -13215,6 +13303,28 @@
      "where": "0:45부터 엘리트에게 붙습니다."
     }
    },
+   "grudge": {
+    "rimed": {
+     "name": "오한의 원한",
+     "desc": "느려진 적이 무기 피해를 더 받습니다."
+    },
+    "scorching": {
+     "name": "작열의 원한",
+     "desc": "불타는 해충은 죽을 때 터집니다."
+    },
+    "snaring": {
+     "name": "속박의 원한",
+     "desc": "대시가 끝난 곳의 해충을 묶습니다."
+    },
+    "tugging": {
+     "name": "끌어당김의 원한",
+     "desc": "정예를 처치하면 해충과 보석을 끌어옵니다."
+    },
+    "wrathful": {
+     "name": "분노의 원한",
+     "desc": "특성 정예를 처치하면 20초간 넷 다 깨어납니다."
+    }
+   },
    "trophy": {
     "amusing": {
      "name": "배치기"
@@ -15825,6 +15935,28 @@
      "name": "Arrastrador",
      "desc": "Tira de Tibo hacia sí cada 5 s. Un impulso escapa del tirón.",
      "where": "En élites desde 0:45."
+    }
+   },
+   "grudge": {
+    "rimed": {
+     "name": "Rencor gélido",
+     "desc": "Los enemigos frenados sufren más daño de armas."
+    },
+    "scorching": {
+     "name": "Rencor abrasador",
+     "desc": "Las plagas en llamas estallan al morir."
+    },
+    "snaring": {
+     "name": "Rencor atrapador",
+     "desc": "El impulso inmoviliza plagas donde acaba."
+    },
+    "tugging": {
+     "name": "Rencor arrastrador",
+     "desc": "Matar élites atrae plagas y gemas."
+    },
+    "wrathful": {
+     "name": "Rencor colérico",
+     "desc": "Matar una élite con rasgo: los cuatro por 20 s."
     }
    },
    "trophy": {
@@ -18439,6 +18571,28 @@
      "where": "0:45 से एलीट पर।"
     }
    },
+   "grudge": {
+    "rimed": {
+     "name": "ठिठुराती रंजिश",
+     "desc": "धीमे पड़े दुश्मन हथियारों से ज़्यादा डैमेज लेते हैं।"
+    },
+    "scorching": {
+     "name": "दहकती रंजिश",
+     "desc": "जलते कीट मरते ही फट जाते हैं।"
+    },
+    "snaring": {
+     "name": "जकड़ती रंजिश",
+     "desc": "डैश जहाँ रुके, वहाँ के कीट जकड़ जाते हैं।"
+    },
+    "tugging": {
+     "name": "खींचती रंजिश",
+     "desc": "एलीट मरे तो कीट और जेम खिंच आते हैं।"
+    },
+    "wrathful": {
+     "name": "क्रोधी रंजिश",
+     "desc": "ख़ास गुण वाला एलीट मरे तो चारों 20 से. जागें।"
+    }
+   },
    "trophy": {
     "amusing": {
      "name": "पेट के बल छपाक"
@@ -21049,6 +21203,28 @@
      "name": "Zerrend",
      "desc": "Zieht Tibo alle 5 s zu sich. Ein Spurt entkommt dem Sog.",
      "where": "Bei Elites ab 0:45."
+    }
+   },
+   "grudge": {
+    "rimed": {
+     "name": "Unterkühlender Groll",
+     "desc": "Verlangsamte Gegner erleiden mehr Waffenschaden."
+    },
+    "scorching": {
+     "name": "Sengender Groll",
+     "desc": "Brennende Schädlinge platzen beim Tod."
+    },
+    "snaring": {
+     "name": "Fesselnder Groll",
+     "desc": "Wo ein Spurt endet, sitzen Schädlinge fest."
+    },
+    "tugging": {
+     "name": "Zerrender Groll",
+     "desc": "Elite-Kills ziehen Schädlinge und Edelsteine an."
+    },
+    "wrathful": {
+     "name": "Zorniger Groll",
+     "desc": "Elite mit Merkmal besiegt: 20 s alle vier."
     }
    },
    "trophy": {
@@ -23663,6 +23839,28 @@
      "where": "Sur les élites dès 0:45."
     }
    },
+   "grudge": {
+    "rimed": {
+     "name": "Rancune glaçante",
+     "desc": "Les armes blessent plus les ennemis ralentis."
+    },
+    "scorching": {
+     "name": "Rancune brûlante",
+     "desc": "Les nuisibles en feu éclatent en mourant."
+    },
+    "snaring": {
+     "name": "Rancune entravante",
+     "desc": "La ruée entrave les nuisibles à l’arrivée."
+    },
+    "tugging": {
+     "name": "Rancune attractrice",
+     "desc": "Tuer une élite attire nuisibles et gemmes."
+    },
+    "wrathful": {
+     "name": "Rancune courroucée",
+     "desc": "Tuer une élite à trait éveille les quatre 20 s."
+    }
+   },
    "trophy": {
     "amusing": {
      "name": "Gros plat"
@@ -26273,6 +26471,28 @@
      "name": "Atratora",
      "desc": "Puxa o Tibo até ela a cada 5 s. Um impulso escapa do puxão.",
      "where": "Em elites a partir de 0:45."
+    }
+   },
+   "grudge": {
+    "rimed": {
+     "name": "Rancor Polar",
+     "desc": "Inimigos desacelerados levam mais dano de armas."
+    },
+    "scorching": {
+     "name": "Rancor Escaldante",
+     "desc": "Pragas em chamas explodem ao morrer."
+    },
+    "snaring": {
+     "name": "Rancor Aprisionante",
+     "desc": "O impulso prende as pragas onde termina."
+    },
+    "tugging": {
+     "name": "Rancor Atrator",
+     "desc": "Matar elites puxa pragas e gemas."
+    },
+    "wrathful": {
+     "name": "Rancor Furioso",
+     "desc": "Matar elite com traço desperta os quatro por 20 s."
     }
    },
    "trophy": {
@@ -28887,6 +29107,28 @@
      "where": "0:45'ten itibaren elitlerde."
     }
    },
+   "grudge": {
+    "rimed": {
+     "name": "Üşütücü Kin",
+     "desc": "Yavaşlayan düşman silahtan daha çok hasar alır."
+    },
+    "scorching": {
+     "name": "Kavurucu Kin",
+     "desc": "Yanan haşereler ölünce patlar."
+    },
+    "snaring": {
+     "name": "Tuzakçı Kin",
+     "desc": "Atılma, bittiği yerde haşereleri çiviler."
+    },
+    "tugging": {
+     "name": "Sürükleyen Kin",
+     "desc": "Elit öldürmek haşere ve mücevher çeker."
+    },
+    "wrathful": {
+     "name": "Öfkeli Kin",
+     "desc": "Özellikli seçkin ölünce dördü de 20 sn uyanır."
+    }
+   },
    "trophy": {
     "amusing": {
      "name": "Göbek Atlayışı"
@@ -31497,6 +31739,28 @@
      "name": "Menyeret",
      "desc": "Menarik Tibo ke arahnya tiap 5 dtk. Lesat melepaskannya dari tarikan.",
      "where": "Pada elite mulai 0:45."
+    }
+   },
+   "grudge": {
+    "rimed": {
+     "name": "Dendam Menggigilkan",
+     "desc": "Musuh yang melambat lebih sakit kena senjata."
+    },
+    "scorching": {
+     "name": "Dendam Membara",
+     "desc": "Hama terbakar meledak saat mati."
+    },
+    "snaring": {
+     "name": "Dendam Menjerat",
+     "desc": "Lesat menahan hama di titik akhirnya."
+    },
+    "tugging": {
+     "name": "Dendam Menyeret",
+     "desc": "Elite mati menarik hama dan permata."
+    },
+    "wrathful": {
+     "name": "Dendam Murka",
+     "desc": "Elite bersifat khusus mati: keempatnya aktif 20 dtk."
     }
    },
    "trophy": {
@@ -34111,6 +34375,28 @@
      "where": "У элиты с 0:45."
     }
    },
+   "grudge": {
+    "rimed": {
+     "name": "Леденящая злоба",
+     "desc": "Оружие сильнее ранит замедленных."
+    },
+    "scorching": {
+     "name": "Палящая злоба",
+     "desc": "Горящие вредители лопаются при смерти."
+    },
+    "snaring": {
+     "name": "Сковывающая злоба",
+     "desc": "Рывок сковывает вредителей там, где кончился."
+    },
+    "tugging": {
+     "name": "Притягивающая злоба",
+     "desc": "Смерть элиты стягивает вредителей и кристаллы."
+    },
+    "wrathful": {
+     "name": "Гневная злоба",
+     "desc": "Убит элитный со свойством: все четыре на 20 с."
+    }
+   },
    "trophy": {
     "amusing": {
      "name": "Плюх пузом"
@@ -36721,6 +37007,28 @@
      "name": "Menyeret",
      "desc": "Menarik Tibo kepadanya setiap 5 s. Pecutan memutuskan tarikan.",
      "where": "Pada elit mulai 0:45."
+    }
+   },
+   "grudge": {
+    "rimed": {
+     "name": "Dendam Menggigilkan",
+     "desc": "Musuh diperlahankan terima lebih kerosakan senjata."
+    },
+    "scorching": {
+     "name": "Dendam Membara",
+     "desc": "Perosak terbakar meletup apabila mati."
+    },
+    "snaring": {
+     "name": "Dendam Menjerat",
+     "desc": "Pecutan menahan perosak di titik tamatnya."
+    },
+    "tugging": {
+     "name": "Dendam Menyeret",
+     "desc": "Elit mati menarik perosak dan permata."
+    },
+    "wrathful": {
+     "name": "Dendam Murka",
+     "desc": "Membunuh elit bersifat khas mengaktifkan keempat-empatnya selama 20 s."
     }
    },
    "trophy": {
@@ -39335,6 +39643,28 @@
      "where": "Sa mga elite mula 0:45."
     }
    },
+   "grudge": {
+    "rimed": {
+     "name": "Nagpapaginaw na Galit",
+     "desc": "Mas masakit ang sandata sa mga pinabagal."
+    },
+    "scorching": {
+     "name": "Nagliliyab na Galit",
+     "desc": "Pumuputok pagkamatay ang nasusunog na peste."
+    },
+    "snaring": {
+     "name": "Nambibitag na Galit",
+     "desc": "Binibitag ng dash ang peste sa dulo nito."
+    },
+    "tugging": {
+     "name": "Nanghihilang Galit",
+     "desc": "Hinihila ng elite kill ang mga peste at gem."
+    },
+    "wrathful": {
+     "name": "Mabagsik na Galit",
+     "desc": "Kill sa elite na may taglay: gising ang apat 20 s."
+    }
+   },
    "trophy": {
     "amusing": {
      "name": "Bagsak-Tiyan"
@@ -41945,6 +42275,28 @@
      "name": "ओढणारा",
      "desc": "दर 5 सेकंदांनी Tibo ला स्वतःकडे ओढतो. डॅशने ओढीतून सुटका होते.",
      "where": "0:45 पासून एलिटवर."
+    }
+   },
+   "grudge": {
+    "rimed": {
+     "name": "गारठवणारे वैर",
+     "desc": "मंद झालेल्या शत्रूंना शस्त्रांचा जास्त डॅमेज लागतो."
+    },
+    "scorching": {
+     "name": "धगधगते वैर",
+     "desc": "जळते किडे मरताना फुटतात."
+    },
+    "snaring": {
+     "name": "जखडणारे वैर",
+     "desc": "डॅश संपतो तिथले किडे जखडले जातात."
+    },
+    "tugging": {
+     "name": "ओढणारे वैर",
+     "desc": "एलिट मेला की किडे आणि रत्ने ओढली जातात."
+    },
+    "wrathful": {
+     "name": "संतप्त वैर",
+     "desc": "गुण असलेला एलिट मेला की चारही 20 से. जागतात."
     }
    },
    "trophy": {
@@ -44559,6 +44911,28 @@
      "where": "Trên tinh anh từ 0:45."
     }
    },
+   "grudge": {
+    "rimed": {
+     "name": "Mối Hận Rét Buốt",
+     "desc": "Kẻ địch bị chậm chịu thêm sát thương vũ khí."
+    },
+    "scorching": {
+     "name": "Mối Hận Thiêu Đốt",
+     "desc": "Sâu bọ đang cháy nổ tung khi chết."
+    },
+    "snaring": {
+     "name": "Mối Hận Trói Buộc",
+     "desc": "Lướt trói sâu bọ ở điểm dừng."
+    },
+    "tugging": {
+     "name": "Mối Hận Lôi Kéo",
+     "desc": "Hạ tinh anh hút sâu bọ và ngọc lại."
+    },
+    "wrathful": {
+     "name": "Mối Hận Thịnh Nộ",
+     "desc": "Hạ tinh anh có đặc tính: cả bốn thức dậy 20 giây."
+    }
+   },
    "trophy": {
     "amusing": {
      "name": "Đập Bụng"
@@ -47169,6 +47543,28 @@
      "name": "లాగే",
      "desc": "5 సె కి ఒకసారి Tibo ని తన వైపు లాగుతుంది. డాష్ తో తప్పించుకోవచ్చు.",
      "where": "0:45 నుంచి ఎలైట్స్ పై."
+    }
+   },
+   "grudge": {
+    "rimed": {
+     "name": "వణికించే పగ",
+     "desc": "నెమ్మదించిన శత్రువులకు ఆయుధ నష్టం ఎక్కువ."
+    },
+    "scorching": {
+     "name": "మండించే పగ",
+     "desc": "మండే పురుగులు చనిపోగానే పేలతాయి."
+    },
+    "snaring": {
+     "name": "బంధించే పగ",
+     "desc": "డాష్ ముగిసిన చోట పురుగులు బంధించబడతాయి."
+    },
+    "tugging": {
+     "name": "లాగే పగ",
+     "desc": "ఎలైట్ చస్తే పురుగులు, జెమ్స్ లాగబడతాయి."
+    },
+    "wrathful": {
+     "name": "ఆగ్రహపు పగ",
+     "desc": "గుణమున్న ఎలైట్ చస్తే నాలుగూ 20 సె మేల్కొంటాయి."
     }
    },
    "trophy": {
@@ -49783,6 +50179,28 @@
      "where": "0:45 முதல் எலைட்களிடம்."
     }
    },
+   "grudge": {
+    "rimed": {
+     "name": "சில்லிடவைக்கும் வன்மம்",
+     "desc": "எதிரி மெதுவானால் ஆயுத டேமேஜ் கூடும்."
+    },
+    "scorching": {
+     "name": "தகிக்கும் வன்மம்",
+     "desc": "எரியும் பூச்சிகள் சாகும்போது வெடிக்கும்."
+    },
+    "snaring": {
+     "name": "கட்டிப்போடும் வன்மம்",
+     "desc": "டேஷ் முடியும் இடத்தில் பூச்சிகளைக் கட்டிப்போடும்."
+    },
+    "tugging": {
+     "name": "இழுக்கும் வன்மம்",
+     "desc": "எலைட் செத்தால் பூச்சி, ஜெம் இழுக்கப்படும்."
+    },
+    "wrathful": {
+     "name": "சினம் கொண்ட வன்மம்",
+     "desc": "குணமுள்ள எலைட் செத்தால் நான்கும் 20 வினாடி விழிக்கும்."
+    }
+   },
    "trophy": {
     "amusing": {
      "name": "வயிற்று அடி"
@@ -52393,6 +52811,28 @@
      "name": "আকর্ষী",
      "desc": "প্রতি 5 সেকেন্ডে Tibo-কে নিজের দিকে টানে। ড্যাশ দিলে ছাড়া পায়।",
      "where": "0:45 থেকে এলিটদের গায়ে।"
+    }
+   },
+   "grudge": {
+    "rimed": {
+     "name": "হাড়কাঁপানো আক্রোশ",
+     "desc": "ধীর হওয়া শত্রুরা অস্ত্রে বেশি ড্যামেজ খায়।"
+    },
+    "scorching": {
+     "name": "জ্বলন্ত আক্রোশ",
+     "desc": "জ্বলন্ত পোকারা মরলে ফেটে যায়।"
+    },
+    "snaring": {
+     "name": "আবদ্ধকারী আক্রোশ",
+     "desc": "ড্যাশ যেখানে থামে, পোকারা আটকে যায়।"
+    },
+    "tugging": {
+     "name": "আকর্ষী আক্রোশ",
+     "desc": "এলিট মারলে পোকা ও জেম টেনে আনে।"
+    },
+    "wrathful": {
+     "name": "ক্রুদ্ধ আক্রোশ",
+     "desc": "বিশেষ গুণের এলিট মারলে চারটিই 20 সে. জাগে।"
     }
    },
    "trophy": {
@@ -55007,6 +55447,28 @@
      "where": "พบในอีลีทตั้งแต่ 0:45"
     }
    },
+   "grudge": {
+    "rimed": {
+     "name": "ความแค้นหนาวสะท้าน",
+     "desc": "ศัตรูที่ช้าลงโดนอาวุธแรงขึ้น"
+    },
+    "scorching": {
+     "name": "ความแค้นแผดเผา",
+     "desc": "ศัตรูพืชที่ติดไฟจะระเบิดเมื่อตาย"
+    },
+    "snaring": {
+     "name": "ความแค้นพันธนาการ",
+     "desc": "แดชตรึงศัตรูพืชตรงจุดที่หยุด"
+    },
+    "tugging": {
+     "name": "ความแค้นกระชาก",
+     "desc": "ฆ่าอีลีทแล้วดูดศัตรูพืชกับเจมเข้ามา"
+    },
+    "wrathful": {
+     "name": "ความแค้นเดือดดาล",
+     "desc": "ฆ่าอีลีทมีลักษณะพิเศษ ปลุกทั้งสี่ 20 วินาที"
+    }
+   },
    "trophy": {
     "amusing": {
      "name": "พุงกระแทก"
@@ -57617,6 +58079,28 @@
      "name": "Mai Jawowa",
      "desc": "Yana jan Tibo zuwa gare shi a kowace 5 s. Zabura na kuɓutar da shi.",
      "where": "A kan gwaraza daga 0:45."
+    }
+   },
+   "grudge": {
+    "rimed": {
+     "name": "Ƙiyayya Mai Hunturu",
+     "desc": "Maƙiya masu rage gudu sun fi shan lahanin makami."
+    },
+    "scorching": {
+     "name": "Ƙiyayya Mai Ƙuna",
+     "desc": "Ƙwari masu ci da wuta na fashewa in sun mutu."
+    },
+    "snaring": {
+     "name": "Ƙiyayya Mai Tarko",
+     "desc": "Zabura na kama ƙwari a inda ta ƙare."
+    },
+    "tugging": {
+     "name": "Ƙiyayya Mai Jawowa",
+     "desc": "Kashe fitacce na jawo ƙwari da lu’u-lu’u."
+    },
+    "wrathful": {
+     "name": "Ƙiyayya Mai Fushi",
+     "desc": "Kashe fitacce mai siffa na tayar da huɗun 20 s."
     }
    },
    "trophy": {
@@ -60231,6 +60715,28 @@
      "where": "For elites from 0:45."
     }
    },
+   "grudge": {
+    "rimed": {
+     "name": "Harmattan Beef",
+     "desc": "Enemies wey don slow dey take more weapon damage."
+    },
+    "scorching": {
+     "name": "Burning Beef",
+     "desc": "Pests wey dey burn go burst when dem die."
+    },
+    "snaring": {
+     "name": "Trapping Beef",
+     "desc": "Rush dey hold di pests for where e end."
+    },
+    "tugging": {
+     "name": "Pulling Beef",
+     "desc": "Elite wey die dey pull pests and gems come."
+    },
+    "wrathful": {
+     "name": "Vex Beef",
+     "desc": "Special elite wey die go wake all four for 20 s."
+    }
+   },
    "trophy": {
     "amusing": {
      "name": "Belle Flop"
@@ -62841,6 +63347,28 @@
      "name": "ساحب",
      "desc": "يسحب Tibo نحوه كل 5 ث. الاندفاع يفلته من السحب.",
      "where": "لدى النخبة بدءًا من 0:45."
+    }
+   },
+   "grudge": {
+    "rimed": {
+     "name": "ضغينة قارسة",
+     "desc": "أسلحتك أشد على الأعداء المبطَّئين."
+    },
+    "scorching": {
+     "name": "ضغينة حارقة",
+     "desc": "الآفات المشتعلة تنفجر عند موتها."
+    },
+    "snaring": {
+     "name": "ضغينة مُقيِّدة",
+     "desc": "اندفاعك يثبّت الآفات حيث ينتهي."
+    },
+    "tugging": {
+     "name": "ضغينة ساحبة",
+     "desc": "قتل نخبوي يجذب الآفات والجواهر."
+    },
+    "wrathful": {
+     "name": "ضغينة غاضبة",
+     "desc": "قتل نخبوي بسمة يوقظ الأربع 20 ث."
     }
    },
    "trophy": {
@@ -65455,6 +65983,28 @@
      "where": "روی نخبه‌ها از 0:45."
     }
    },
+   "grudge": {
+    "rimed": {
+     "name": "کینه‌ی زمهریری",
+     "desc": "سلاح‌ها به دشمنان کندشده بیشتر آسیب می‌زنند."
+    },
+    "scorching": {
+     "name": "کینه‌ی سوزان",
+     "desc": "آفت‌های سوزان هنگام مرگ می‌ترکند."
+    },
+    "snaring": {
+     "name": "کینه‌ی دام‌گذار",
+     "desc": "خیز، آفت‌ها را در نقطه‌ی پایانش میخکوب می‌کند."
+    },
+    "tugging": {
+     "name": "کینه‌ی کشاننده",
+     "desc": "کشتن نخبه، آفت‌ها و جواهرها را جذب می‌کند."
+    },
+    "wrathful": {
+     "name": "کینه‌ی خشمگین",
+     "desc": "کشتن نخبه‌ی ویژه هر چهار را 20 ثانیه بیدار می‌کند."
+    }
+   },
    "trophy": {
     "amusing": {
      "name": "شیرجه‌ی شکمی"
@@ -68067,6 +68617,28 @@
      "where": "אצל עיליות מ־0:45."
     }
    },
+   "grudge": {
+    "rimed": {
+     "name": "טינה מצמררת",
+     "desc": "נשקים פוגעים יותר באויבים מואטים."
+    },
+    "scorching": {
+     "name": "טינה לוהטת",
+     "desc": "מזיקים בוערים מתפוצצים כשהם מתים."
+    },
+    "snaring": {
+     "name": "טינה לוכדת",
+     "desc": "זינוק מקבע מזיקים במקום שבו הוא נגמר."
+    },
+    "tugging": {
+     "name": "טינה גוררת",
+     "desc": "הריגת עילית מושכת מזיקים ואבני חן."
+    },
+    "wrathful": {
+     "name": "טינה זועמת",
+     "desc": "הריגת עילית עם תכונה מעירה את כל הארבע ל־20 שנ׳."
+    }
+   },
    "trophy": {
     "amusing": {
      "name": "פלופ בטן"
@@ -70674,9 +71246,31 @@
      "where": "0:45 سے ایلیٹ پر۔"
     },
     "tugging": {
-     "name": "کھینچنے والا",
+     "name": "مقناطیسی",
      "desc": "ہر 5 سیکنڈ Tibo کو اپنی طرف کھینچتا ہے۔ ڈیش اس کھنچاؤ سے بچا لیتا ہے۔",
      "where": "0:45 سے ایلیٹ پر۔"
+    }
+   },
+   "grudge": {
+    "rimed": {
+     "name": "ٹھٹھرانے والی رنجش",
+     "desc": "سست دشمنوں پر ہتھیاروں کا نقصان زیادہ۔"
+    },
+    "scorching": {
+     "name": "آتشیں رنجش",
+     "desc": "جلتے کیڑے مرتے ہی پھٹ جاتے ہیں۔"
+    },
+    "snaring": {
+     "name": "جکڑنے والی رنجش",
+     "desc": "ڈیش جہاں رکے وہاں کے کیڑے جکڑ جاتے ہیں۔"
+    },
+    "tugging": {
+     "name": "مقناطیسی رنجش",
+     "desc": "ایلیٹ مرے تو کیڑے اور نگینے کھنچ آتے ہیں۔"
+    },
+    "wrathful": {
+     "name": "غضبناک رنجش",
+     "desc": "خاص وصف والا ایلیٹ مرے تو چاروں 20 سیکنڈ جاگیں۔"
     }
    },
    "trophy": {
@@ -70726,143 +71320,143 @@
   "index": {
    "url": "https://tibo.dog/data/v1/index.json",
    "bytes": 18988,
-   "sha256": "47fc2b0facc6f9f6c931fb5f501c27f29c9f7b4696c7293778a80d163270e2c5"
+   "sha256": "13ecefdf8b091a978432732fd8058689ed0e9296163da3dbd3134d789c5a145d"
   },
   "locales": {
    "en": {
     "url": "https://tibo.dog/data/v1/text/en.json",
-    "bytes": 70830,
-    "sha256": "57ad82bfa7cad443964614a660d4d8b2475c3eddb8135978b3f1e1eb9e4d725a"
+    "bytes": 71264,
+    "sha256": "ce94789cf495288279d2623ed3c03774ee549b9a026a2c475746e84cfef3a264"
    },
    "zh-CN": {
     "url": "https://tibo.dog/data/v1/text/zh-CN.json",
-    "bytes": 69966,
-    "sha256": "965ef5150c73054fad914d8552c057f7f8b3e2af72b05e9766d6ded22708025e"
+    "bytes": 70392,
+    "sha256": "adc4be9bbc0d79333a6f59aa0b2c904520cea990e8aab754adc732361e703498"
    },
    "zh-TW": {
     "url": "https://tibo.dog/data/v1/text/zh-TW.json",
-    "bytes": 70263,
-    "sha256": "336413a778cde0c0c65ec7f092c550cc591583cb76c5fed6c0b12587548deed7"
+    "bytes": 70689,
+    "sha256": "274674d4f592512ac5d835dd0a392cd369e467bfa15607793a4be491b587c7b3"
    },
    "ja": {
     "url": "https://tibo.dog/data/v1/text/ja.json",
-    "bytes": 85256,
-    "sha256": "0e8c64b1bacfdb6a43c581efd92a48c604f9e959565a67e26e7e98fc22f10a47"
+    "bytes": 85776,
+    "sha256": "63b13a30b864f46a4dc556c26c40297381e780538cfe19324388d806f3b7720e"
    },
    "ko": {
     "url": "https://tibo.dog/data/v1/text/ko.json",
-    "bytes": 85764,
-    "sha256": "66562a79cad7116844ea99b76cc6eadf513213fd71d262bafef398e3a9c5698c"
+    "bytes": 86286,
+    "sha256": "375a0e9d59a56abbc365a19a66e9fbe470920df3491687a1a5aa62cbadef74d9"
    },
    "es": {
     "url": "https://tibo.dog/data/v1/text/es.json",
-    "bytes": 80275,
-    "sha256": "3d6c1e8da1f9dced0f1f9de10740d06d4eb00a0fb0dc9f5e41319d213accd8d1"
+    "bytes": 80739,
+    "sha256": "a5f276020d022bb49c11bbb78420100c2b34b723f50be2d83f4a2670ebd70ca9"
    },
    "hi": {
     "url": "https://tibo.dog/data/v1/text/hi.json",
-    "bytes": 148153,
-    "sha256": "8e6f57c7b572eef10921f77c8aaad114954ef58702b6bc642045a42fc7a9b0ae"
+    "bytes": 149021,
+    "sha256": "0b819dfc283c29b005726bd3f6fc104c485197294c62984881d16889ece955b7"
    },
    "de": {
     "url": "https://tibo.dog/data/v1/text/de.json",
-    "bytes": 79322,
-    "sha256": "9e9e12fbf4b3beaf5aa13c2139ce808ab88a9642ec4219699c354bb8e4140849"
+    "bytes": 79797,
+    "sha256": "f295f328de19a660fc3ff1e3829c3cd1af9f38b98453913edc7b7e80feb30ac2"
    },
    "fr": {
     "url": "https://tibo.dog/data/v1/text/fr.json",
-    "bytes": 83379,
-    "sha256": "4ab347e0ae05a08493ac0013dd47c6fe344d55e6b3b1a9548bd51079cc87c125"
+    "bytes": 83868,
+    "sha256": "c19160fa47ec90d76d1324ef1bba5b87f1c4475e8fe957f2df37c2b022dde9e5"
    },
    "pt": {
     "url": "https://tibo.dog/data/v1/text/pt.json",
-    "bytes": 78556,
-    "sha256": "8ee5d268c27465cd0089e0a02a51859dfb0150cef70f9726b17119059f06c7e2"
+    "bytes": 79012,
+    "sha256": "1243e39219e1b012cd8d30c3b6d278da1f83ac3901936a5b3166205e23c6f6de"
    },
    "tr": {
     "url": "https://tibo.dog/data/v1/text/tr.json",
-    "bytes": 81367,
-    "sha256": "fa6c569ed0a6058c83b966768c38a27b8f7390a897d9433df644d5f7e6f3a5ff"
+    "bytes": 81834,
+    "sha256": "f022342b4050eeca54045ab3e6119cdf45a46b2828e66f233bfc9db0840d6178"
    },
    "id": {
     "url": "https://tibo.dog/data/v1/text/id.json",
-    "bytes": 77995,
-    "sha256": "60fba78e0782e6e9d49ed9cad95e01f3ee95bb95da880fd9ff71404c4236605a"
+    "bytes": 78444,
+    "sha256": "2c2bf343032d9750aeba1202e1ac60863b1b768b19d1479a4003a20cdfe94a84"
    },
    "ru": {
     "url": "https://tibo.dog/data/v1/text/ru.json",
-    "bytes": 116801,
-    "sha256": "76b509cf3f5957d724db0e2af9b8b3d20ada073f8cba517f3ad6bf94d05dec82"
+    "bytes": 117504,
+    "sha256": "71dc9f4a1e12e120df55f8dc7b4871248b52f8b829cc4f1ed6737899828420d3"
    },
    "ms": {
     "url": "https://tibo.dog/data/v1/text/ms.json",
-    "bytes": 80677,
-    "sha256": "5d51cac73268d9d4e2e091e6c3e60ab79e85612903e0ca32938ca0443fa7d1af"
+    "bytes": 81163,
+    "sha256": "09c180de42d0ace1e17d6bbd5ea620d77916395b8ff1ca48b8054068ab2419bb"
    },
    "fil": {
     "url": "https://tibo.dog/data/v1/text/fil.json",
-    "bytes": 84932,
-    "sha256": "865f5d4c9ec627b6a3d795853b6a536182abcb03f27913d2ab995ae1769a8a43"
+    "bytes": 85418,
+    "sha256": "3d8a6cf34fa5d9c3ac7a4690e5bcdf11101163128cc5a8dff45fa49677a092b5"
    },
    "mr": {
     "url": "https://tibo.dog/data/v1/text/mr.json",
-    "bytes": 153191,
-    "sha256": "7790af06375c65dee6fc5283339c38f9e6e088f7c8c745f4e0a81a96abb20ab0"
+    "bytes": 154014,
+    "sha256": "a9d3e2ae5f7c58cf5165c013b897d6fa7ce2e7027f7de92f616966b6d7bfbb42"
    },
    "vi": {
     "url": "https://tibo.dog/data/v1/text/vi.json",
-    "bytes": 86321,
-    "sha256": "451094c3b6c0d705662a2ec29d5d35d8d0adbc7007bfeb720237c650d4f0a3ee"
+    "bytes": 86868,
+    "sha256": "4452df8dabf8e846333046646c0d967cddf3a96ddff11abc5d4b932137379fae"
    },
    "te": {
     "url": "https://tibo.dog/data/v1/text/te.json",
-    "bytes": 161042,
-    "sha256": "21ff4f4c153bc7caef6bea1294dd02037a393bebe05d982e372e0fe29b1306b1"
+    "bytes": 161881,
+    "sha256": "794479b0e509a090a0470da5930dc20bde88aedd31080cae28fa4aae57839609"
    },
    "ta": {
     "url": "https://tibo.dog/data/v1/text/ta.json",
-    "bytes": 175373,
-    "sha256": "c3991756a2378aed57164d323a4169b0ddd9dc8de21e266a20cc532406552f0f"
+    "bytes": 176414,
+    "sha256": "5d587dc18b01ef35de30611a8fef564a1aebe81e7fae6eed8eb009b61243a2e9"
    },
    "bn": {
     "url": "https://tibo.dog/data/v1/text/bn.json",
-    "bytes": 149716,
-    "sha256": "75b6d4a6e62ee9591afa2d8b25843238305ea8d197f9301014db51ddfb262911"
+    "bytes": 150588,
+    "sha256": "b380abafe2b3f426935cd63b154164ed470ac88ef8a18a63c8f53527538e6208"
    },
    "th": {
     "url": "https://tibo.dog/data/v1/text/th.json",
-    "bytes": 144533,
-    "sha256": "7b9cd0185aeddbdb26094ac1598da59ee637f6d28c293ff85b0c7d6778401aad"
+    "bytes": 145430,
+    "sha256": "fe6a513fc95c0d8e6c39dd01bbd3769d50a39f2978de97508af2bdfcdc8dfbe9"
    },
    "ha": {
     "url": "https://tibo.dog/data/v1/text/ha.json",
-    "bytes": 81326,
-    "sha256": "91e6e616853dad2da8d7aa5082144731729f785e9f7b29d50fdcb2f51a28fbb1"
+    "bytes": 81819,
+    "sha256": "0ea2c5e7df9aeba901cffb656a7ec3c060bc7150d228cdc6a0c9f8f03edc3e37"
    },
    "pcm": {
     "url": "https://tibo.dog/data/v1/text/pcm.json",
-    "bytes": 74679,
-    "sha256": "0df4556fbae1efa919734027de051ff53351bd1b2aea391a18827d5323c70755"
+    "bytes": 75130,
+    "sha256": "f2f00e90c442d76c7e0c05b30d152b4778f4d148698d97a7f4605a57e666676e"
    },
    "ar": {
     "url": "https://tibo.dog/data/v1/text/ar.json",
-    "bytes": 98403,
-    "sha256": "2c1ccb10ebd72ad499e6b0119644f5ccd3bc4e1075c616071f387fb9f5c12852"
+    "bytes": 98977,
+    "sha256": "c6e7c6452ba13f2d4d85e594a0c647c0541d6f346bca59e512fa44954b0dd3fb"
    },
    "fa": {
     "url": "https://tibo.dog/data/v1/text/fa.json",
-    "bytes": 114809,
-    "sha256": "e463e0bc0e3e4556bc43cee16da421e3edeb5dca75f9522d6610d41daae0ea29"
+    "bytes": 115519,
+    "sha256": "a8a24018cad7015493455bc30e0623897c145ef1ec76c4a500a73eddf3c27a5e"
    },
    "he": {
     "url": "https://tibo.dog/data/v1/text/he.json",
-    "bytes": 97337,
-    "sha256": "9e7335760df693088ca943c754afc042bb7ae711ab8ddbac410b48de9053ea53"
+    "bytes": 97941,
+    "sha256": "169379ac4b4492c383e90a1a12e72d261c3b5e0c1e8f2ae379f5c517292c52f5"
    },
    "ur": {
     "url": "https://tibo.dog/data/v1/text/ur.json",
-    "bytes": 111030,
-    "sha256": "1b80a4cfb90496e8a4f2e526fea94701da8c56afb8699147d6417d1729fee50d"
+    "bytes": 111675,
+    "sha256": "59cb553f4ead4a4d02402eb80aba46f1e47a895242bb87a88793de5e8c998f5f"
    }
   }
  }

@@ -1,10 +1,10 @@
 {
- "researched": "2026-12-15",
- "updated": "2026-12-15T23:49:56Z",
+ "researched": "2026-12-16",
+ "updated": "2026-12-16T06:00:22Z",
  "site": "https://tibo.dog/",
- "commit": "06041520f333",
- "main": "main-1BAKTVn8.js",
- "boot": "boot-1CB7zyvF.js",
- "sim": "sim-1D1AWC1C.js",
- "content": "i18n-en-content-1DyzF9Sh.js"
+ "commit": "c5581f56b4d8",
+ "main": "main-1CGcZWum.js",
+ "boot": "boot-1CMqeZdf.js",
+ "sim": "sim-1gLrkXw9.js",
+ "content": "i18n-en-content-1D6kn7HF.js"
 }

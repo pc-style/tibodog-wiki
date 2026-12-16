@@ -3090,5 +3090,16 @@
   "updated": "2026-12-15T23:49:56Z",
   "changes": "Golden Harvest strikes now fade when the screen is crowded with them: past 40 waiting to land, new ones are drawn fainter, down to 25% at 120. Drawing only; damage is unchanged. One new journal note.",
   "evidence": "Source: sim and boot 0 hunks; registry, text, config and icons identical. start-rows turns golden-harvest strikePuffEvery:3 into strike:{puffEvery:3,crowdedOpacity:.25}, the only crowdedOpacity. scene keeps a 1.5 s running count of live Golden Harvest strike zones (look -1) and gives each new zone, and the blast at its spot, opacity 1-0.75*clamp((count-40)/80); marks, blasts, clouds and smoke use it. Other changed chunks are import-graph hash changes plus journal translations. Journal: golden-harvest-crowd-fade added to next, no graduation. Measured (play.mjs, seeds s1-s3, 60 s, god): GH alone peaked at count 16; with Sprouting Eyes/GPU/Slow Cooker 5 peaked at 29, so solo runs did not fade. Moved shell and save-code-panel citations rewritten. Session b1b55039."
+ },
+ {
+  "seen": "2026-12-16",
+  "main": "main-1CGcZWum.js",
+  "boot": "boot-1CMqeZdf.js",
+  "sim": "sim-1gLrkXw9.js",
+  "commit": "c5581f56b4d8",
+  "status": "reviewed",
+  "updated": "2026-12-16T06:00:22Z",
+  "changes": "Two new Update 2 systems, on by default in Open World: affixed elites drop Grudges, three held powers that rank up to 3, and kill streaks and elites drop Sizzle Orbs, three stacks of speed, chained sparks and an ending blast. Two new journal notes.",
+  "evidence": "Source: sim 28 hunks, boot 3, all Grudge/Sizzle Orb code (Uf/Pb/Fb/Ib/Lb, power table, drop, pickup/swap, Chilling hit mult, Scorching burst, Snaring dash root, Tugging pull, Wrathful 20 s wake, glory streak/elite drops, speed, sparks, expiry blast); boot adds grudges/glory to the art-loading part list; language-ahead adds both to the default parts; run-extras, run-drops and analytics add the grudge choice and save fields. Official API text/en gains a grudge type (5 entries, name/desc) matching compiled English; tools/official-data.mjs now accepts it with a regression test. Config adds 5 new objects, others renamed only. Journal: grudges and glory-streaks added to next; thinner-magnet-pull and golden-harvest-crowd-fade graduate unchanged to 2026-12-15 (29817d3, 0604152). Controls (old/new, seeds c-a/b/c): state exists only on new build, Standard with the parts. Headless 8 min, all 12 parts+Dig, god mode, walking to drops, seeds g-a/b/c: Normal 2-4 Grudges, first 0:51-1:28, 22-26 orbs, 3 stacks; Nightmare 6 Grudges incl. Wrathful. 23 moved citations repointed. Session cec44846."
  }
 ]

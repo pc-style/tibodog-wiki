@@ -1399,6 +1399,36 @@
  "content.gearSet.wyrm-hoarder.name": [
   "Wyrm Hoarder"
  ],
+ "content.grudge.rimed.desc": [
+  "Slowed enemies take more weapon damage."
+ ],
+ "content.grudge.rimed.name": [
+  "Chilling Grudge"
+ ],
+ "content.grudge.scorching.desc": [
+  "Burning pests burst when they die."
+ ],
+ "content.grudge.scorching.name": [
+  "Scorching Grudge"
+ ],
+ "content.grudge.snaring.desc": [
+  "Dashes root the pests where they end."
+ ],
+ "content.grudge.snaring.name": [
+  "Snaring Grudge"
+ ],
+ "content.grudge.tugging.desc": [
+  "Elite kills pull in pests and gems."
+ ],
+ "content.grudge.tugging.name": [
+  "Tugging Grudge"
+ ],
+ "content.grudge.wrathful.desc": [
+  "Affixed elite kills wake all four for 20 s."
+ ],
+ "content.grudge.wrathful.name": [
+  "Wrathful Grudge"
+ ],
  "content.item.all-seeing-spud.desc": [
   "35% of kills send 4 potato eyes that pierce through enemies."
  ],

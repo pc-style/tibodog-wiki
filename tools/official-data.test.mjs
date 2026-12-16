@@ -444,6 +444,28 @@ test('boss trophy names export only as source-matched localization without catal
   }
 });
 
+test('affix grudges export name and desc only as source-matched localization', async () => {
+  const fields = { name: 'Chilling Grudge', desc: 'Slowed enemies take more weapon damage.' };
+  const f = fixture();
+  f.rewrite('text/en.json', (doc) => { doc.texts.grudge = { rimed: fields }; return doc; });
+  f.rewrite('text/fr.json', (doc) => { doc.texts.grudge = { rimed: { name: 'Rancune glaciale' } }; return doc; });
+  for (const [field, value] of Object.entries(fields)) f.dumped.content[`content.grudge.rimed.${field}`] = [value];
+  const official = await fetchOfficialData(COMMIT, f);
+  assert.deepEqual(applyOfficialData(f.dumped, official), f.dumped);
+  const exported = localizedTextExport(official, f.dumped);
+  assert.deepEqual(exported.text.en.grudge.rimed, fields);
+  assert.deepEqual(exported.text.fr.grudge.rimed, { name: 'Rancune glaciale' });
+  assert.deepEqual(Object.keys(official.catalogs).sort(), Object.keys(TYPES).sort());
+  const dumped = structuredClone(f.dumped);
+  dumped.content['content.grudge.rimed.desc'] = ['Slowed enemies take less weapon damage.'];
+  assert.throws(() => applyOfficialData(dumped, official), /English mismatch/);
+  for (const grudge of [{ rimed: { ...fields, where: 'Elites.' } }, { rimed: { ...fields, desc: 45 } }]) {
+    const g = fixture();
+    g.rewrite('text/en.json', (doc) => { doc.texts.grudge = grudge; return doc; });
+    await assert.rejects(fetchOfficialData(COMMIT, g), /official data:/);
+  }
+});
+
 test('required catalog or locale HTTP403 fails rather than falling back', async () => {
   for (const path of ['weapons.json', 'text/fr.json']) {
     const f = fixture(); f.forbidden = path;
