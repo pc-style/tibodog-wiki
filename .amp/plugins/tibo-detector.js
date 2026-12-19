@@ -2,7 +2,7 @@ import { mkdir, readFile, readdir, writeFile, rename, stat } from 'node:fs/promi
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { recordEvent } from '../../tools/update-measurements.mjs';
-import { STALE_WORKER_MS } from '../../tools/watchdog.mjs';
+import { RESUME_ATTEMPTS, STALE_WORKER_MS } from '../../tools/watchdog.mjs';
 
 export const description = 'Queues programmatic wiki updates; wakes an agent only for writing, new content, schema changes or failures.';
 const MONITOR = 'T-41922f7d-7aa9-47ea-9612-ef6df9b9f21a';
@@ -102,6 +102,14 @@ export default async function (amp) {
         const owner = await ownerOf();
         recordEvent(root, payload, owner ? 'agent-reserved' : 'automatic-queue');
         if (!owner) {
+          // After exhausted post-push recovery, reminders must not rerun verification;
+          // the watchdog raises that exception for a person or agent instead.
+          const checkpoint = JSON.parse(await readFile(join(directory, 'automatic-checkpoint.json'), 'utf8').catch(() => 'null'));
+          if (payload.reminder && (checkpoint?.failures?.length ?? 0) >= RESUME_ATTEMPTS) {
+            receipts.events.push(payload.id);
+            await save(receipts);
+            return;
+          }
           await enqueue(payload);
           receipts.events.push(payload.id);
           await save(receipts);

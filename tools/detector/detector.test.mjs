@@ -4,6 +4,7 @@ import { mkdtemp, rm, readFile, readdir, mkdir, writeFile } from 'node:fs/promis
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import worker, { check, run, ARCHIVE_FETCHES } from './worker.mjs';
 import register from '../../.amp/plugins/tibo-detector.js';
@@ -201,6 +202,11 @@ test('receiver queues updates without inference and escalates only writing/failu
     await deliver({ id: 'result-text-2', type: 'automatic.result', job: 'text-2' });
     assert.equal(messages.length, 1);
     assert.match(messages[0], /needs writing.*refresh authored text/s);
+    // Exhausted post-push recovery: reminders stop re-queueing verification.
+    await writeFile(join(root, '.amp/detector/automatic-checkpoint.json'), JSON.stringify({ sha: 'c'.repeat(40), state: 'pushed', failures: [{}, {}, {}] }));
+    await deliver({ id: 'remind-9', type: 'build.changed', live: B, documented: A, reminder: true, firstNotifiedAt: '2026-11-05T10:00:00.000Z' });
+    assert.equal(existsSync(join(root, '.amp/detector/jobs/remind-9.job.json')), false);
+    await rm(join(root, '.amp/detector/automatic-checkpoint.json'));
     const ci = { id: 'ci-3', type: 'ci.subscribe', sha: 'a'.repeat(40) };
     await deliver(ci); await deliver(ci);
     assert.equal(calls.length, 1);

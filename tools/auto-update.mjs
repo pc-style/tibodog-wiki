@@ -34,8 +34,8 @@ try { mkdirSync(lock); } catch (e) {
   process.exit(1);
 }
 let cwd = root;
-const run = (cmd, args) => measurement.sync(`${cmd}:${args[0] === '--test' ? 'tests' : args[0]}`, () => execFileSync(cmd, args, {
-  cwd, encoding: 'utf8', maxBuffer: 64 << 20, timeout: 600000,
+const run = (cmd, args, timeout = 600000) => measurement.sync(`${cmd}:${args[0] === '--test' ? 'tests' : args[0]}`, () => execFileSync(cmd, args, {
+  cwd, encoding: 'utf8', maxBuffer: 64 << 20, timeout,
   env: { ...process.env, TIBO_MEASUREMENTS_DIR: measurement.directory, TIBO_MEASUREMENT_PARENT: measurement.receipt.id },
 }));
 const git = (...args) => run('git', args).trim();
@@ -51,6 +51,9 @@ const checks = (main) => {
 };
 let clean = false;
 let worktree;
+// Failures of a push that never landed carry into the next delivery's checkpoint,
+// so repeated push failures reach the watchdog's recovery limit.
+let carriedFailures = [];
 // Post-push verification only: CI subscription (idempotent per commit), the
 // existing Git deployment, canonical production and every published page.
 // Never imports, pushes or creates a deployment.
@@ -108,6 +111,7 @@ async function resume(checkpoint) {
   if (!landed) {
     const ancestor = (() => { try { git('merge-base', '--is-ancestor', checkpoint.sha, 'origin/main'); return true; } catch { return false; } })();
     if (!ancestor && checkpoint.state === 'pushed') throw new Error(`Pushed ${checkpoint.sha} is not on origin/main; inspect history before any retry`);
+    if (!ancestor) carriedFailures = checkpoint.failures ?? [];
     measurement.receipt.closedCheckpoint = { ...checkpoint, outcome: ancestor ? 'superseded' : 'not-landed' };
     measurement.persist();
     rmSync(checkpointFile, { force: true });
@@ -165,6 +169,7 @@ try {
     const html = await get('https://tibo.dog/');
     let main = html.match(/assets\/(main-[A-Za-z0-9_-]{8}\.js)/)?.[1];
     if (!main) throw new Error('Game entry parse failed');
+    console.log(`automatic: target ${main}`);
     Object.assign(measurement.receipt, { oldMain: documented.main, newMain: main });
     measurement.persist();
     const history = JSON.parse(git('show', 'origin/main:data/builds.json'));
@@ -185,9 +190,17 @@ try {
       mkdirSync(join(root, '.cache'), { recursive: true });
       symlinkSync(join(root, '.cache'), join(cwd, '.cache'), 'dir');
       console.log(run('node', ['build.mjs']));
-      const output = run('node', ['tools/update.mjs', '--apply', '--auto']);
+      // Archive readiness recovery can legitimately take ~17 minutes for a large
+      // release; it must reach its own exit 75 instead of being killed.
+      const output = run('node', ['tools/update.mjs', '--apply', '--auto'], 25 * 60 * 1000);
       console.log(output);
-      if (!/^status: (identical|numeric|journal-only|up-to-date)$/m.test(output)) {
+      const mirrored = output.match(/^documented: \S+ +live: (main-[A-Za-z0-9_-]{8}\.js)$/m)?.[1] ?? main;
+      if (mirrored !== main) console.log(`automatic: target ${mirrored}`);
+      if (process.env.TIBO_RETRY_MAIN && mirrored !== process.env.TIBO_RETRY_MAIN) {
+        // The game moved on between detection and import; that build has its own event.
+        console.log(`automatic: superseded retry for ${process.env.TIBO_RETRY_MAIN}; imported ${mirrored} is left to its own event`);
+        clean = true;
+      } else if (!/^status: (identical|numeric|journal-only|up-to-date)$/m.test(output)) {
         console.log(`automatic: needs-review; preserved ${worktree}; report .cache/${main.slice(0, -3)}/report.md`);
         process.exitCode = 20;
       } else {
@@ -210,7 +223,7 @@ try {
         measurement.receipt.shippedSha = sha;
         measurement.persist();
         // Written before the push so a crash in between is resolved from origin/main, never by pushing again.
-        saveCheckpoint({ sha, main, worktree, receipt: measurement.receipt.id, state: 'pushing', createdAt: new Date().toISOString(), failures: [] });
+        saveCheckpoint({ sha, main, worktree, receipt: measurement.receipt.id, state: 'pushing', createdAt: new Date().toISOString(), failures: carriedFailures });
         git('push', 'origin', 'HEAD:main');
         saveCheckpoint({ ...readCheckpoint(), state: 'pushed', pushedAt: new Date().toISOString() });
         await verify(sha, main);
@@ -220,6 +233,11 @@ try {
   }
 } catch (e) {
   const pushed = readCheckpoint();
+  if (pushed?.state === 'pushing') {
+    // The push itself failed or was interrupted; the next run checks whether it landed.
+    pushed.failures.push({ at: new Date().toISOString(), receipt: measurement.receipt.id, error: String(e.message).slice(0, 500) });
+    saveCheckpoint(pushed);
+  }
   if (pushed?.state === 'pushed') {
     // Keep every original failure; recovery verifies this commit, it never redelivers.
     pushed.failures.push({ at: new Date().toISOString(), receipt: measurement.receipt.id, error: String(e.message).slice(0, 500) });

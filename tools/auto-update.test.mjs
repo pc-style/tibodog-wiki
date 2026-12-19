@@ -31,7 +31,7 @@ function fixture(root, scenario) {
       const dir=a[3];for(const d of ['tools/detector','pages','dist','data'])fs.mkdirSync(p.join(dir,d),{recursive:true});
       fs.writeFileSync(p.join(dir,'data/build.json'),JSON.stringify({main:process.env.SCENARIO==='raced'?'main-later222.js':'main-newbuild.js'}));
       fs.writeFileSync(p.join(dir,'dist/stats.md'),'Source page: https://www.tibodog.wiki/stats · Wiki updated 7 Nov 2026, 10:00 UTC · Game version 132\\nDamage: 23\\nMeasured: 6 Nov 2026\\n| Wiki last updated | **7 Nov 2026, 10:00 UTC** |\\n');
-      fs.writeFileSync(p.join(dir,'tools/update.mjs'),process.env.SCENARIO==='archive-timeout'?"console.log('status: dependency-timeout');process.exit(75)":"console.log('status: "+(process.env.SCENARIO==='writing'?'needs-review':process.env.SCENARIO.startsWith('journal')?'journal-only':'numeric')+"')");
+      fs.writeFileSync(p.join(dir,'tools/update.mjs'),process.env.SCENARIO==='archive-timeout'?"console.log('status: dependency-timeout');process.exit(75)":"console.log('documented: main-oldbuild.js  live: main-newbuild.js');console.log('status: "+(process.env.SCENARIO==='writing'?'needs-review':process.env.SCENARIO.startsWith('journal')?'journal-only':'numeric')+"')");
       fs.writeFileSync(p.join(dir,'build.mjs'),"console.log('built')");
       fs.writeFileSync(p.join(dir,'check-middleware.mjs'),"console.log('middleware OK')");
       fs.writeFileSync(p.join(dir,'tools/check-quotes.mjs'),"console.log('quotes');process.exit("+(process.env.SCENARIO.endsWith('quotes-fail')?1:0)+")");
@@ -162,12 +162,29 @@ test('post-push failures resume the pushed commit; missing CI capability and arc
   });
 
   within('numeric', (root, run) => {
+    // Repeated failed pushes keep counting, so the watchdog reaches its recovery limit.
+    for (let i = 1; i <= 3; i++) {
+      assert.equal(run({ PUSH_FAIL: '1' }).status, 1);
+      assert.equal(JSON.parse(readFileSync(checkpoint(root))).failures.length, i);
+    }
+  });
+
+  within('numeric', (root, run) => {
+    // A dependency retry for one build never ships a different build.
+    const result = run({ TIBO_RETRY_MAIN: 'main-retried1.js' });
+    assert.equal(result.status, 0, result.stderr);
+    assert.match(result.stdout, /superseded retry for main-retried1\.js/);
+    assert.equal(lines(root, 'git.log').filter((l) => /^(commit|push)/.test(l)).length, 0);
+  });
+
+  within('numeric', (root, run) => {
     // The push landed but its reply was lost: the next run counts verification failures against it.
     assert.equal(run({ PUSH_LOST_REPLY: '1' }).status, 1);
     assert.equal(JSON.parse(readFileSync(checkpoint(root))).state, 'pushing');
     assert.equal(run({ CI_FAIL: '1' }).status, 1);
     const saved = JSON.parse(readFileSync(checkpoint(root)));
-    assert.deepEqual([saved.state, saved.failures.length], ['pushed', 1]);
+    // The lost reply and the failed verification both count toward the limit.
+    assert.deepEqual([saved.state, saved.failures.length], ['pushed', 2]);
     assert.equal(lines(root, 'git.log').filter((l) => l.startsWith('push')).length, 1);
   });
 

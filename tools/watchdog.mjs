@@ -3,6 +3,7 @@
 // cancel the model turn; only a typed exception lets the turn run.
 //
 // Usage: node tools/watchdog.mjs [--service running|stopped] [--owner-state none|idle|running|awaiting-approval|error|unknown]
+//   Without --service it asks `amp orb service status`; without --owner-state a reserved worker is 'unverified'.
 // Prints one JSON decision: { outcome, reason, detail, facts }, where outcome is
 //   healthy      live game, origin/main and production agree; nothing is pending
 //   in-progress  an automatic job, post-push resume or running worker owns the mismatch
@@ -14,7 +15,7 @@ import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-export const STALE_LOCK_MS = 40 * 60 * 1000; // auto-update's queue timeout is 30 minutes
+export const STALE_LOCK_MS = 70 * 60 * 1000; // the queue kills an automatic job after 60 minutes
 export const UNDELIVERED_MS = 10 * 60 * 1000; // result callbacks retry every 5 seconds
 export const RESUME_ATTEMPTS = 3;
 // Workers have shipped in at most about 36 minutes; a reservation this old needs a look.
@@ -25,7 +26,7 @@ export function decide(f) {
   const exception = (reason, detail) => ({ outcome: 'exception', reason, detail });
   if (f.lockAgeMs != null) {
     return f.lockAgeMs > STALE_LOCK_MS
-      ? exception('stale-lock', '.amp/detector/automatic.lock outlived the 30-minute job timeout; inspect the process before removing it')
+      ? exception('stale-lock', '.amp/detector/automatic.lock outlived the 60-minute job timeout; inspect the process before removing it')
       : { outcome: 'in-progress', reason: 'automatic-running', detail: 'The programmatic updater holds the delivery lock' };
   }
   if (f.error) return exception('fetch-failed', f.error);
@@ -49,11 +50,13 @@ export function decide(f) {
   }
   const queued = f.jobs.find((j) => j.pending);
   if (queued) {
-    return f.service === 'running'
-      ? { outcome: 'in-progress', reason: 'job-queued', detail: `Job ${queued.id} is queued for the running tibo-updates service` }
-      : { outcome: 'start-service', reason: 'service-stopped', detail: `Job ${queued.id} is waiting for tibo-updates` };
+    if (f.service === 'running') return { outcome: 'in-progress', reason: 'job-queued', detail: `Job ${queued.id} is queued for the running tibo-updates service` };
+    if (f.service === 'stopped') return { outcome: 'start-service', reason: 'service-stopped', detail: `Job ${queued.id} is waiting for tibo-updates` };
+    return exception('service-unverified', `Job ${queued.id} is queued and the tibo-updates state could not be read`);
   }
   if (f.checkpoint) {
+    // A newer delivery already replaced this one; resume closes it without verifying.
+    if (f.checkpoint.superseded) return { outcome: 'queue', reason: 'post-push-resume', detail: `Close superseded checkpoint ${f.checkpoint.sha}` };
     return (f.checkpoint.failures?.length ?? 0) >= RESUME_ATTEMPTS
       ? exception('post-push-recovery-exhausted', `Pushed ${f.checkpoint.sha}; post-push verification failed ${f.checkpoint.failures.length} times: ${f.checkpoint.failures.at(-1)?.error}`)
       : { outcome: 'queue', reason: 'post-push-resume', detail: `Resume verification of pushed ${f.checkpoint.sha}` };
@@ -111,6 +114,9 @@ export async function collect(root, { ownerState = null, service = null } = {}, 
       originSha: git('rev-parse', 'origin/main'),
       production: { commit: meta?.wiki?.commit, main: meta?.build?.main },
     });
+    if (facts.checkpoint?.sha && facts.checkpoint.sha !== facts.originSha) {
+      try { git('merge-base', '--is-ancestor', facts.checkpoint.sha, 'origin/main'); facts.checkpoint.superseded = true; } catch { facts.checkpoint.superseded = false; }
+    }
     if (!MAIN.test(facts.documented ?? '') || !MAIN.test(facts.production.main ?? '') || !/^[a-f0-9]{7}$/.test(facts.production.commit ?? '')) throw new Error('Build metadata parse failed');
   } catch (e) {
     // A fetch or parse failure is never evidence of no change.
@@ -122,7 +128,14 @@ export async function collect(root, { ownerState = null, service = null } = {}, 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const arg = (name) => { const i = process.argv.indexOf(name); return i > 0 ? process.argv[i + 1] : null; };
   const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-  const ownerState = arg('--owner-state');
-  const facts = await collect(root, { ownerState: ownerState === 'none' ? null : ownerState, service: arg('--service') });
+  // Standalone runs observe the service themselves. Thread state needs the Amp API,
+  // so an unspecified owner state is reported as unverified, never as stopped.
+  const ownerState = arg('--owner-state') ?? 'unverified';
+  let service = arg('--service');
+  if (!service) {
+    try { service = /active \(running\)/.test(execFileSync('amp', ['orb', 'service', 'status', 'tibo-updates'], { encoding: 'utf8', timeout: 20000 })) ? 'running' : 'stopped'; }
+    catch { service = 'unverified'; }
+  }
+  const facts = await collect(root, { ownerState: ownerState === 'none' ? null : ownerState, service });
   console.log(JSON.stringify({ ...decide(facts), facts }));
 }

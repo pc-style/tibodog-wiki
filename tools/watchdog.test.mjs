@@ -32,6 +32,8 @@ test('in-flight automatic work and its service are handled without a model', () 
   const queued = { id: 'job-1', pending: true, live: null, code: null, resultAgeMs: null };
   assert.equal(outcome(base({ live: C, jobs: [queued] })), 'in-progress:job-queued');
   assert.equal(outcome(base({ live: C, jobs: [queued], service: 'stopped' })), 'start-service:service-stopped');
+  // An unreadable service state is not evidence that it stopped.
+  assert.equal(outcome(base({ live: C, jobs: [queued], service: 'unverified' })), 'exception:service-unverified');
   const delivering = { id: 'job-2', pending: true, live: C, code: 1, resultAgeMs: UNDELIVERED_MS - 1 };
   assert.equal(outcome(base({ live: C, jobs: [delivering] })), 'in-progress:result-delivering');
   assert.equal(outcome(base({ live: C, jobs: [{ ...delivering, resultAgeMs: UNDELIVERED_MS + 1 }] })), 'exception:result-undelivered');
@@ -59,4 +61,6 @@ test('a reserved worker is checked by state, and a pushed commit resumes before 
   assert.equal(outcome(base({ live: C, documented: C, checkpoint })), 'queue:post-push-resume');
   const exhausted = { ...checkpoint, failures: Array.from({ length: RESUME_ATTEMPTS }, () => checkpoint.failures[0]) };
   assert.equal(outcome(base({ live: C, documented: C, checkpoint: exhausted })), 'exception:post-push-recovery-exhausted');
+  // A newer delivery replaced it: close the checkpoint instead of reporting stale exhaustion.
+  assert.equal(outcome(base({ checkpoint: { ...exhausted, superseded: true } })), 'queue:post-push-resume');
 });
