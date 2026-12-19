@@ -1,6 +1,6 @@
 import { test, beforeEach, afterEach } from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtemp, rm, readFile, mkdir, writeFile } from 'node:fs/promises';
+import { mkdtemp, rm, readFile, readdir, mkdir, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -102,13 +102,15 @@ test('receiver serializes duplicate/replayed events, validates input and probes 
   const root = await mkdtemp(join(tmpdir(), 'tibo-receiver-'));
   const previous = process.env.AMP_THREAD_ID;
   process.env.AMP_THREAD_ID = 'T-41922f7d-7aa9-47ea-9612-ef6df9b9f21a';
-  let handler, lostAcknowledgement = true;
+  let handler, lostAcknowledgement = true, ownerState = 'idle';
   const messages = [];
   const amp = {
     system: { workspaceRoot: { toString: () => pathToFileURL(root).toString() } },
     createWebhook: async (options) => { handler = options.handler; return { url: 'https://webhook.invalid/private' }; },
     registerTool() {},
+    on() {},
     threads: { get: () => ({
+      state: { get: async () => ownerState },
       messages: async () => messages.map((text) => ({ content: [{ type: 'text', text }] })),
       async appendUserMessage(message) {
         messages.push(message.content);
@@ -145,6 +147,10 @@ test('receiver serializes duplicate/replayed events, validates input and probes 
     const reminder = { ...payload, id: 'change-4', reminder: true, firstNotifiedAt: '2026-11-05T10:00:00.000Z', observedAt: '2026-11-05T10:50:00.000Z' };
     await assert.rejects(deliver({ ...reminder, reminder: 'yes' }), /Invalid reminder/);
     await assert.rejects(deliver({ ...reminder, firstNotifiedAt: undefined }), /Invalid reminder/);
+    ownerState = 'running';
+    await deliver({ ...reminder, id: 'change-5' });
+    assert.equal(messages.length, 1, 'a reminder for a worker that is still running needs no model turn');
+    ownerState = 'idle';
     await deliver(reminder);
     assert.equal(messages.length, 2);
     assert.match(messages[1], /^\[tibo-event:change-4\]\nReminder: production still documents main-oldbuild\.js while the game serves main-newbuild\.js, 50 minutes after/);
@@ -158,13 +164,19 @@ test('receiver queues updates without inference and escalates only writing/failu
   const root = await mkdtemp(join(tmpdir(), 'tibo-automatic-'));
   const previous = process.env.AMP_THREAD_ID;
   process.env.AMP_THREAD_ID = 'T-41922f7d-7aa9-47ea-9612-ef6df9b9f21a';
-  let handler;
+  let handler, start, watchdog, service = 'Active: active (running)';
   const messages = [], calls = [], commands = [];
   const amp = {
     system: { workspaceRoot: pathToFileURL(root) },
     createWebhook: async (o) => { handler = o.handler; return { url: 'https://private.invalid' }; },
     registerTool() {},
-    $: async (strings) => { commands.push(strings.join('')); return { exitCode: 0, stdout: 'Active: active (running)' }; },
+    on: (name, h) => { if (name === 'agent.start') start = h; },
+    $: async (strings, ...values) => {
+      const command = strings.reduce((text, part, i) => text + part + (i < values.length ? values[i] : ''), '');
+      commands.push(command);
+      if (command.startsWith('node ')) return { exitCode: 0, stdout: typeof watchdog === 'string' ? watchdog : `${JSON.stringify(watchdog)}\n` };
+      return { exitCode: 0, stdout: command.includes('service status') ? service : '' };
+    },
     threads: { get: () => ({ messages: async () => messages.map((text) => ({ content: [{ type: 'text', text }] })), appendUserMessage: async (m) => messages.push(m.content) }) },
   };
   const ctx = { signal: new AbortController().signal, tools: { call: async (...args) => calls.push(args) } };
@@ -194,6 +206,58 @@ test('receiver queues updates without inference and escalates only writing/failu
     assert.equal(calls.length, 1);
     assert.equal(calls[0][1].commit_sha, ci.sha);
     await assert.rejects(deliver({ id: 'bad', type: 'automatic.result', job: '../secret' }), /Invalid job/);
+    await writeFile(join(root, '.amp/detector/jobs/archive-4.result.json'), JSON.stringify({ code: 75, live: B, dependencyAttempts: 3, summary: 'status: dependency-timeout' }));
+    await deliver({ id: 'result-archive-4', type: 'automatic.result', job: 'archive-4' });
+    assert.match(messages.at(-1), /^\[tibo-automatic:archive-4\]\nProgrammatic updater waited on the build archive \(a dependency, not a semantic change\) for 3 bounded attempts/);
+
+    // Scheduled watchdog: routine outcomes cancel the turn before inference.
+    const before = messages.length;
+    let cancelled = 0;
+    const turn = (message) => start({ message }, { thread: { cancel: async () => { cancelled++; } } });
+    const firing = 'Scheduled run of schedule ce3b2a8f-f07a-5010-a9bb-bc726f541f22: tibo.dog delivery watchdog (scheduled for 2026-12-19T18:10:00.000Z). Call get_schedule…';
+    assert.equal(await turn('Please check the wiki'), undefined);
+    assert.equal(await turn(firing.replace('delivery watchdog', 'something else')), undefined);
+    assert.equal(cancelled, 0);
+    watchdog = { outcome: 'healthy', reason: 'up-to-date', detail: 'all agree', facts: {} };
+    assert.equal(await turn(firing), undefined);
+    assert.equal(cancelled, 1);
+    assert.match(commands.at(-1), /watchdog\.mjs --service running --owner-state none$/);
+    watchdog = { outcome: 'queue', reason: 'programmatic', detail: 'behind', facts: { live: C, documented: A } };
+    await turn(firing);
+    assert.equal(cancelled, 2);
+    assert.equal((await readdir(join(root, '.amp/detector/jobs'))).filter((f) => f.startsWith('watchdog-')).length, 0, 'a job queued meanwhile is not duplicated');
+    await rm(join(root, '.amp/detector/jobs/numeric-1.job.json'));
+    await turn(firing);
+    assert.equal(cancelled, 3);
+    const queued = (await readdir(join(root, '.amp/detector/jobs'))).filter((f) => f.startsWith('watchdog-') && f.endsWith('.job.json'));
+    assert.equal(queued.length, 1);
+    assert.deepEqual(JSON.parse(await readFile(join(root, '.amp/detector/jobs', queued[0]))), { type: 'build.changed', id: queued[0].slice(0, -9), live: C, documented: A, source: 'watchdog', reason: 'programmatic' });
+    service = 'inactive';
+    watchdog = { outcome: 'start-service', reason: 'service-stopped', detail: 'job waiting', facts: {} };
+    const starts = commands.filter((c) => c.includes('service start')).length;
+    await turn(firing);
+    assert.equal(commands.filter((c) => c.includes('service start')).length, starts + 1);
+    assert.equal(cancelled, 4);
+    // Stopped again at the next firing: a crash-looping service is an exception, not another silent restart.
+    assert.match((await turn(firing)).message.content, /^\[tibo-watchdog:service-crashing\] job waiting/);
+    assert.equal(commands.filter((c) => c.includes('service start')).length, starts + 1);
+    assert.equal(await turn(firing), undefined, 'still crashing an hour later: suppressed, not alternated with silent restarts');
+    assert.equal(commands.filter((c) => c.includes('service start')).length, starts + 1);
+    cancelled--;
+    watchdog = { outcome: 'exception', reason: 'deploy-lag', detail: 'production runs c6d3797', facts: {} };
+    const typed = await turn(firing);
+    assert.equal(cancelled, 4);
+    assert.match(typed.message.content, /^\[tibo-watchdog:deploy-lag\] production runs c6d3797/);
+    assert.equal(await turn(firing), undefined, 'the same unresolved exception wakes the monitor once');
+    assert.equal(cancelled, 5);
+    const stored = JSON.parse(await readFile(join(root, '.amp/detector/watchdog.json')));
+    await writeFile(join(root, '.amp/detector/watchdog.json'), JSON.stringify({ ...stored, firstAt: '2026-01-01T00:00:00.000Z' }));
+    assert.match((await turn(firing)).message.content, /^\[tibo-watchdog:deploy-lag\]/, 'and again once it has been unresolved for hours');
+    cancelled = 5;
+    for (watchdog of ['not json', '"healthy"', '{"outcome":"ok"}']) assert.match((await turn(firing)).message.content, /^\[tibo-watchdog:watchdog-failed\]/);
+    assert.equal(cancelled, 5, 'a broken watchdog falls back to the model turn');
+    assert.equal(messages.length, before, 'the watchdog never appends monitor messages itself');
+    assert.equal(JSON.parse(await readFile(join(root, '.amp/detector/watchdog.json'))).reason, 'watchdog-failed');
   } finally {
     if (previous === undefined) delete process.env.AMP_THREAD_ID; else process.env.AMP_THREAD_ID = previous;
     await rm(root, { recursive: true, force: true });

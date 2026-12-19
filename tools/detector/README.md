@@ -30,8 +30,15 @@ While the game serves a build that production still does not document, the
 detector repeats the `build.changed` event every 45 minutes after the last
 notification, with a new event ID, `reminder: true` and `firstNotifiedAt`.
 Reminders use the same pending/retry idempotency as the first event and stop
-once the wiki catches up. The monitor then checks whether the update worker is
-still alive and replaces it only if it stopped.
+once the wiki catches up. Without a reservation a reminder queues the programmatic
+updater again; while the reserving worker is still running it is recorded without
+waking the monitor.
+
+The monitor's 30-minute Amp schedule is the second clock. Its firing is
+intercepted in the plugin's `agent.start` hook: `tools/watchdog.mjs` checks the
+game, `origin/main`, production, lock, queue, reservation and post-push checkpoint,
+and routine outcomes cancel the turn before inference. Only a typed exception (or a
+broken watchdog) lets the model run, so the schedule doubles as the health fallback.
 
 ## Build archive
 
