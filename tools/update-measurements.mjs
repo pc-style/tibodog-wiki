@@ -118,7 +118,7 @@ export function importHistoricalResults(root, file) {
     if (!/^[a-zA-Z0-9-]+$/.test(result.job) || !Number.isInteger(result.code) || !Number.isFinite(Date.parse(result.checkedAt))) throw new Error('Invalid historical result');
     save(join(directory, `result-${result.job}.json`), { schema: 1, id: `result-${result.job}`, provenance: 'original-result-observation',
       lane: 'automatic-result', event: result.job, oldMain: result.documented ?? null, newMain: result.live ?? null,
-      checkedAt: result.checkedAt, exitCode: result.code, status: result.code === 0 ? 'complete' : result.code === 20 ? 'needs-review' : 'failed',
+      checkedAt: result.checkedAt, exitCode: result.code, status: { 0: 'complete', 20: 'needs-review', 75: 'dependency-timeout' }[result.code] ?? 'failed',
       sourceSha256: hash(bytes), stages: [], aiUsage: { status: 'unavailable' }, historicalLatency: { status: 'unavailable', reason: 'Result timestamp only; original stage boundaries absent' } });
   }
   if (source.automaticLiveReceipt) {

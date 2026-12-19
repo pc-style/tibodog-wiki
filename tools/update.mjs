@@ -14,6 +14,8 @@
 //                 without an agent review
 //   needs-review  game data, sim/boot logic or quoted code changed; a person or agent must
 //                 update the affected pages (see report) before deploying
+//   dependency-timeout  (exit 75) the new build's archive was still not ready after bounded
+//                 recovery; nothing was written and the same target can be retried
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync, readdirSync, cpSync, mkdirSync, existsSync } from 'node:fs';
@@ -100,7 +102,7 @@ if (apply) {
     // checks plus two (index and cron jitter). The deadline allows 5 s of requests
     // per poll: a still-crawling archive ends exhausted, a stalled request expires.
     const polls = Math.max(12, 4 * (Math.ceil(live.files.length / ARCHIVE_FETCHES) + 2));
-    const recovery = measurement.receipt.archiveRecovery = { target: live.main, status: 'pending', polls, observations: [] };
+    const recovery = measurement.receipt.archiveRecovery = { target: live.main, status: 'pending', pendingAt: new Date().toISOString(), polls, observations: [] };
     const deadline = performance.now() + polls * 20000;
     let ready = false;
     const get = async (url, stage) => measurement.async(stage, async () => {
@@ -138,6 +140,7 @@ if (apply) {
           // HTTP availability is not provenance. Rerun the entire proof into a
           // new evidence directory, including all digests/full/panel checks.
           ready = true;
+          recovery.readyAt = new Date().toISOString();
           await fresh();
           ({ shadow, evidence } = observe());
           if (!shadow.ok) throw new Error(`Archive recovery proof failed; evidence preserved: ${evidence ?? 'unavailable'}`);
@@ -150,6 +153,15 @@ if (apply) {
       });
     } catch (error) {
       if (recovery.status === 'pending') recovery.status = 'failed';
+      // A still-crawling archive is a dependency: the automatic queue retries
+      // this same target. Stalled requests and every other stop stay failures.
+      if (recovery.status === 'exhausted') {
+        recovery.timeoutAt = new Date().toISOString();
+        console.error(error.message);
+        console.log('status: dependency-timeout');
+        measurement.finish('dependency-timeout', { exitCode: 75 });
+        process.exit(75);
+      }
       throw error;
     } finally { measurement.persist(); }
   }

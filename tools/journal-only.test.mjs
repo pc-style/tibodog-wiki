@@ -170,7 +170,10 @@ test('local CLI prepares unchanged-note graduation without approval or publishin
         assert.doesNotMatch(imported.stdout, /status: journal-only/);
       }
       const measured = JSON.parse(readFileSync(join(f.root, `measure-${scenario}`, 'report.json'))).records.find((r) => r.lane === 'import');
-      assert.equal(measured.status, ['accepted', 'archive-recovered', 'archive-large'].includes(scenario) ? 'journal-only' : gateFailed || scenario === 'dirty-source' ? 'needs-review' : 'failed');
+      assert.equal(measured.status, ['accepted', 'archive-recovered', 'archive-large'].includes(scenario) ? 'journal-only' : gateFailed || scenario === 'dirty-source' ? 'needs-review' : scenario === 'archive-timeout' ? 'dependency-timeout' : 'failed');
+      // Only an unready archive is a retryable dependency; every other stop stays an ordinary failure.
+      if (scenario === 'archive-timeout') assert.match(imported.stdout, /status: dependency-timeout\n$/);
+      if (imported.status !== 0) assert.equal(imported.status, scenario === 'archive-timeout' ? 75 : 1);
       if (['accepted', 'archive-recovered', 'archive-large'].includes(scenario)) assert.equal(measured.journalFastPath.status, 'journal-only');
       if (recovery) {
         assert.equal(measured.journalAttempts.length, ['archive-recovered', 'archive-large', 'archive-gate-failed', 'archive-corrupt', 'archive-browser-failed', 'archive-api-failed', 'archive-late-superseded'].includes(scenario) ? 2 : 1);
