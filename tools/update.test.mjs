@@ -227,7 +227,7 @@ for (const scenario of [
       copyFileSync(new URL('./update.mjs', import.meta.url), join(root, 'tools', 'update.mjs'));
       copyFileSync(new URL('./dump-changelog.mjs', import.meta.url), join(root, 'tools', 'dump-changelog.mjs'));
       copyFileSync(new URL('./same-build.mjs', import.meta.url), join(root, 'tools', 'same-build.mjs'));
-      for (const file of ['numeric-update.mjs', 'official-data.mjs', 'update-measurements.mjs', 'detector/worker.mjs']) {
+      for (const file of ['numeric-update.mjs', 'official-data.mjs', 'update-measurements.mjs', 'build-receipt.mjs', 'detector/worker.mjs']) {
         mkdirSync(dirname(join(root, 'tools', file)), { recursive: true });
         copyFileSync(new URL(file, import.meta.url), join(root, 'tools', file));
       }

@@ -103,7 +103,7 @@ test('local CLI prepares unchanged-note graduation without approval or publishin
       // Real automatic worktrees link the host cache. The repository's ignore
       // contract must cover that symlink without hiding unrelated authored work.
       copyFileSync(new URL('../.gitignore', import.meta.url), join(checkout, '.gitignore'));
-      for (const file of ['update.mjs', 'journal-only.mjs', 'same-build.mjs', 'numeric-update.mjs', 'official-data.mjs', 'update-measurements.mjs', 'dump-changelog.mjs']) copyFileSync(new URL(file, import.meta.url), join(checkout, 'tools', file));
+      for (const file of ['update.mjs', 'journal-only.mjs', 'same-build.mjs', 'numeric-update.mjs', 'official-data.mjs', 'update-measurements.mjs', 'build-receipt.mjs', 'dump-changelog.mjs']) copyFileSync(new URL(file, import.meta.url), join(checkout, 'tools', file));
       const shadow = readFileSync(new URL('./shadow-update.mjs', import.meta.url), 'utf8');
       const attempts = join(f.root, `attempts-${scenario}`);
       const recovery = scenario.startsWith('archive-');

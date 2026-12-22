@@ -9,6 +9,7 @@ import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { measureProcess } from './update-measurements.mjs';
+import { buildOnce } from './build-receipt.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const resumeOnly = process.argv.includes('--resume');
@@ -45,8 +46,11 @@ const get = async (url) => measurement.async(`fetch:${new URL(url).pathname}`, a
   return r.text();
 });
 const tests = () => ['tools', 'pages', 'tools/detector'].flatMap((d) => readdirSync(join(cwd, d)).filter((f) => f.endsWith('.test.mjs')).map((f) => `${d}/${f}`));
-const checks = (main) => {
-  for (const args of [['build.mjs'], ['tools/check-quotes.mjs', `.cache/${main.slice(0, -3)}/assets`], ['check-middleware.mjs'], ['--test', ...tests()]]) console.log(run('node', args));
+// Before commit the build is reused only if it repeats the importer's last build
+// exactly; after a rebase it always runs again.
+const checks = (main, { fresh = false } = {}) => {
+  console.log(buildOnce(cwd, () => run('node', ['build.mjs']), measurement, { fresh }));
+  for (const args of [['tools/check-quotes.mjs', `.cache/${main.slice(0, -3)}/assets`], ['check-middleware.mjs'], ['--test', ...tests()]]) console.log(run('node', args));
   git('diff', '--check');
 };
 let clean = false;
@@ -189,7 +193,6 @@ try {
       symlinkSync(join(root, 'node_modules'), join(cwd, 'node_modules'), 'dir');
       mkdirSync(join(root, '.cache'), { recursive: true });
       symlinkSync(join(root, '.cache'), join(cwd, '.cache'), 'dir');
-      console.log(run('node', ['build.mjs']));
       // Archive readiness recovery can legitimately take ~17 minutes for a large
       // release; it must reach its own exit 75 instead of being killed.
       const output = run('node', ['tools/update.mjs', '--apply', '--auto'], 25 * 60 * 1000);
@@ -218,7 +221,7 @@ try {
         // A second updater may have changed the documented build. Never merge two releases.
         const remoteBuild = JSON.parse(git('show', 'origin/main:data/build.json'));
         if (remoteBuild.main !== documented.main) throw new Error('Concurrent updater changed the baseline; do not push');
-        checks(main);
+        checks(main, { fresh: true });
         const sha = git('rev-parse', 'HEAD');
         measurement.receipt.shippedSha = sha;
         measurement.persist();

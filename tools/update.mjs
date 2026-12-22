@@ -29,6 +29,7 @@ import { sameBuild } from './same-build.mjs';
 import { numericUpdate } from './numeric-update.mjs';
 import { fetchOfficialData, applyOfficialData, localizedTextExport } from './official-data.mjs';
 import { measureProcess, importShadow } from './update-measurements.mjs';
+import { buildOnce } from './build-receipt.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 process.chdir(ROOT);
@@ -46,6 +47,11 @@ const tryRun = (cmd, args) => {
   } catch (e) {
     return { ok: false, out: `${e.stdout ?? ''}${e.stderr ?? ''}` };
   }
+};
+// Builds skip only an exact repeat of the last build (tools/build-receipt.mjs).
+const wikiBuild = () => {
+  try { return { ok: true, out: buildOnce(ROOT, () => run('node', ['build.mjs'], { stdio: ['ignore', 'pipe', 'pipe'] }), measurement) }; }
+  catch (e) { return { ok: false, out: `${e.stdout ?? ''}${e.stderr ?? ''}` }; }
 };
 const base = (f) => f.replace(/-[A-Za-z0-9_-]{8}\.js$/, '');
 const today = new Date().toISOString().slice(0, 10);
@@ -219,7 +225,9 @@ if (journalPlan) {
     writeFileSync('data/builds.json', JSON.stringify(history, null, 1) + '\n');
     // Source labels were mapped by graph identity, not guessed by filename role.
     // Keep these import gates and every outer automatic delivery/final gate.
-    for (const args of [['build.mjs'], ['tools/check-quotes.mjs', live.dir], ['check-middleware.mjs']]) run('node', args);
+    const built = wikiBuild();
+    if (!built.ok) throw new Error(`build failed: ${built.out.trim().slice(-500)}`);
+    for (const args of [['tools/check-quotes.mjs', live.dir], ['check-middleware.mjs']]) run('node', args);
     status = 'journal-only';
   } catch (error) {
     const history = JSON.parse(readFileSync('data/builds.json'));
@@ -372,7 +380,12 @@ decision.automatic = decision.reasons.length === 0;
 report.push('## Automatic update decision', '', decision.automatic ? 'Existing numeric values or an identical rebuild; no agent review required.' : decision.reasons.map((r) => `- ${r}`).join('\n'), '');
 
 if (!apply || auto) {
-  // Quote check without touching sources.
+  // Quote check without touching sources. A fresh automatic worktree has no
+  // dist/ yet; build the current wiki here, after the journal path has exited.
+  if (auto) {
+    const baseline = wikiBuild();
+    if (!baseline.ok) throw new Error(`baseline build failed: ${baseline.out.trim().slice(-500)}`);
+  }
   const q = tryRun('node', ['tools/check-quotes.mjs', live.dir]);
   report.push('## Quoted code', '', '```', q.out.trim(), '```', '');
   if (!q.ok) {
@@ -413,13 +426,15 @@ if (apply) {
   report.push(`## Applied`, '', `Renamed ${renamed} chunk reference(s) in pages/ and data/prose/.`, '');
 
   // 7. Rebuild, fix renamed quotes, rebuild, recheck.
-  const b1 = tryRun('node', ['build.mjs']);
+  const b1 = wikiBuild();
   if (!b1.ok) {
     review.push('build failed after the data update');
     report.push('### Build failed', '', '```', b1.out.trim().slice(-4000), '```', '');
   } else {
     const fix = tryRun('node', ['tools/check-quotes.mjs', live.dir, '--write']);
-    run('node', ['build.mjs']);
+    // Rebuilds only if --write changed a quote.
+    const b2 = wikiBuild();
+    if (!b2.ok) throw new Error(`build failed after quote repair: ${b2.out.trim().slice(-500)}`);
     const q = tryRun('node', ['tools/check-quotes.mjs', live.dir]);
     report.push('### Quoted code', '', '```', fix.out.trim(), '', q.out.trim(), '```', '');
     if (!q.ok) review.push('quoted code no longer found');
@@ -446,7 +461,9 @@ if (apply) {
         : detected.length <= 280 ? { changes: detected } : { changes: 'Detected changes; see review evidence.', evidence: detected }),
     });
     writeFileSync('data/builds.json', JSON.stringify(builds, null, 1) + '\n');
-    tryRun('node', ['build.mjs']);
+    // The history entry must build too; never report success after a failed build.
+    const final = wikiBuild();
+    if (!final.ok) throw new Error(`build failed after logging ${live.main}: ${final.out.trim().slice(-500)}`);
   }
 }
 report.splice(3, 0, `**Status: ${status}**${review.length ? ` (${review.join('; ')})` : ''}`, '');
