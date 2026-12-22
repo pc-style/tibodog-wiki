@@ -11,6 +11,7 @@ function fixture(root, scenario) {
   for (const d of ['tools', 'bin', 'node_modules', '.cache', '.amp/detector']) mkdirSync(join(root, d), { recursive: true });
   copyFileSync(new URL('./auto-update.mjs', import.meta.url), join(root, 'tools/auto-update.mjs'));
   copyFileSync(new URL('./update-measurements.mjs', import.meta.url), join(root, 'tools/update-measurements.mjs'));
+  copyFileSync(new URL('./build-receipt.mjs', import.meta.url), join(root, 'tools/build-receipt.mjs'));
   writeFileSync(join(root, '.amp/detector/webhook-url'), 'https://private.invalid');
   const executable = (file, body) => writeFileSync(join(root, 'bin', file), '#!/usr/bin/env node\n' + body, { mode: 0o755 });
   executable('git', `
