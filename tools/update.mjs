@@ -461,7 +461,9 @@ if (apply) {
         : detected.length <= 280 ? { changes: detected } : { changes: 'Detected changes; see review evidence.', evidence: detected }),
     });
     writeFileSync('data/builds.json', JSON.stringify(builds, null, 1) + '\n');
-    wikiBuild();
+    // The history entry must build too; never report success after a failed build.
+    const final = wikiBuild();
+    if (!final.ok) throw new Error(`build failed after logging ${live.main}: ${final.out.trim().slice(-500)}`);
   }
 }
 report.splice(3, 0, `**Status: ${status}**${review.length ? ` (${review.join('; ')})` : ''}`, '');

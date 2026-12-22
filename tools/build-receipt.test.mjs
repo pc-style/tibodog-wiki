@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, mkdirSync, writeFileSync, rmSync } from 'node:fs';
+import { mkdtempSync, mkdirSync, writeFileSync, rmSync, symlinkSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { buildOnce } from './build-receipt.mjs';
@@ -54,5 +54,22 @@ test('a build is reused only when inputs and output exactly repeat the last succ
     fail = false;
     assert.equal(once(), 'built');
     assert.equal(builds, 10);
+    // An interrupted receipt write is a cache miss, not a crash.
+    for (const junk of ['{"input":', 'null']) {
+      writeFileSync(join(root, 'dist/.build-receipt.json'), junk);
+      assert.equal(once(), 'built');
+    }
+    assert.match(once(), /^build: reused/);
+    // A symlink copied into dist/ keeps its target, so a retargeted link rebuilds.
+    mkdirSync(join(root, 'public'));
+    writeFileSync(join(root, 'public/first.txt'), 'a');
+    writeFileSync(join(root, 'public/second.txt'), 'b');
+    symlinkSync('first.txt', join(root, 'public/current.txt'));
+    assert.equal(once(), 'built');
+    assert.match(once(), /^build: reused/);
+    rmSync(join(root, 'public/current.txt'));
+    symlinkSync('second.txt', join(root, 'public/current.txt'));
+    assert.equal(once(), 'built');
+    assert.equal(builds, 14);
   } finally { rmSync(root, { recursive: true, force: true }); }
 });

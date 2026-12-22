@@ -4,7 +4,7 @@
 // build.mjs reads) to its output (dist/ and paths.js). build.mjs deletes dist/
 // first, so any build without this helper also discards the receipt.
 import { createHash } from 'node:crypto';
-import { existsSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, lstatSync, readFileSync, readdirSync, readlinkSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const RECEIPT = '.build-receipt.json';
@@ -12,7 +12,12 @@ const SKIP = new Set(['.git', 'node_modules', 'dist', '.cache', '.vercel', '.amp
 
 function digest(root, files) {
   const h = createHash('sha256');
-  for (const f of files.sort()) h.update(`${f}\0`).update(createHash('sha256').update(readFileSync(join(root, f))).digest('hex')).update('\n');
+  for (const f of files.sort()) {
+    // build.mjs copies public/ without dereferencing, so a link's target is content.
+    const path = join(root, f);
+    const bytes = lstatSync(path).isSymbolicLink() ? `symlink:${readlinkSync(path)}` : readFileSync(path);
+    h.update(`${f}\0`).update(createHash('sha256').update(bytes).digest('hex')).update('\n');
+  }
   return h.digest('hex');
 }
 function walk(root, dir = '', skip = SKIP, out = []) {
@@ -20,7 +25,7 @@ function walk(root, dir = '', skip = SKIP, out = []) {
     const rel = dir ? `${dir}/${e.name}` : e.name;
     if (skip.has(rel)) continue;
     if (e.isDirectory()) walk(root, rel, skip, out);
-    else if (e.isFile()) out.push(rel);
+    else if (e.isFile() || e.isSymbolicLink()) out.push(rel);
   }
   return out;
 }
@@ -34,8 +39,10 @@ export function buildOnce(root, build, measurement, { fresh = false } = {}) {
   const file = join(root, 'dist', RECEIPT);
   const input = inputs(root);
   if (!fresh && existsSync(file)) {
-    const receipt = JSON.parse(readFileSync(file, 'utf8'));
-    if (receipt.input === input && receipt.output === outputs(root)) {
+    // An interrupted or foreign receipt is a cache miss, never an error.
+    let receipt = null;
+    try { receipt = JSON.parse(readFileSync(file, 'utf8')); } catch {}
+    if (typeof receipt?.input === 'string' && typeof receipt.output === 'string' && receipt.input === input && receipt.output === outputs(root)) {
       measurement?.sync('build:reused', () => {});
       return `build: reused the identical build from ${receipt.builtAt} (inputs ${input.slice(0, 12)})`;
     }
